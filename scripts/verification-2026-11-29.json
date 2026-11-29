@@ -1,0 +1,599 @@
+{
+  "date": "2026-11-29",
+  "checked_at": "2026-11-29T14:34:16.103127+00:00",
+  "candidate_sha256": "6110c19684d6d23ce8a9de39c5d4b42b552182aa7151c275525d9f2cc2c3cecb",
+  "used_sha256": "01f58496fd63ab55a80eccb47c8ee7b9e71eb5f926aa0df6394d22b89b8d37ac",
+  "previous_url_count": 4160,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/UqLjwjsK1PeZia3CHicunPjV4rEH2tlxx4XaEnFuIEpYNN9aOfaLPEfNqDbTPQ6XT2IsbqnPfyR9NNV92wbDXhcd3rZWMTpznEicibtwl2jByM8/0?wx_fmt=jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mmbiz.qpic.cn/mmbiz_jpg/UqLjwjsK1PeZia3CHicunPjV4rEH2tlxx4XaEnFuIEpYNN9aOfaLPEfNqDbTPQ6XT2IsbqnPfyR9NNV92wbDXhcd3rZWMTpznEicibtwl2jByM8/0?wx_fmt=jpeg",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/Ri4dH/ramgod",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/Ri4dH/ramgod",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-ramgod-moe-8gb-mac-45eb76c46882.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-ramgod-moe-8gb-mac-45eb76c46882.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-koppar-ai-lte-modem-2e2a1e952188.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-koppar-ai-lte-modem-2e2a1e952188.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-gguf-malware-hf-06c00de766cd.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-gguf-malware-hf-06c00de766cd.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://elliotbonneville.com/a-715-painting/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://elliotbonneville.com/a-715-painting/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-elliot-715-code-painting-341115db8e51.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-elliot-715-code-painting-341115db8e51.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-simon-code-illustrations-70700a9e7eb2.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-simon-code-illustrations-70700a9e7eb2.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sessiongraph.ai/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://sessiongraph.ai/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-sessiongraph-agent-viz-1d979bf44e65.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-sessiongraph-agent-viz-1d979bf44e65.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-xinyadu-claude-framing-1ba5885a852f.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-xinyadu-claude-framing-1ba5885a852f.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tesseracted.com/experiments-llm-os/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://tesseracted.com/experiments-llm-os/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-tesseracted-wasm-qwen-7a00d84275f3.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-tesseracted-wasm-qwen-7a00d84275f3.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://wannathis.one/online-tools/motion-grid",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://wannathis.one/online-tools/motion-grid",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-wannathis-motion-grid-3b654d9bfdce.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-wannathis-motion-grid-3b654d9bfdce.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://aero.oops.wtf/p/little-singapura",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://aero.oops.wtf/p/little-singapura",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-little-singapura-3d-670b6eb32b02.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-little-singapura-3d-670b6eb32b02.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://cx.certbotx.cn/tutorial/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://cx.certbotx.cn/tutorial/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-certbotx-mobile-relay-5e2f48d61d5a.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-certbotx-mobile-relay-5e2f48d61d5a.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fat16.asciitweezers.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://fat16.asciitweezers.com/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-fat16-explainer-ba2921f1c24b.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-fat16-explainer-ba2921f1c24b.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://scriptor-pro.github.io/luciole-mono/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-luciole-mono-font-d9d7721d7990.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-luciole-mono-font-d9d7721d7990.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-aresluna-power-button-74072f93a6c1.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-aresluna-power-button-74072f93a6c1.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://stash.cool/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://stash.cool/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-stash-designer-directory-24d0d66a2894.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-stash-designer-directory-24d0d66a2894.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81363/chocolate-mouth-brand-identity-and-packaging",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81363/chocolate-mouth-brand-identity-and-packaging",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-chocolate-mouth-packaging-b0da7592c747.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-chocolate-mouth-packaging-b0da7592c747.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://trbn.design/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://trbn.design/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-denis-turbin-portfolio-a1238b30bac2.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-denis-turbin-portfolio-a1238b30bac2.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-pompidou-francilien-timber-daccc50cb1d5.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-pompidou-francilien-timber-daccc50cb1d5.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/art/music/bon-iver-22-a-million-album-artwork-tenth-anniversary",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/art/music/bon-iver-22-a-million-album-artwork-tenth-anniversary",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-bon-iver-22amillion-art-c0bf4a382ab5.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-bon-iver-22amillion-art-c0bf4a382ab5.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://useplanes.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://useplanes.com/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-planes-motion-ui-b76e906611b4.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-planes-motion-ui-b76e906611b4.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.news.aakashg.com/p/pod-transcripts-github",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.news.aakashg.com/p/pod-transcripts-github",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!HJbo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0950b443-3155-43e2-8429-ec42b6be1a09_1456x971.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!HJbo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0950b443-3155-43e2-8429-ec42b6be1a09_1456x971.png",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/pomos-museum-bags-come-with-stickers-so-visitors-finish-the-design",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/pomos-museum-bags-come-with-stickers-so-visitors-finish-the-design",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-11-29-pomo-museum-bags-stickers-f4886d6cba1b.jpg?v=2026-11-29",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-11-29-pomo-museum-bags-stickers-f4886d6cba1b.jpg?v=2026-11-29",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6502313.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6502313.html",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/17/239f92ac-dcf5-11ed-a8f2-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/17/239f92ac-dcf5-11ed-a8f2-00163e0b5ff3.png",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6502234.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6502234.html",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/b6fdcf88-daa1-11ed-aaf8-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/14/b6fdcf88-daa1-11ed-aaf8-00163e0b5ff3.png",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32562",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32562",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202303201449544742_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202303201449544742_0.jpg",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/11/how-epic-yarn-director-andrew-gordon-wove-a-colorful-storytime-world-in-his-new-short/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/11/how-epic-yarn-director-andrew-gordon-wove-a-colorful-storytime-world-in-his-new-short/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Epic-Yarn-trailer-sc.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Epic-Yarn-trailer-sc.jpg",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/11/auspicious-beginnings-animation-student-academy-awards-winners-share-their-stories/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/11/auspicious-beginnings-animation-student-academy-awards-winners-share-their-stories/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Student-Academy-Awards-2026-all-winners.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Student-Academy-Awards-2026-all-winners.jpg",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/write-what-theyre-buying-or-sell-them-your-dream/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/write-what-theyre-buying-or-sell-them-your-dream/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/11/paths.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/11/paths.jpg",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/death-boom-editor-christopher-cavanagh",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/death-boom-editor-christopher-cavanagh",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68759865&width=1200&height=600&coordinates=0%2C63%2C0%2C63",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68759865&width=1200&height=600&coordinates=0%2C63%2C0%2C63",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/thanksgiving-movie-ideas",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/thanksgiving-movie-ideas",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68745233&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68745233&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/11/animayo-founder-damian-perea-reveals-the-keys-to-short-film-success/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/11/animayo-founder-damian-perea-reveals-the-keys-to-short-film-success/",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Animayo-Damian-Perea.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Animayo-Damian-Perea.jpg",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6502311.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6502311.html",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/09/24/72da5626-7a66-11ef-b388-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/09/24/72da5626-7a66-11ef-b388-00163e142b65.png",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!2-Vg!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F177c4a64-e725-4245-a623-4e441dbeb91b_2048x2048.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!2-Vg!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F177c4a64-e725-4245-a623-4e441dbeb91b_2048x2048.png",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6502301.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6502301.html",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/07/07/47087d62-1c97-11ee-94c6-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/07/07/47087d62-1c97-11ee-94c6-00163e0b5ff3.jpg",
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6502303.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6502303.html",
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/7227ad92-d9df-11ed-8d63-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/7227ad92-d9df-11ed-8d63-00163e0b5ff3.jpg",
+      "ok": true
+    }
+  ],
+  "passed": true
+}
