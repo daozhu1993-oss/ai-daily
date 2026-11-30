@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "IBM Research 的多语种语音 Agent：用母语提问，从英文农业手册找答案",
+    "note": "团队以 CUGA 串起语音识别、检索与口头回答，并展示来源页码。最关键的修正是多语种嵌入：能转写，不代表能跨语言找到证据。",
+    "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+    "source": "huggingface.co",
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png",
+    "pinned": true,
+    "so_what": "做垂直 AI 的产品人，先用真实语言检查检索结果，再调回答提示词；各模块不报错，整条链路也可能答非所问。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "llama.cpp 与 AMD 公开推理基准看板：分开看读提示与生成速度",
+    "note": "11 月 26 日的一手说明公开硬件、构建版本、量化与上下文长度等维度。PP512 与 TG128 测的是不同阶段，不能混成一个“每秒多少词”。",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "source": "huggingface.co",
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
+    "pinned": false,
+    "so_what": "独立开发者比较本地推理方案时，拿用户实际的输入长度和输出需求选指标；版本和量化条件也要一起记。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Manifold AI 的 WorldScape Policy 新进展：仿真榜单之外，还要看连续操作",
+    "note": "量子位报道其新模型在 RoboDojo-Sim 与双手操作评测中的表现，并讨论视觉记忆和任务进度。排名及成绩按报道口径，不等于产线可靠性已经获证。",
+    "url": "https://www.qbitai.com/2026/11/513753.html",
+    "source": "qbitai.com",
+    "media": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "pinned": false,
+    "so_what": "给具身产品定目标，别只盯单次成功；物料变化、任务中断后能否继续，往往更接近客户要付钱解决的问题。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "智能卡车规模化报道：算法之外，载荷、调度与运营数据决定落地难度",
+    "note": "文章以嬴彻的运营披露分析货运场景，强调车辆物理与物流协同。商业运营里程不能直接写成全无人驾驶里程。",
+    "url": "https://www.qbitai.com/2026/11/513789.html",
+    "source": "qbitai.com",
+    "media": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "pinned": false,
+    "so_what": "产品团队迁移一个成熟模型到新行业时，要重查约束、失败代价和运营流程；表面相似的任务未必能直接复用。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Vitrine 把参考图与笔记放进本地画板，通过 MCP 交给编程代理",
+    "note": "官网当前 Beta 说明支持代理读取预览与画板上下文、修改可撤销；图库留在 Mac，但要求代理看图时会发给对应模型服务。",
+    "url": "https://www.joinvitrine.com/",
+    "source": "joinvitrine.com",
+    "media": "https://www.joinvitrine.com/og/vitrine-taste-v2.jpg",
+    "pinned": true,
+    "so_what": "产品人与设计师指挥 AI 做界面，可以先整理少量相关参考与理由，再让代理动手，减少靠抽象形容词反复试稿。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Ai2 访谈 17 位科学家：把任务交给 Agent，也要能看懂方法和证据",
+    "note": "研究讨论跨学科的工具访问、隐私、可复现性与责任边界。这是定性访谈，不是对所有科研人员态度的统计估计。",
+    "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "source": "huggingface.co",
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png",
+    "pinned": false,
+    "so_what": "团队委托 AI 做研究或分析时，把引用、使用的数据和关键步骤作为交付物，方便下一位同事核对和接手。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "PocketBase 作者做 BugStage：为单人维护者保留讨论，主动舍弃 PR 流程",
+    "note": "这个自托管 Git 站允许通过讨论提交补丁，没有现成 CI/CD，作者也明确说明大仓库性能限制；它选择服务一个很窄的维护场景。",
+    "url": "https://bugstage.dev",
+    "source": "bugstage.dev",
+    "media": "https://iandaily.xyz/digest/2026-11-30-bugstage-single-maintainer-git-43ad4d0d8bef.jpg?v=2026-11-30",
+    "pinned": false,
+    "so_what": "带着代理维护个人项目时，先设计怎样审阅建议、怎样决定合并；不必一开始就复制大团队的全部协作设施。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Borland Reborn 用逐字节对照重建 DOS 编译器，让重构有可检查的参照",
+    "note": "仓库公开原始二进制对照、重建和修改后测试流程，原版程序需使用者自行取得。这里关注验证方法，不把项目擅自归因为 AI 自动完成。",
+    "url": "https://github.com/abedegno/borland-reborn",
+    "source": "github.com",
+    "media": "https://repository-images.githubusercontent.com/1455056972/637cd5ed-6659-42e1-8ed0-948c02cf0956",
+    "pinned": false,
+    "so_what": "让编码代理改动遗留软件时，可以借鉴它的参照测试：先证明行为一致，再讨论代码是否更漂亮。"
+  },
+  {
+    "category": "一人公司",
+    "title": "PDF Bop 把编辑、签名与页面整理留在浏览器，另售买断桌面版",
+    "note": "官网列出网页工具与独立桌面产品，说明文件在浏览器处理。不同能力分层展示，让用户按实际工作选择入口。",
+    "url": "https://pdfbop.com/",
+    "source": "pdfbop.com",
+    "media": "https://pdfbop.com/images/share.jpg",
+    "pinned": true,
+    "so_what": "一人公司做高频文档工具，可以从明确的小交付起步；隐私承诺、功能范围和收费边界要在首屏讲清。"
+  },
+  {
+    "category": "一人公司",
+    "title": "NotchPulse 借 MacBook 刘海边缘显示监控信息，以买断方式卖一个小痛点",
+    "note": "页面说明 CPU、内存等指标的收起与展开状态，并列出买断价格。页头虽有“免费”字样，实际购买区收费，不能据此写成免费应用。",
+    "url": "https://alpstar.dev/notchpulse/",
+    "source": "alpstar.dev",
+    "media": "https://alpstar.dev/og.png",
+    "pinned": false,
+    "so_what": "独立开发者的机会常在不打断主任务的细节里；功能小也要把试用、付款和下载说明统一，免得消耗信任。"
+  },
+  {
+    "category": "一人公司",
+    "title": "SonoHush 用四轨混音、环境声与渐弱计时，把专注声音做成可调工具",
+    "note": "网站介绍无缝衔接、独立环境声层与专注/睡眠模式。价值集中在连续使用的体验，而非单纯再收录一批音乐。",
+    "url": "https://sonohush.com/",
+    "source": "sonohush.com",
+    "media": "https://sonohush.com/img/og-en.jpg?v=2",
+    "pinned": false,
+    "so_what": "独立产品可以围绕同一场景的开始、持续与结束打磨；一处突兀的提示音，也可能让整段体验失效。"
+  },
+  {
+    "category": "一人公司",
+    "title": "DNS Kitchen 面向小站售域名托管：五个区每年五美元，配三种操作入口",
+    "note": "作者基于 BIND 9 提供 API、表单和区文件编辑，并说明组合售卖是为覆盖支付手续费；这是公开报价，不是营收数据。",
+    "url": "https://dns.kitchen/",
+    "source": "dns.kitchen",
+    "media": "https://dns.kitchen/og.png?v=1796005692.0179",
+    "pinned": false,
+    "so_what": "微型 SaaS 定价别只看技术成本，把支付手续费与人工支持也算进去，再决定用户能以多小的单位购买。"
+  },
+  {
+    "category": "产品设计",
+    "title": "中文黑体对比页把“字体真加载了吗”做成可见状态",
+    "note": "Noto 与 IBM Plex 嵌入页面，苹方与微软雅黑依赖本机安装；加载标记与缺字回退让比较条件可检查，减少把备用字体当目标字体的误判。",
+    "url": "https://muinocriz.github.io/chinese-sans-comparison/",
+    "source": "muinocriz.github.io",
+    "media": "https://iandaily.xyz/digest/2026-11-30-chinese-sans-comparison-ddb9626e644d.jpg?v=2026-11-30",
+    "pinned": true,
+    "so_what": "设计师做对比工具时，先把实验条件露出来；样本看起来整齐，不等于比较的是同一个变量。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Roomzine 把房间照片生成结果做成杂志式简报，带色板和改动清单",
+    "note": "官网展示前后对照、说明文字与购物清单的 PDF 交付。宣传中的生成耗时属于产品标称，实际装修仍需核对尺寸与可施工性。",
+    "url": "https://roomzine.com/",
+    "source": "roomzine.com",
+    "media": "https://roomzine.com/assets/rooms/bedroom_after.jpg",
+    "pinned": false,
+    "so_what": "产品人定义 AI 输出时，可以从下一位接手者倒推：给用户一张漂亮图之外，还缺什么才能继续沟通和行动？"
+  },
+  {
+    "category": "产品设计",
+    "title": "Audio Studio 把音频选择、录制、剪辑和转码集中在浏览器入口",
+    "note": "页面支持音频与视频输入、麦克风录制及示例音频，并说明本机处理。示例入口能让用户先理解流程，再决定是否导入自己的文件。",
+    "url": "https://arayofsunshine.dev/audio-studio",
+    "source": "arayofsunshine.dev",
+    "media": "https://arayofsunshine.dev/static/social-previews/audio-studio-preview.png",
+    "pinned": false,
+    "so_what": "做专业小工具，优先降低第一次尝试的成本：能用样例看懂结果，通常比让用户先注册更贴近任务。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Videotex-UI 把 Minitel 的网格、色彩和功能键写成 React 组件约束",
+    "note": "仓库提供 40×25 网格、八色图形与模式切换演示，也支持把组件源码带入项目；复古样式背后是一套明确规则。",
+    "url": "https://github.com/Gleaming0427/videotex-ui",
+    "source": "github.com",
+    "media": "https://opengraph.githubassets.com/046370e72bf7fce85c38992634a4b783377e3aa68de7e1695ca035043c1d0437/Gleaming0427/videotex-ui",
+    "pinned": false,
+    "so_what": "设计师与 AI 协作做风格化界面时，先限定可用元素和交互规则，减少每个页面临时发挥导致的不一致。"
+  },
+  {
+    "category": "审美提升",
+    "title": "荷兰游泳中心用三万多片再生塑料瓦，将大体量建筑揉进河岸色彩",
+    "note": "Dezeen 介绍 Pretty Plastic 瓦片与木结构的组合，外墙用灰、绿、蓝的变化减轻立面单调感；材料的真实质感参与了视觉表达。",
+    "url": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
+    "source": "dezeen.com",
+    "media": "https://static-2026.dezeen.com/uploads/2026/11/tongelreep-slangen-koenis-architects-swimming-pool-architecture-netherlands-burg_dezeen_2364_hero.jpg",
+    "pinned": true,
+    "so_what": "产品设计师处理大面积背景时，可以先研究重复单元的疏密与细微色差；整齐不一定意味着每一块都相同。"
+  },
+  {
+    "category": "审美提升",
+    "title": "《MacGuffin》第九期只讲地毯：用单一物件撑起整本杂志的叙事",
+    "note": "Fonts In Use 于 11 月 29 日新收录这套 2020 年作品，并标出正文与封面字体。新收录的设计案例，不等于杂志刚出版。",
+    "url": "https://fontsinuse.com/uses/81504/mcguffin-magazine-no-9-the-rug",
+    "source": "fontsinuse.com",
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81504/mcguffin-magazine-no-9-the-rug&k=d443ddbe4f184f2ad9f50d184e39f018&v=c309bcc3",
+    "pinned": false,
+    "so_what": "内容创作者选题不用急着做大；把一个日常物件的关系讲深，也能形成清楚而有辨识度的视觉与编辑方向。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Santalarch 建筑官网：用字号、层次与克制的节奏表达空间气质",
+    "note": "网站围绕比例、结构、材料和细部展开项目叙述，较少依赖装饰性元素；文字主次与项目图共同组织浏览顺序。",
+    "url": "https://santalarch.com/",
+    "source": "santalarch.com",
+    "media": "https://santalarch.com/images/opengraph.webp",
+    "pinned": false,
+    "so_what": "独立创作者做作品集，可以先删掉抢主体的装饰，检查标题、说明和作品本身有没有清楚的阅读顺序。"
+  },
+  {
+    "category": "审美提升",
+    "title": "重看 Christopher Dresser：工业制造与装饰表达并不天然冲突",
+    "note": "Wallpaper 的人物回顾并置几何器物、纺织与壁纸，展示他在不同用途之间调整表达，而非坚持一种风格走遍所有产品。",
+    "url": "https://www.wallpaper.com/design-interiors/christopher-dresser-guide",
+    "source": "wallpaper.com",
+    "media": "https://cdn.mos.cms.futurecdn.net/dsMKZ9hNatiYAYCkrFbCra-1920-80.png",
+    "pinned": false,
+    "so_what": "设计师建立个人审美时，除了收藏形状，还可以追问材料、制造和使用条件怎样共同决定外观。"
+  },
+  {
+    "category": "产品营销",
+    "title": "ArcLikes 把浏览器替代方案做成免费目录，也给设计服务留了联系入口",
+    "note": "两位设计师围绕 Arc 用户的迁移焦虑整理替代品，并说明没有完美替代方案。本文讨论目录获客方式，不将站点的停服时间陈述作为官方公告。",
+    "url": "https://arclikes.com",
+    "source": "arclikes.com",
+    "media": "https://arclikes.com/media/pages/home/8eec89faa4-1794985715/og-home-1200x630-crop.png",
+    "pinned": true,
+    "so_what": "独立开发者和服务者可以先解决目标用户眼下的一次选择难题，让免费内容自然通向你的专业服务。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Halaska 把品牌、产品设计与前端实现合成清楚的服务包",
+    "note": "官网以设计到落地的连续交付说明服务，配项目分类与案例。客户融资和收入标签是站方口径，不能直接归因于设计服务。",
+    "url": "https://halaska.com/",
+    "source": "halaska.com",
+    "media": "https://halaska.com/og/home.png",
+    "pinned": false,
+    "so_what": "自由职业者卖服务，少罗列会用哪些工具，多讲用户能拿到什么、谁负责落地，以及怎样减少交接损耗。"
+  },
+  {
+    "category": "产品营销",
+    "title": "品牌不只要被记住，还要让用户弄清它究竟能帮什么忙",
+    "note": "文章以“品牌 OS”比喻业务、传播与体验的协同，提醒知名度不足以消除选择成本。这是一套观点框架，不是已验证的增长定律。",
+    "url": "https://www.woshipm.com/share/6502486.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/14/98e35220-daa1-11ed-9b82-00163e0b5ff3.png",
+    "pinned": false,
+    "so_what": "一人公司做品牌，可以先统一首页承诺、产品功能与售后答复；别让用户在三个地方听到三种定位。"
+  },
+  {
+    "category": "产品营销",
+    "title": "多渠道归因如何对账：唯一认领、窗口期与规则变更要一起设计",
+    "note": "作者给出末次点击等业务规则。它们用于确定分账口径，最近一次点击并不自动证明真实因果或增量效果。",
+    "url": "https://www.woshipm.com/share/6502380.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/13/6ffcbdf6-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "产品营销看投放回报时，先对齐事件去重和统计规则，再把增量实验与渠道归属分开讨论。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "WorkRally 实测把剧本、资产、片段与剪辑串成剧集流水线",
+    "note": "作者展示资产提取、批量生成、轨道铺排与字幕校验，提到桌面端及积分确认。单篇实测不能证明所有题材都能一键稳定成片。",
+    "url": "https://www.woshipm.com/ai/6502455.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/wp-files/sha256/d3/b6/d3b6c67f9040d72d5f999a0985dac9570dddc6af51944482100efa07ef24d767.png",
+    "pinned": true,
+    "so_what": "漫剧团队试工具，拿同一小段剧本跑完资产复用、修改与导出，记下返工次数，再比较总成本。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "CraftBuddy 实测先追问玩法、再生成 GDD，首版完成度仍需要打磨",
+    "note": "这是游戏创作 Agent 的体验文章，作者同时指出筛选与分发的不足。可借鉴到互动漫剧的，是前提澄清和反馈循环，不是自动成片能力。",
+    "url": "https://www.woshipm.com/ai/6502307.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/wp-files/sha256/bc/e0/bce0daf8578aaa7101116062590bf43efda281da3a6b0321c8047efcecf4dd20.png",
+    "pinned": false,
+    "so_what": "创作者做互动故事时，先用轻量原型验证角色选择和反馈是否有趣，再投入昂贵的美术与视频资产。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《When the Sea Was Calm》导演用三种木偶尺度，为不同景别保住表现力",
+    "note": "11 月 29 日新访谈介绍定格摄影、木偶与特制运镜装置；近景与远景采用不同资产尺度。这是手工动画制作参考，并非 AI 生成案例。",
+    "url": "https://www.animationmagazine.net/2026/11/a-pre-war-flashback-director-mamuka-tkeshelashvili-details-the-making-of-his-oscar-qualifed-short-when-the-sea-was-calm/",
+    "source": "animationmagazine.net",
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/SeaMain.png",
+    "pinned": false,
+    "so_what": "AI 漫剧做资产库时，也值得按景别分层准备：面部特写与远景角色的细节要求不同，别强求一份资产包办所有镜头。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Shozer 公布动画喜剧《Dirts》：从立项就同时考虑横屏与竖屏观看",
+    "note": "11 月 29 日报道介绍该剧计划于 2027 年冬季推出，并讨论独立立项、YouTube 优先与 IP 经营；不能把规划写成已经取得的播放成绩。",
+    "url": "https://www.animationmagazine.net/2026/11/shozers-new-slate-of-indie-original-kicks-off-with-animated-comedy-dirts/",
+    "source": "animationmagazine.net",
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Shozer-Dirts-FL-SC.png",
+    "pinned": false,
+    "so_what": "漫剧团队确定分发平台时，就应检查景别、字幕和人物位置；横竖屏适配放到成片之后，常会增加返工。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "短剧怎样从情绪钩子走向叙事钩子：让知识与时代成为人物困境",
+    "note": "作者以影视与短剧例子讨论情绪如何从处境里生长，而非按间隔塞反转，并提醒停留时长难以区分不同观看体验。",
+    "url": "https://www.woshipm.com/share/6502326.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2026/11/29/6244d34e-eba8-11f1-b9b0-00163e4b86a1.jpg",
+    "pinned": true,
+    "so_what": "写漫剧分集时，可以逐场问：这一集的人物被什么具体条件逼着选择？先有处境，再安排情绪爆发。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "The Black List 重引 John Milius：结构术语不能代替把故事讲明白",
+    "note": "最新 Screenwriting 101 条目收录他对公式化读稿的批评。重点是警惕把术语当标准，不是由此宣布人物弧光与结构没有价值。",
+    "url": "https://gointothestory.blcklst.com/screenwriting-101-john-milius/",
+    "source": "gointothestory.blcklst.com",
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/11/A-SCWR-101-6.jpg",
+    "pinned": false,
+    "so_what": "编剧改稿时，先让一个不熟悉项目的人复述人物想做什么、为何受阻；说不清时，再漂亮的术语也救不了叙事。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《落难见真情》对白分析：让喜剧人物停止开玩笑，才看见他的尊严",
+    "note": "No Film School 拆解 Del 受攻击后的反应，以及一段对白如何在后续信息揭示后改变含义。人物的防御方式，也能承担伏笔。",
+    "url": "https://nofilmschool.com/planes-trains-automobiles-like-me",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68760511&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+    "pinned": false,
+    "so_what": "写角色冲突，别让每次回击都只是更响的骂声；一次改变回应方式的停顿，可能比再加一个反转更有力量。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "五部家庭聚会恐怖片的叙事课：先建立关系，再让封闭空间施压",
+    "note": "文章比较团聚场景、仪式、长镜头与光线变化如何积累恐惧，重点在具体的组织手法，而非只列片名。",
+    "url": "https://nofilmschool.com/family-gathering-horror-movies",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68730807&width=1200&height=600&coordinates=0%2C140%2C0%2C140",
+    "pinned": false,
+    "so_what": "小成本短剧可以先把人物关系与行动限制写清；当观众知道谁在隐瞒什么，一间屋子也能撑起持续张力。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Hayden Bleasel 重读“概念一致性”：代理写得越快，越需要有人决定不做什么",
+    "note": "文章借《人月神话》讨论架构如何代表用户利益。作者的代理使用经验说明一种工作变化，并非所有团队都能免除沟通成本。",
+    "url": "https://haydenbleasel.com/writing/conceptual-integrity",
+    "source": "haydenbleasel.com",
+    "media": "https://haydenbleasel.com/og/writing/conceptual-integrity.png?v=4",
+    "pinned": true,
+    "so_what": "产品人可以给每个新需求加一问：它与原有心智模型是否一致？功能容易增加，连贯的体验需要持续取舍。"
+  },
+  {
+    "category": "产品经理",
+    "title": "小豆体验报告：一条会话流串日常事务，连接器之外仍有明显边界",
+    "note": "作者演示行程、叫车和餐饮预约，也记录外卖未接入、跨平台链接失效等问题；这是体验样本，不代表所有用户与地区的成功率。",
+    "url": "https://www.woshipm.com/evaluating/6502451.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/wp-files/sha256/4f/0b/4f0b30d23ca4a62cd78c991b8792cae373c29e8bff146287f1f0a716a57f646f.jpg",
+    "pinned": false,
+    "so_what": "做 Personal Agent，把能做、只能读和暂不支持的事直接呈现；别让用户在关键任务里才发现连接缺口。"
+  },
+  {
+    "category": "产品经理",
+    "title": "AI 导购体验拆解：除了缩短购买步骤，还要帮助用户探索与判断",
+    "note": "作者用服饰任务比较需求澄清、推荐理由与交易衔接，明确测试基于截图和有限样本。快买与好逛，未必总是同一个目标。",
+    "url": "https://www.woshipm.com/evaluating/6502342.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/05/06/277045fa-ec01-11ed-bbb6-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "设计 AI 购物产品时，分别观察用户何时想探索、何时想收敛；先确认任务阶段，再决定让模型主动到哪一步。"
+  },
+  {
+    "category": "产品经理",
+    "title": "DesignOps 从手工周报起步：规则发出之后，有没有真的被使用",
+    "note": "文章用现有工具追踪规则版本、消费与反馈。作者标明其中阈值是模型推演，不能当作组织实测收益。",
+    "url": "https://www.woshipm.com/ai/6502338.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/13/bc685304-d9dd-11ed-9d2f-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "产品团队想验证规范有没有用，可以先固定一份可追问的周表；等读数能推动行动，再考虑自动化。"
+  }
+]
