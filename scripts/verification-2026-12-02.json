@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T01:35:51.132029+00:00",
+  "candidate_sha256": "3a8bc0195cab62c2a19a7492fccae95fc9745ffe6687183359802e8bafc7eab8",
+  "used_sha256": "0e9a8a2135c921b551e758fa49d5cd2aa8cfe6f0052a4211f0fa38b445d55335",
+  "previous_url_count": 4268,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.aboutamazon.com/amazon-ergo",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://astral.sh/blog/ty-1.0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://astral.sh/static/OpenGraph/ty.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://astral.sh/static/OpenGraph/ty.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://usb2shell.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://usb2shell.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://usb2shell.com/assets/video/usb2shell-demo.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://usb2shell.com/assets/video/usb2shell-demo.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://shopify.engineering/webmcp",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://shopify.engineering/webmcp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/5bda371c305743a78db99e64437f65d9.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.shopify.com/b/shopify-brochure2-assets/5bda371c305743a78db99e64437f65d9.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://blog.github.com/media/changelog/a-rebuilt-command-palette-is-now-generally-available/header.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://blog.github.com/media/changelog/a-rebuilt-command-palette-is-now-generally-available/header.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/chuangye/6503480.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/chuangye/6503480.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/58231e20-d9eb-11ed-bd74-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/58231e20-d9eb-11ed-bd74-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://shimoi.art/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://shimoi.art/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://shimoi.art/og-shimoi.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://shimoi.art/og-shimoi.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tecolot.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://tecolot.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-02-tecolot-macos-terminal-c81a2621339c.jpg?v=2026-12-02",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-02-tecolot-macos-terminal-c81a2621339c.jpg?v=2026-12-02",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/ersinkoc/phonebox",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/fe3e030b2eff4eab07b1958d38fdcda2271dca07c1411d35da04b3b7ba16b640/ersinkoc/phonebox",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/fe3e030b2eff4eab07b1958d38fdcda2271dca07c1411d35da04b3b7ba16b640/ersinkoc/phonebox",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tldraw.dev/blog/honeycomb",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://tldraw.dev/blog/honeycomb",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.sanity.io/images/ij3ytvrl/production/b3e2468c603213f5c147c3d6b77552f9c01d375e-1733x1561.png?w=1200&fit=max",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.sanity.io/images/ij3ytvrl/production/b3e2468c603213f5c147c3d6b77552f9c01d375e-1733x1561.png?w=1200&fit=max",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.joshwcomeau.com/images/og-bevel-corners.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.joshwcomeau.com/images/og-bevel-corners.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://photomuseum.davidemornatta.it/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://photomuseum.davidemornatta.it/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://photomuseum.davidemornatta.it/og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://photomuseum.davidemornatta.it/og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://hugo0.com/micromorts",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://hugo0.com/micromorts",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://hugo0.com/micromorts/og.jpg?v=8afed68bcd",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://hugo0.com/micromorts/og.jpg?v=8afed68bcd",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.fairetype.com/fonts/octave-sans",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.fairetype.com/fonts/octave-sans",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://assets.fairetype.com/media/mediaitem/1324/attachment/f75895786bc8d38d0080326921de570b.svg",
+      "status": "200",
+      "content_type": "image/svg+xml",
+      "final_url": "https://assets.fairetype.com/media/mediaitem/1324/attachment/f75895786bc8d38d0080326921de570b.svg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bpando.org/wp-content/uploads/PHS-Bloom-Dark-Green-on-Mint.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://bpando.org/wp-content/uploads/PHS-Bloom-Dark-Green-on-Mint.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1440",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1440",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/NF_Feb_27_Doc.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/NF_Feb_27_Doc.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://husseinsaleh.com/wp-content/uploads/2026/12/fake-ads-manager-cover.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://husseinsaleh.com/wp-content/uploads/2026/12/fake-ads-manager-cover.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/cottons-mark-for-era-literally-cant-be-made-without-a-human-hand",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/cottons-mark-for-era-literally-cant-be-made-without-a-human-hand",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/33465/era-master-dynamic-earbuds-hand-gesture-mark-brand-identity-cotton-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/33465/era-master-dynamic-earbuds-hand-gesture-mark-brand-identity-cotton-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6503514.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6503514.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2026/12/01/adde8cfc-ed68-11f1-8645-00163e4b86a1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2026/12/01/adde8cfc-ed68-11f1-8645-00163e4b86a1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6503404.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6503404.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/e3/6a/e36adb0b461b6d5b9d332df3968b880b91dd93ca7554fcde6d97f4f7d2cf8ad8.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/e3/6a/e36adb0b461b6d5b9d332df3968b880b91dd93ca7554fcde6d97f4f7d2cf8ad8.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32645",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32645",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202311141129151405_4.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202311141129151405_4.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://beforesandafters.com/2026/12/01/wildwood-adventures-in-vfx/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://beforesandafters.com/2026/12/01/wildwood-adventures-in-vfx/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://beforesandafters.com/wp-content/uploads/2026/12/wildwood-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://beforesandafters.com/wp-content/uploads/2026/12/wildwood-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/league-of-legends-studio-riot-launches-virtual-idol-group-ionic-spark-with-mv-animated-by-mappa/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/league-of-legends-studio-riot-launches-virtual-idol-group-ionic-spark-with-mv-animated-by-mappa/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Ionic-Spark-kv.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Ionic-Spark-kv.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/instead-of-writing-what-you-know-write-what-you-feel",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/instead-of-writing-what-you-know-write-what-you-feel",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=34057652&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=34057652&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/michael-russell-gunn-on-sorkin-brink-of-war",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/michael-russell-gunn-on-sorkin-brink-of-war",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/the-brink-of-war.jpg?id=68808976&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/the-brink-of-war.jpg?id=68808976&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/taylor-sheridan-screenwriting-advice",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/taylor-sheridan-screenwriting-advice",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68805709&width=1200&height=600&coordinates=0%2C85%2C0%2C85",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68805709&width=1200&height=600&coordinates=0%2C85%2C0%2C85",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://johnaugust.com/2026/mailbag",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://johnaugust.com/2026/mailbag",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://johnaugust.com/wp-content/uploads/2021/04/ja-tw-card-small.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://johnaugust.com/wp-content/uploads/2021/04/ja-tw-card-small.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/11/clarity-atp.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/11/clarity-atp.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!MGZT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a0d0cd4-7a2a-4a1d-b479-3fbad6245669_1456x970.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!MGZT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a0d0cd4-7a2a-4a1d-b479-3fbad6245669_1456x970.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.news.aakashg.com/p/evals-llm-judge",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.news.aakashg.com/p/evals-llm-judge",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!ioVJ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17708da4-7f6e-4f77-97af-d8e5bc54e6e1_1280x720.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!ioVJ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17708da4-7f6e-4f77-97af-d8e5bc54e6e1_1280x720.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6503712.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6503712.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/08/11/2ff7472c-380b-11ee-8bde-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/08/11/2ff7472c-380b-11ee-8bde-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}

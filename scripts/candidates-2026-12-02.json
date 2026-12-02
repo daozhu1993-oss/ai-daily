@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Amazon 发布开放权重模型 Ergo，瞄准企业代理与软件开发",
+    "note": "官方介绍本地部署、定制与编码评测。排名有特定比较对象和测试条件，开放权重也需另外核对许可与运行要求。",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "source": "aboutamazon.com",
+    "media": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+    "pinned": true,
+    "so_what": "独立开发者选模型时，先拿自己的工具调用和代码任务试跑，再对照部署成本。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Ai2 发布 DR Tulu 2：用多种模拟搜索环境训练开放深度研究代理",
+    "note": "官方同时开放 DR-Anything 环境构建框架及模型、数据和代码；4B 模型的基准表现不能替代真实研究的引用核查。",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "source": "huggingface.co",
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+    "pinned": false,
+    "so_what": "产品人做研究助手，除了换模型，也可以检查训练与评测环境是否覆盖实际搜索过程。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Astral 发布 ty 1.0：用 Rust 加快 Python 类型检查与编辑器反馈",
+    "note": "官方宣布生产可用，并公开不同项目的测试条件。迁移后的速度与兼容性，仍要在自己的代码库里验证。",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "source": "astral.sh",
+    "media": "https://astral.sh/static/OpenGraph/ty.png",
+    "pinned": false,
+    "so_what": "AI 代码产量增大时，让检查更早发生、反馈更快返回，能减少把错误积到上线前。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "usb2shell 研究提醒：可接触的 USB 端口也属于产品威胁边界",
+    "note": "研究者展示未修补 Linux 设备的物理接入风险，并说明发行版可能回移修复。不能仅凭一个版本号判断所有设备。",
+    "url": "https://usb2shell.com/",
+    "source": "usb2shell.com",
+    "media": "https://usb2shell.com/assets/video/usb2shell-demo.jpg",
+    "pinned": false,
+    "so_what": "做硬件与终端产品，把物理访问、供应商补丁和部署环境一起纳入维护清单。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Shopify 公开 WebMCP 商店与结账实践：让代理调工具，买家确认订单",
+    "note": "工程文章回顾此前部署、实际障碍与协议建议；工具化操作保留真实商店体验，最终订单确认仍交给买家。",
+    "url": "https://shopify.engineering/webmcp",
+    "source": "shopify.engineering",
+    "media": "https://cdn.shopify.com/b/shopify-brochure2-assets/5bda371c305743a78db99e64437f65d9.jpg",
+    "pinned": true,
+    "so_what": "产品团队接入代理时，优先把明确动作做成可调用工具，同时保留重要步骤的用户确认。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "IBM CUGA 复盘：模型不变，工具选择与执行配置也能改变任务表现",
+    "note": "团队以 GPT-OSS-120B 在 VAKRA 上比较代理外壳，将通用配置与评测适配分开。改进幅度来自该实验，不能直接外推。",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "source": "huggingface.co",
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+    "pinned": false,
+    "so_what": "AI 产品调效果之前，先查模型看到了什么、调用了哪些工具，以及最后怎样整理答案。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "GitHub 重建命令面板并正式开放，把键盘导航与可访问性一起补齐",
+    "note": "官方更新覆盖跨仓库搜索、命令模式和快捷键定制，也修复旧预览版的屏幕阅读与键盘使用障碍。",
+    "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+    "source": "blog.github.com",
+    "media": "https://blog.github.com/media/changelog/a-rebuilt-command-palette-is-now-generally-available/header.png",
+    "pinned": false,
+    "so_what": "开发工具提效可以从高频导航做起；让人和辅助设备都能稳定操作，才容易成为日常习惯。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Requesty 分析三十天代理流量：暂停之后的缓存重建，也会进账单",
+    "note": "报告称其样本中部分 Claude 成本来自缓存过期重建。数据来自服务商自有流量与相应计费口径，不代表所有用户都会多付同一比例。",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "source": "requesty.ai",
+    "media": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+    "pinned": false,
+    "so_what": "独立开发者比较模型费用时，带上真实会话长度、暂停分布和缓存配置，别只看单价表。"
+  },
+  {
+    "category": "一人公司",
+    "title": "TalkMe 与 ListenLeap 案例：把口语练习和真实材料听力分成两款产品",
+    "note": "报道介绍小团队如何切入语言学习，收入与用户规模属于采访及企业披露；这里关注场景划分，不把个案当收入保证。",
+    "url": "https://www.woshipm.com/chuangye/6503480.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/13/58231e20-d9eb-11ed-bd74-00163e0b5ff3.jpg",
+    "pinned": true,
+    "so_what": "独立产品可以先挑一个用户迫切想完成的练习，做出持续反馈，再扩展相邻需求。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Shimoi 用十款浏览器效果器，让图片处理与参数复用连成轻量流程",
+    "note": "官网说明编辑在本地完成，导出与发布到社区是不同动作；主动发布成图时才会上传。",
+    "url": "https://shimoi.art/",
+    "source": "shimoi.art",
+    "media": "https://shimoi.art/og-shimoi.jpg",
+    "pinned": false,
+    "so_what": "一人公司做创作工具，可以让游客先完成一次结果，再用参数分享与社区促进复用。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Tecolot 做原生 macOS 终端：用渲染、分屏和配置档打磨高频工作",
+    "note": "页面介绍 CoreText、Metal、原生标签与配置档，并列出系统要求；这些是项目说明，尚未在全部机型上独立复测。",
+    "url": "https://tecolot.com/",
+    "source": "tecolot.com",
+    "media": "https://iandaily.xyz/digest/2026-12-02-tecolot-macos-terminal-c81a2621339c.jpg?v=2026-12-02",
+    "pinned": false,
+    "so_what": "独立开发者做成熟品类，先挑一个每天反复发生的小摩擦，说明为何值得用户迁移。"
+  },
+  {
+    "category": "一人公司",
+    "title": "PhoneBox 把闲置安卓变成桌面控制台：状态与触控各占一个小屏",
+    "note": "仓库说明手机端、桌面代理、可视化布局及 USB/Wi-Fi 连接，无需专门云账号；支持情况仍需按设备核对。",
+    "url": "https://github.com/ersinkoc/phonebox",
+    "source": "github.com",
+    "media": "https://opengraph.githubassets.com/fe3e030b2eff4eab07b1958d38fdcda2271dca07c1411d35da04b3b7ba16b640/ersinkoc/phonebox",
+    "pinned": false,
+    "so_what": "独立产品的机会不只在新硬件，也在让旧设备承担一项具体、持续的工作。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Honeycomb 复盘 AI 画布：把查询、图表和调查线索留在共同工作面",
+    "note": "tldraw 案例介绍产品从聊天加侧栏转向多人画布，让工程师与代理围绕可保留的结果继续调查。",
+    "url": "https://tldraw.dev/blog/honeycomb",
+    "source": "tldraw.dev",
+    "media": "https://cdn.sanity.io/images/ij3ytvrl/production/b3e2468c603213f5c147c3d6b77552f9c01d375e-1733x1561.png?w=1200&fit=max",
+    "pinned": true,
+    "so_what": "产品人设计复杂 AI 工作时，可以把中间产物变成能指认、修改和共享的对象。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Josh Comeau 拆解 corner-shape：斜切角也需要布局、边框与兼容性一起看",
+    "note": "教程用可操作示例解释新 CSS 属性如何影响形状与边界，呈现了从视觉效果到实际实现的细节。",
+    "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+    "source": "joshwcomeau.com",
+    "media": "https://www.joshwcomeau.com/images/og-bevel-corners.png",
+    "pinned": false,
+    "so_what": "设计师和代理协作做新样式，先保留最小示例，在目标浏览器里确认效果，再扩到整站。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Photo Museum 把摄影集变成可漫游展馆，并导出包含照片的单文件 HTML",
+    "note": "页面支持排序、说明与访客形象，照片在浏览器处理和保存；导出文件本身包含用于展示的照片与文字。",
+    "url": "https://photomuseum.davidemornatta.it/",
+    "source": "photomuseum.davidemornatta.it",
+    "media": "https://photomuseum.davidemornatta.it/og.jpg",
+    "pinned": false,
+    "so_what": "创作者展示作品时，可以先设计观看路线与停留点，让交互服务作品之间的关系。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Micromorts 风险可视化：把来源、区间与估算假设一起摆上刻度",
+    "note": "网站解释统计单位与不确定性，并区分不同人群、时间窗口和低置信估算；图中数值不能直接当成个人风险判断。",
+    "url": "https://hugo0.com/micromorts",
+    "source": "hugo0.com",
+    "media": "https://hugo0.com/micromorts/og.jpg?v=8afed68bcd",
+    "pinned": false,
+    "so_what": "产品人呈现复杂数据时，除了一个点，还应让用户知道范围、来源和比较条件。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Dezeen 报道潘通选择 Aqua Splash 为 2027 年度色，回应数字生活中的情绪",
+    "note": "文章介绍蓝绿色调及潘通的文化解释。这属于品牌的趋势判断，不能当作所有产品必须采用的配色规则。",
+    "url": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
+    "source": "dezeen.com",
+    "media": "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq.jpg",
+    "pinned": true,
+    "so_what": "设计师可以拆解色彩如何连接材质与情绪，再检查它是否适合自己的内容和使用场景。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Octave Sans 与衬线家族共享比例，用细微字形动作保留温度",
+    "note": "字厂说明两套字在比例、字重与细节上的联系，让正文和表现性排版能在同一系统内切换。",
+    "url": "https://www.fairetype.com/fonts/octave-sans",
+    "source": "fairetype.com",
+    "media": "https://assets.fairetype.com/media/mediaitem/1324/attachment/f75895786bc8d38d0080326921de570b.svg",
+    "pinned": false,
+    "so_what": "做品牌字体搭配，先比较节奏、灰度与尺寸关系，再决定风格差异需要多大。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Smith & Diction 为费城园艺协会焕新识别，让视觉系统随植物主题生长",
+    "note": "BP&O 用案例呈现园艺组织的标志、文字和应用关系。值得看的是整套识别怎样跨场景保持清楚。",
+    "url": "https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom/",
+    "source": "bpando.org",
+    "media": "https://bpando.org/wp-content/uploads/PHS-Bloom-Dark-Green-on-Mint.png",
+    "pinned": false,
+    "so_what": "内容品牌做视觉升级时，挑一个可反复展开的主题，让海报、网页与周边沿同一规则变化。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Masani 披萨店视觉：在家庭记忆与新的品牌表达之间保留熟悉感",
+    "note": "Saint-Urbain 的案例介绍接手社区餐馆后的身份设计，把怀旧与当下经营连接起来。",
+    "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+    "source": "itsnicethat.com",
+    "media": "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1440",
+    "pinned": false,
+    "so_what": "产品人改版老品牌，可以先找出老用户认得的线索，再决定哪些部分需要更新。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Steamworks 确认取消 2027 年二月新品节，游戏宣发排期需要重算",
+    "note": "官方文档明确原定二月底的活动取消；不能据此擅自把原因归为 AI 试玩版泛滥，后续安排应跟踪官方更新。",
+    "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027",
+    "source": "partner.steamgames.com",
+    "media": "https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/NF_Feb_27_Doc.jpg",
+    "pinned": true,
+    "so_what": "独立开发者做冷启动，别把全部曝光押在单个平台窗口，提前准备自己的试玩反馈与触达渠道。"
+  },
+  {
+    "category": "产品营销",
+    "title": "冒牌 Meta 广告应用调查已更新：作者称十九款应用均已下架",
+    "note": "研究者记录应用审核与付费广告中的身份混淆，12 月 2 日追加下架状态；不能再按仍在上架的旧状态传播。",
+    "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+    "source": "husseinsaleh.com",
+    "media": "https://husseinsaleh.com/wp-content/uploads/2026/12/fake-ads-manager-cover.webp",
+    "pinned": false,
+    "so_what": "运营者核对广告工具时，把开发者身份、官方入口与权限请求一起看，平台曝光并非身份凭证。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Cotton 为硬件智能层 era 取五个指尖做标记，让技术品牌回到触觉",
+    "note": "五点标记从手的接触形态取形，在不同物件与图像里重组；这是品牌隐喻，不是可验证真人身份的防伪技术。",
+    "url": "https://mindsparklemag.com/designs/cottons-mark-for-era-literally-cant-be-made-without-a-human-hand",
+    "source": "mindsparklemag.com",
+    "media": "https://mindsparklemag.com/storage/media/33465/era-master-dynamic-earbuds-hand-gesture-mark-brand-identity-cotton-mindsparkle-mag-1.jpg",
+    "pinned": false,
+    "so_what": "推广抽象 AI 能力，可以先找一个客户熟悉的物理动作，让承诺有可感知的落点。"
+  },
+  {
+    "category": "产品营销",
+    "title": "B 站与短剧竞争分析：用户画像重叠之后，还要研究具体观看需求",
+    "note": "作者讨论 AI 漫剧的题材扩张与平台时间竞争；文中数据和零和判断属于分析口径，不代表已证明因果。",
+    "url": "https://www.woshipm.com/share/6503514.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2026/12/01/adde8cfc-ed68-11f1-8645-00163e4b86a1.jpg",
+    "pinned": false,
+    "so_what": "内容团队选分发平台，除了年龄与性别，也要测试观看时长、题材期待和进入内容的路径。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "千问角色二创教程：先锁人物锚点，再把表情包转成像素风短片",
+    "note": "作者分享造梗、景别、参考图与动图流程，并提醒二创素材不自动附带商业授权。",
+    "url": "https://www.woshipm.com/ai/6503404.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/wp-files/sha256/e3/6a/e36adb0b461b6d5b9d332df3968b880b91dd93ca7554fcde6d97f4f7d2cf8ad8.png",
+    "pinned": true,
+    "so_what": "漫剧团队做角色测试，可以先用几张高频情绪图检验辨识度，再投入长段视频。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "据 AIbase 报道，CapCut 向美国 ChatGPT 用户开放对话粗剪入口",
+    "note": "报道区分对话内粗剪与独立编辑器精修，适用地区与账号仍需核对；不能把入口合作写成一键完成所有商业成片。",
+    "url": "https://news.aibase.com/zh/news/32645",
+    "source": "news.aibase.com",
+    "media": "https://pic.chinaz.com/picmap/thumb/202311141129151405_4.jpg",
+    "pinned": false,
+    "so_what": "创作者测试视频代理时，先检查时间线能否继续改，以及精修怎样接回原有工具。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《Wildwood》视效专访：CG 大场面怎样与手工定格动画保持同一种质感",
+    "note": "Wētā FX 团队讲述接收 LAIKA 资产、视觉规范和动画要求后调整管线；这是传统动画与视效协作参考，并非 AI 成片案例。",
+    "url": "https://beforesandafters.com/2026/12/01/wildwood-adventures-in-vfx/",
+    "source": "beforesandafters.com",
+    "media": "https://beforesandafters.com/wp-content/uploads/2026/12/wildwood-featured.jpg",
+    "pinned": false,
+    "so_what": "AI 漫剧多人协作前，先留一份角色、材质与运动规范，让新增镜头能回到同一个世界。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Riot 联手 MAPPA 推出 Ionic Spark 动画 MV，把角色关系延伸到音乐叙事",
+    "note": "报道介绍虚拟乐队的人物分工、校园背景与全球首发，展示游戏 IP 的多形式表达，不宣称作品由 AI 制作。",
+    "url": "https://www.animationmagazine.net/2026/12/league-of-legends-studio-riot-launches-virtual-idol-group-ionic-spark-with-mv-animated-by-mappa/",
+    "source": "animationmagazine.net",
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Ionic-Spark-kv.png",
+    "pinned": false,
+    "so_what": "漫剧角色的延展可以从性格与关系出发，让短片、音乐与主线分别补充同一组人物。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "No Film School：从“写熟悉的事”走到“写真正感受过的情绪”",
+    "note": "作者讨论如何把生活经验里的情绪带进不熟悉的类型与世界，具体资料研究仍然需要做。",
+    "url": "https://nofilmschool.com/instead-of-writing-what-you-know-write-what-you-feel",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=34057652&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+    "pinned": true,
+    "so_what": "写科幻或神话改编，可以先找人物处境对应的真实感受，再让细节支撑它。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Michael Russell Gunn 谈创意分歧：一间房里的历史惊悚片怎样建立张力",
+    "note": "节目公开介绍涉及 Sorkin 的写作协作、演员与融资，以及特写、调度和克制剪辑对紧张感的作用。",
+    "url": "https://nofilmschool.com/michael-russell-gunn-on-sorkin-brink-of-war",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/the-brink-of-war.jpg?id=68808976&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+    "pinned": false,
+    "so_what": "小成本故事先检查谁掌握信息、谁必须让步，再考虑加场景和加事件。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Taylor Sheridan 写作方法回看：理解类型之后，主动扰动它的惯例",
+    "note": "文章讨论让镜头解释、减少说明性对白与打破类型预期；改规则之前，需要知道观众原本在等待什么。",
+    "url": "https://nofilmschool.com/taylor-sheridan-screenwriting-advice",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68805709&width=1200&height=600&coordinates=0%2C85%2C0%2C85",
+    "pinned": false,
+    "so_what": "编剧可以挑一条类型惯例，写出它成立的版本，再尝试让人物的选择改变它。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "John August 最新 Mailbag：编剧的求助礼仪与电影节期待管理",
+    "note": "公开简介涉及行业名片、请求帮助与电影节经验；如何提出好问题另列为会员加更，不将其细节当作已读内容。",
+    "url": "https://johnaugust.com/2026/mailbag",
+    "source": "johnaugust.com",
+    "media": "https://johnaugust.com/wp-content/uploads/2021/04/ja-tw-card-small.png",
+    "pinned": false,
+    "so_what": "独立编剧找同行交流前，先用一句话写清当前卡点与已有尝试，让对方容易判断怎样帮你。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Teresa Torres 与 Petra Wille 对谈：变化越快，团队越需要清楚的方向",
+    "note": "新节目讨论 AI 路线图、缩短的规划周期和组织承载能力，让稳定愿景与可调整策略分别发挥作用。",
+    "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+    "source": "producttalk.org",
+    "media": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/11/clarity-atp.webp",
+    "pinned": true,
+    "so_what": "产品人做计划时，把本期目标、暂不处理的事与可用精力说清，别用更多输出掩盖优先级。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Yue Zhao 的高层沟通框架：简短、切中要点，也给对方决策空间",
+    "note": "Lenny 最新文章讨论会议、邮件与临场沟通；重点是帮助对方理解和决定，部分内容需要订阅。",
+    "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+    "source": "lennysnewsletter.com",
+    "media": "https://substackcdn.com/image/fetch/$s_!MGZT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a0d0cd4-7a2a-4a1d-b479-3fbad6245669_1456x970.png",
+    "pinned": false,
+    "so_what": "产品汇报可以先写结论、依据和需要的决定，再把详细材料放到可追问的位置。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Hims & Hers 产品访谈：把版本化协议、评测与输出检查接进患者对话流程",
+    "note": "访谈介绍该团队的评测实践，涉及患者的场景需要专业人员参与。流程分享不等于独立临床效果证明或安全认证。",
+    "url": "https://www.news.aakashg.com/p/evals-llm-judge",
+    "source": "news.aakashg.com",
+    "media": "https://substackcdn.com/image/fetch/$s_!ioVJ!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17708da4-7f6e-4f77-97af-d8e5bc54e6e1_1280x720.jpeg",
+    "pinned": false,
+    "so_what": "高风险 AI 产品人要把专家标准、测试覆盖和问题升级路径放进需求阶段，而不是只看一个总通过率。"
+  },
+  {
+    "category": "产品经理",
+    "title": "复杂组织里的 AI 提效痛点：更快反馈也可能带来更多上下文切换",
+    "note": "作者以个人经历讨论信息过载、隐性知识与协作节奏，属于组织观察，不是普遍成立的因果实验。",
+    "url": "https://www.woshipm.com/ai/6503712.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/08/11/2ff7472c-380b-11ee-8bde-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "团队引入代理后，也要观察人同时承担的任务数、交接质量和决策负荷。"
+  }
+]
