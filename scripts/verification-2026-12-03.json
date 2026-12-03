@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-03",
+  "checked_at": "2026-12-03T01:43:33.248909+00:00",
+  "candidate_sha256": "2cdb270a37efe1085c6e6ee81bf04b9c7bc654a9373118f0e0b77755d00e2ea1",
+  "used_sha256": "c1ff411cd5c89bfa62d0f8be9b664290e50696ebd9587accb40fdc97bbb21626",
+  "previous_url_count": 4304,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://deepmind.google/models/gemma/cellgemma/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://lh3.googleusercontent.com/dQ9tFQfbpIo-FZLbCcBjJ7xllFjnY5JFTTBGJTEO1nJMIN0jR23KxCndD5f81bqZw3SY7BWN1XqlclC_tisaqrWFueleAYS8XtrGdDAOQsf2CFX0=w1200-h630-n-nu-rw",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://lh3.googleusercontent.com/dQ9tFQfbpIo-FZLbCcBjJ7xllFjnY5JFTTBGJTEO1nJMIN0jR23KxCndD5f81bqZw3SY7BWN1XqlclC_tisaqrWFueleAYS8XtrGdDAOQsf2CFX0=w1200-h630-n-nu-rw",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/voice-code-bench",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://pine.pmnd.re/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://pine.pmnd.re/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-03-pine-reactive-agents-9d33276ff97b.jpg?v=2026-12-03",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-03-pine-reactive-agents-9d33276ff97b.jpg?v=2026-12-03",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/keli-wen/cospan",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/keli-wen/cospan",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/a516f7477a0c2ad123ca5398f088d9156fd0f3139dfc0fe567e3ac0d333cd1dd/keli-wen/cospan",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/a516f7477a0c2ad123ca5398f088d9156fd0f3139dfc0fe567e3ac0d333cd1dd/keli-wen/cospan",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://openrouter.ai/blog/insights/rag-vs-cag/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://openrouter.ai/blog/insights/rag-vs-cag/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://openrouter.ai/blog/images/rag-vs-cag.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://openrouter.ai/blog/images/rag-vs-cag.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://translate.durio.cc/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://translate.durio.cc/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://wupinshuo.github.io/JerryTranslate-Releases/og-image.png?v=107",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://wupinshuo.github.io/JerryTranslate-Releases/og-image.png?v=107",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://guitarist.tools",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://guitarist.tools/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://guitarist.tools/screenshots/songs-dark.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://guitarist.tools/screenshots/songs-dark.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://laravel.com/go",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://laravel.com/go",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://laravel.com/images/og/php/laravel-go.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://laravel.com/images/og/php/laravel-go.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.appinn.com/satmux/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.appinn.com/satmux/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static3cdn.appinn.com/images/2026/12/飞机-Wi‑Fi-加速对比图.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static3cdn.appinn.com/images/2026/12/飞机-Wi‑Fi-加速对比图.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tldraw.dev/blog/tldraw-sdk-5-7",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://tldraw.dev/blog/tldraw-sdk-5-7",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.sanity.io/images/ij3ytvrl/production/ba5f62a3e6fd013205ef9416f20e8bfbb5f1c5d2-1600x990.png?w=1200&fit=max",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.sanity.io/images/ij3ytvrl/production/ba5f62a3e6fd013205ef9416f20e8bfbb5f1c5d2-1600x990.png?w=1200&fit=max",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-03-mastodon-5-0-1cc960ec846d.jpg?v=2026-12-03",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-03-mastodon-5-0-1cc960ec846d.jpg?v=2026-12-03",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://aiforui.dev/skills/fix-layout-shift",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://aiforui.dev/skills/fix-layout-shift",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://aiforui.dev/og/skills/fix-layout-shift.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://aiforui.dev/og/skills/fix-layout-shift.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-3-preview.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-3-preview.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://openmono.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://openmono.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://openmono.com/og/en.png?v=3ad14120",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://openmono.com/og/en.png?v=3ad14120",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-1.jpg?class=w1440",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-1.jpg?class=w1440",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bpando.org/wp-content/uploads/659e7686899b9d7c1627dbaa_brandhave.it-1-MAIN.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://bpando.org/wp-content/uploads/659e7686899b9d7c1627dbaa_brandhave.it-1-MAIN.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.onceagain.au/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.onceagain.au/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.prod.website-files.com/68213f7c69244ab94e77c320/6822a17fe2e7286137da7ec4_OpenGraph.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.prod.website-files.com/68213f7c69244ab94e77c320/6822a17fe2e7286137da7ec4_OpenGraph.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://shopify.engineering/bfcm-skate-game",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://shopify.engineering/bfcm-skate-game",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/3575a442582ff23a939c3b82975496a9.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.shopify.com/b/shopify-brochure2-assets/3575a442582ff23a939c3b82975496a9.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.news.aakashg.com/p/build-chatgpt-plugin",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.news.aakashg.com/p/build-chatgpt-plugin",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!Nc9y!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F762e6457-47aa-4697-8782-1d4410973d5e_1456x971.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!Nc9y!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F762e6457-47aa-4697-8782-1d4410973d5e_1456x971.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/building-blocks-in-motion-stack-overflows-identity-for-the-ai-era",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/building-blocks-in-motion-stack-overflows-identity-for-the-ai-era",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/33721/stack-overflow-brand-identity-campaign-layout-koto-cover-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/33721/stack-overflow-brand-identity-campaign-layout-koto-cover-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/prada-group-1913-group-name-_dezeen_2364_col_sq.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/prada-group-1913-group-name-_dezeen_2364_col_sq.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6504318.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6504318.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/37/61/376147b9ddf68a3a12fe2bbc5f91a6d786607658a3a83f1c3b127d9388d233ef.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/37/61/376147b9ddf68a3a12fe2bbc5f91a6d786607658a3a83f1c3b127d9388d233ef.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://scene.p10node.org/en",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://scene.p10node.org/en",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://scene.p10node.org/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://scene.p10node.org/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/davinci-resolve-update-21-2-1",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/davinci-resolve-update-21-2-1",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68816198&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68816198&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://beforesandafters.com/2026/12/03/photography-of-miniature-sets-helped-build-ginza-in-godzilla-minus-zero/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://beforesandafters.com/2026/12/03/photography-of-miniature-sets-helped-build-ginza-in-godzilla-minus-zero/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://beforesandafters.com/wp-content/uploads/2026/12/GODZILLA-MINUS-ZERO-_-Behind-The-Scenes-Ginza-Set-0-50-screenshot.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://beforesandafters.com/wp-content/uploads/2026/12/GODZILLA-MINUS-ZERO-_-Behind-The-Scenes-Ginza-Set-0-50-screenshot.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/fincher-tarantino-pitt-cliff-booth",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/fincher-tarantino-pitt-cliff-booth",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68804140&width=1200&height=600&coordinates=163%2C0%2C163%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68804140&width=1200&height=600&coordinates=163%2C0%2C163%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/qui-gon-words-phantom-menace",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/qui-gon-words-phantom-menace",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68809129&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68809129&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/travis-barker-documentary",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/travis-barker-documentary",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.webp?id=68808941&width=1200&height=600&coordinates=0%2C62%2C0%2C63",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://nofilmschool.com/media-library/image.webp?id=68808941&width=1200&height=600&coordinates=0%2C62%2C0%2C63",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://industrialscripts.com/screenwriting-advice-cliches/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://industrialscripts.com/screenwriting-advice-cliches/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://industrialscripts.com/wp-content/uploads/2026/11/IS-Whitepaper-Screenwriting-Cliches-Boxshot.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://industrialscripts.com/wp-content/uploads/2026/11/IS-Whitepaper-Screenwriting-Cliches-Boxshot.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ryo.lu/journal/software-as-a-medium",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://ryo.lu/journal/software-as-a-medium",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ryo.lu/og/journal/software-as-a-medium.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://ryo.lu/og/journal/software-as-a-medium.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/youtube/w_728,c_limit/wFj0jbgSJmU",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/youtube/w_728,c_limit/wFj0jbgSJmU",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6504333.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6504333.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/08/28/80a983b4-4554-11ee-bee6-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/08/28/80a983b4-4554-11ee-bee6-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/evaluating/6504234.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/evaluating/6504234.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/aa7547a0-da8d-11ed-9503-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/aa7547a0-da8d-11ed-9503-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
