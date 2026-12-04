@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T06:56:31.348121+00:00",
+  "candidate_sha256": "319537bb229605e67a302180ff3dc6d09f6918cbd04f5fb603f11f87c7a0b91a",
+  "used_sha256": "458f0c06006b954871a6ef14a537bd481b6d7c6815b0b2e0de47efce57877080",
+  "previous_url_count": 4340,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/9c88f887c7d97fefa27af3f3289cf3a6e1c36cbe5c7731ba0114741bcf4666c2/MiniMax-AI/MiniMax-M4",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/9c88f887c7d97fefa27af3f3289cf3a6e1c36cbe5c7731ba0114741bcf4666c2/MiniMax-AI/MiniMax-M4",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://allenai.org/blog/molmo3",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://allenai.org/blog/molmo3",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.datocms-assets.com/64837/1796287726-image4.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.datocms-assets.com/64837/1796287726-image4.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/qwen4",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/qwen4",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+      "status": "200",
+      "content_type": "image/gif",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://linear.app/now/documents",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://linear.app/now/documents",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://webassets.linear.app/images/ornj730p/production/82032ba8452083fbf9913f98bd93ae9427fa0794-2400x1350.png?q=95&auto=format&dpr=2",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://webassets.linear.app/images/ornj730p/production/82032ba8452083fbf9913f98bd93ae9427fa0794-2400x1350.png?q=95&auto=format&dpr=2",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tldraw.dev/blog/tldraw-office",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://tldraw.dev/blog/tldraw-office",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-04-tldraw-office-a9801875aa09.jpg?v=2026-12-04",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-04-tldraw-office-a9801875aa09.jpg?v=2026-12-04",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://arktype.io/docs/blog/3.0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://arktype.io/image/blog/3.0.png?v=3",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://arktype.io/image/blog/3.0.png?v=3",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://siliconscope.calidalab.ai/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://siliconscope.calidalab.ai/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://siliconscope.calidalab.ai/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://siliconscope.calidalab.ai/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://macotron.statico.io/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://macotron.statico.io/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://macotron.statico.io/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://macotron.statico.io/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://chopper711.github.io/tokling/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://chopper711.github.io/tokling/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-04-tokling-iphone-agent-pet-5dfad041c08b.jpg?v=2026-12-04",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-04-tokling-iphone-agent-pet-5dfad041c08b.jpg?v=2026-12-04",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/yiios/ha-thinkhome-local",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/yiios/ha-thinkhome-local",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://raw.githubusercontent.com/yiios/ha-thinkhome-local/main/assets/hero_banner.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://raw.githubusercontent.com/yiios/ha-thinkhome-local/main/assets/hero_banner.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://firicon.vercel.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://firicon.vercel.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://firicon.vercel.app/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://firicon.vercel.app/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://paularterburn.com/even-more-gestures/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://paularterburn.com/even-more-gestures/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://paularterburn.com/includes/even-more-gestures/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://paularterburn.com/includes/even-more-gestures/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sspai.com/post/119957",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://sspai.com/post/119957",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://rssfile.sspai.com/2026/12/3/article/95cd8b31-6546-28e3-32bd-653dd65bd21c.jpeg?imageMogr2/auto-orient/ignore-error/1",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://rssfile.sspai.com/2026/12/3/article/95cd8b31-6546-28e3-32bd-653dd65bd21c.jpeg?imageMogr2/auto-orient/ignore-error/1",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_ClockDesigns-ezgif.com-video-t.gif?class=w1440",
+      "status": "200",
+      "content_type": "image/gif",
+      "final_url": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_ClockDesigns-ezgif.com-video-t.gif?class=w1440",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/gastrolabe-bompas-parr_dezeen_2364_sq_3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/gastrolabe-bompas-parr_dezeen_2364_sq_3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/public-buildings/memphis-art-museum-herzog-de-meuron",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/public-buildings/memphis-art-museum-herzog-de-meuron",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/2mYmTAgHRW3wB6wfKkUwyf-2000-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/2mYmTAgHRW3wB6wfKkUwyf-2000-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81566/floreale",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81566/floreale",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81566/floreale&k=b7afb5a05ffce6a54541cf55ab19b2a6&v=e29d8b7e",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81566/floreale&k=b7afb5a05ffce6a54541cf55ab19b2a6&v=e29d8b7e",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://resend.com/blog/how-email-works",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://resend.com/blog/how-email-works",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.resend.com/posts/how-email-works.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.resend.com/posts/how-email-works.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.pentagram.com/work/seeing-red-overdrawn-antalya",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.pentagram.com/work/seeing-red-overdrawn-antalya",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pentagram-production.imgix.net/896120d0-142e-40cd-8d5f-e0df4b5dedea/HP_COPart-00777_Image1_1500px.jpeg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=0%2C30%2C1500%2C937&w=900&s=1ca4aef90bf1afe9a2bbf260a5620186",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pentagram-production.imgix.net/896120d0-142e-40cd-8d5f-e0df4b5dedea/HP_COPart-00777_Image1_1500px.jpeg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=0%2C30%2C1500%2C937&w=900&s=1ca4aef90bf1afe9a2bbf260a5620186",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sspai.com/post/119984",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://sspai.com/post/119984",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://rssfile.sspai.com/2026/12/3/article/efcad8a5-8200-1947-058a-ae3ab16a7057.gif",
+      "status": "200",
+      "content_type": "image/gif",
+      "final_url": "https://rssfile.sspai.com/2026/12/3/article/efcad8a5-8200-1947-058a-ae3ab16a7057.gif",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/03/magnus-strom-ola-mattisson-pre-designed-homes/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/03/magnus-strom-ola-mattisson-pre-designed-homes/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/magnus-strom-ola-mattisson-pre-designed-homes-sq_dezeen_2364_col_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/magnus-strom-ola-mattisson-pre-designed-homes-sq_dezeen_2364_col_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://bfl.ai/blog/flux-3-1",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sprite32.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://sprite32.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://sprite32.com/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://sprite32.com/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/kling-4-0-magi-2-pika-enact-topview-ai-video-tools-filmmakers/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/kling-4-0-magi-2-pika-enact-topview-ai-video-tools-filmmakers/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/11/ai-video-tools-kling-4-0-magi-2-pika-enact-topview-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/11/ai-video-tools-kling-4-0-magi-2-pika-enact-topview-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://beforesandafters.com/2026/12/04/like-a-big-science-experiment/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://beforesandafters.com/2026/12/04/like-a-big-science-experiment/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://beforesandafters.com/wp-content/uploads/2026/11/projecthailmary_cover.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://beforesandafters.com/wp-content/uploads/2026/11/projecthailmary_cover.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://industrialscripts.com/second-act-slump/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://industrialscripts.com/second-act-slump/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://industrialscripts.com/wp-content/uploads/2026/11/IS-Whitepaper-Second-Act-Sag-Boxshot.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://industrialscripts.com/wp-content/uploads/2026/11/IS-Whitepaper-Second-Act-Sag-Boxshot.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/tweetstorm-daniel-kunka-on-being-a-productive-writer/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/tweetstorm-daniel-kunka-on-being-a-productive-writer/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/twitter.jpeg",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/twitter.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/100-western-movie-ideas",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/100-western-movie-ideas",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=64208292&width=1200&height=600&coordinates=74%2C0%2C75%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=64208292&width=1200&height=600&coordinates=74%2C0%2C75%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/ai-ai-go/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/ai-ai-go/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/AI---nahrizul-kadri-OAsF0QMRWlA-unsplash.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/AI---nahrizul-kadri-OAsF0QMRWlA-unsplash.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://microsoft.design/articles/frontier-research-redesigning-a-ux-research-organization-for-the-ai-era/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://microsoft.design/articles/frontier-research-redesigning-a-ux-research-organization-for-the-ai-era/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://microsoft.design/wp-content/uploads/2026/12/Hero_Static-1.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://microsoft.design/wp-content/uploads/2026/12/Hero_Static-1.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6504962.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6504962.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/60e81e3c-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/60e81e3c-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6505139.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6505139.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/09/30/da29e510-7f18-11ef-9237-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/09/30/da29e510-7f18-11ef-9237-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
