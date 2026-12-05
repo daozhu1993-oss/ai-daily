@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Comfy Agent 进入本地 Desktop：读取硬件与模型，让代理直接搭建和修改工作流",
+    "note": "官方新文介绍本地节点编写、模型推荐与运行前的积分估算。模型在本机生成，不代表代理服务的每一步都免费或离线。",
+    "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+    "source": "blog.comfy.org",
+    "media": "https://substackcdn.com/image/fetch/$s_!YNmN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd830e0e8-e706-404f-af9f-829287aeb974_1920x1080.png",
+    "pinned": true,
+    "so_what": "创作者先用现有工作流测一次修改和恢复，看看代理能否减少反复找节点的时间。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Ash 压缩机器人视觉语言动作模型，把端侧计算约束摆进评测表",
+    "note": "团队在 π0.5 基础上发布两个紧凑版本，并列出不同硬件上的时延与内存；小模型能装下，也未必在每台设备上都能实时运行。",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "huggingface.co",
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+    "pinned": false,
+    "so_what": "做实体设备的产品人，先拿控制周期和实际硬件测，再判断压缩后的能力够不够用。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "OpenRouter 发布编程代理使用与成本报告：模型选择可能比换代理更影响账单",
+    "note": "报告依据十月至十一月的自有平台样本，比较特定轮数与模型下的会话中位成本；使用量排名不衡量代码质量。",
+    "url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+    "source": "openrouter.ai",
+    "media": "https://openrouter.ai/blog/images/ai-coding-agents.png",
+    "pinned": false,
+    "so_what": "独立开发者把同一项任务的完成质量、重试和总费用放在一起比较，再决定默认模型。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "EVA-Bench 本周扩展多语言：英文语音评测看不见的错误，开始单独测",
+    "note": "官方将企业语音场景扩展到九种语言，针对字母数字混淆、语言性别和跨语言实体等问题设计检查。",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "huggingface.co",
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+    "pinned": false,
+    "so_what": "做多语言助手，先把本地用户常报错的名字、编号和工具动作写进评测，别只翻译英文测试题。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Wrap 给录屏留下操作日志，让代理知道何时在等待、何时已重新录过",
+    "note": "官网介绍屏幕、声音与终端事件一起记录，再由代理提出剪辑建议，默认等待用户确认。它把剪辑依据从字幕扩展到了实际操作。",
+    "url": "https://thatsawrap.video/",
+    "source": "thatsawrap.video",
+    "media": "https://thatsawrap.video/img/share-dbcd3fabad97e6f49a8a5a1ec2aee89d.jpg",
+    "pinned": true,
+    "so_what": "做产品演示和教学，先保留操作与结果的对应关系，让后续删减有清楚的参照。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Weavon 用 Rust 重做文档转换：把格式兼容、内存与 PDF 输出放在一张表里",
+    "note": "项目公开与 Pandoc 3.13 的测试对照和内置 PDF 路径；速度数字来自其指定机器与样本，替换前仍需检查自己的格式。",
+    "url": "https://weavon.org/",
+    "source": "weavon.org",
+    "media": "https://weavon.org/assets/og-card.png",
+    "pinned": false,
+    "so_what": "独立开发者搭文档自动化，可以先选包含表格、图片和特殊语法的样本，核准输出再批量迁移。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "项目管理经验：让 AI 把信息写回原有流程，而不是再增加一个入口",
+    "note": "作者围绕信息归集、风险暴露和判断留存展开，并提醒预警规则仍需人来定义。这是实践观察，不把个案改善数字当普遍效果。",
+    "url": "https://www.woshipm.com/ai/6504981.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/13/e792f2ba-d9e1-11ed-a8b0-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "团队先挑一份大家已经会看的任务表，把会议结论和依赖更新回去，观察交接是否更顺。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "英文 PDF 重排案例：翻译之前，先把丢失的段落、标题和配图找回来",
+    "note": "作者回看转换、翻译与排版的失败过程，暴露了底稿残缺和跨章术语不一致的问题；“看起来译完”仍需逐层检查。",
+    "url": "https://www.woshipm.com/ai/6505413.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/17/b3b41098-dcf5-11ed-ab4d-00163e0b5ff3.png",
+    "pinned": false,
+    "so_what": "处理自己的长文档时，把提取校验、术语、翻译和阅读器排版分开验收，减少整本返工。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Readling 开发者手记：把阅读搬进 iPhone 小组件，一次只读一百字",
+    "note": "作者从自己的阅读阻力出发，将主屏阅读、划线回顾和完整阅读器接在一起。缩小的是开始一次阅读所需的动作。",
+    "url": "https://sspai.com/post/119956",
+    "source": "sspai.com",
+    "media": "https://rssfile.sspai.com/2026/12/4/article/526b0559-2860-6387-0bcd-8212ff053352.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+    "pinned": true,
+    "so_what": "独立开发者寻找机会时，可以记录自己反复想做却没有开始的小事，先改掉入口上的一道阻力。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Raphael AI 创业回看：免费生图先带来使用，再面对持续算力与经营成本",
+    "note": "新报道回看 2025 年上线后的产品演进，用户与经营数据按报道口径；闲置硬件是其早期条件，不能把免费获客直接当盈利公式。",
+    "url": "https://www.woshipm.com/chuangye/6505484.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/14/a088c6e0-da8d-11ed-8763-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "一人公司决定免费策略前，分别算清首次体验成本、长期服务成本，以及用户愿意付费的那一层。"
+  },
+  {
+    "category": "一人公司",
+    "title": "ClearDesktop 用分组、分页与多屏记忆，整理 Windows 上每天看得见的混乱",
+    "note": "页面介绍按显示器保留布局、桌面分组和原生菜单整合。细小工具也能围绕持续发生的摩擦建立完整体验。",
+    "url": "https://semigodking.github.io/cleardesktop/",
+    "source": "semigodking.github.io",
+    "media": "https://iandaily.xyz/digest/2026-12-05-cleardesktop-windows-organizer-7328aea9e793.jpg?v=2026-12-05",
+    "pinned": false,
+    "so_what": "独立开发者做成熟系统的补充工具，可以从接上和拔下显示器这类具体时刻开始测试。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Polylute 围绕 USB DAC 做安卓播放器：把原样输出和主动调音分成两条路径",
+    "note": "开源项目介绍独立 USB 输出、采样校验与设备恢复；原样输出和均衡器等处理采用不同模式，不应混为同一种承诺。",
+    "url": "https://polylute.app/",
+    "source": "polylute.app",
+    "media": "https://polylute.app/assets/img/og-polylute-1200x630.png",
+    "pinned": false,
+    "so_what": "做小众工具，先明确目标用户最在意的一项可验证结果，再围绕日常故障把它做稳。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Motion 性能实验室发现：硬件加速是否更快，要连动画属性和主线程负载一起看",
+    "note": "官方用多设备实验解释合成层、重绘和上传开销，展示混合属性动画何时出现反直觉表现。结论不能简化成 GPU 或 JavaScript 永远更快。",
+    "url": "https://motion.dev/magazine/surprising-findings-of-motion-performance-lab",
+    "source": "motion.dev",
+    "media": "https://motion.dev/images/magazine/performance-lab-og.png",
+    "pinned": true,
+    "so_what": "产品人验收动效，在目标设备上连真实页面负载一起测，不只看空白演示的流畅程度。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Shark Jet 把吹风机改成 D 形双握把，让握持方式随使用动作变化",
+    "note": "报道介绍后握把与靠近风嘴的前握把，品牌试图兼顾快速吹干与局部造型；减轻手腕负担属于其设计主张。",
+    "url": "https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/",
+    "source": "dezeen.com",
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/hero-sharkninja-jet-hairdryer_dezeen_2364_col_0.jpg",
+    "pinned": false,
+    "so_what": "产品设计可以从用户何时改变手势与用力位置入手，检查已有形态是否仍适合那一刻。"
+  },
+  {
+    "category": "产品设计",
+    "title": "TypePart 把文字需求变成 CAD 实体，同时逐项标出哪些尺寸已经检查",
+    "note": "页面将要求拆成验证项，展示测量结果，也明确标记尚无自动检查覆盖的内容；屏幕模型与实际装配之间仍需试件。",
+    "url": "https://typepart.com",
+    "source": "typepart.com",
+    "media": "https://typepart.com/opengraph-image?7555284769bc2fe3",
+    "pinned": false,
+    "so_what": "做 AI 生成产品，把每条需求对应的证据留出来，让用户知道下一步该检查哪里。"
+  },
+  {
+    "category": "产品设计",
+    "title": "DIY Advent Calendar 用一条邀请链接，让朋友共同填满十二月的小门",
+    "note": "轻量流程把建日历、认领日期、留言与按日打开串起来；参与者各完成一件小事，才形成完整的礼物。",
+    "url": "https://www.diyadventcalendar.org/",
+    "source": "diyadventcalendar.org",
+    "media": "https://www.diyadventcalendar.org/share-card-v2.png",
+    "pinned": false,
+    "so_what": "设计社交产品时，可以先让一次邀请后的动作足够具体，再安排等待和再次打开的理由。"
+  },
+  {
+    "category": "审美提升",
+    "title": "《给狗的建筑》结集十九种设计：换一个身体尺度，重新看熟悉的空间",
+    "note": "原研哉发起的既有项目推出新书，收录建造图纸与不同设计师的回应；趣味来自认真对待动物的姿态和需要。",
+    "url": "https://www.wallpaper.com/design-interiors/architecture-for-dogs-book-kenya-hara-lars-mueller",
+    "source": "wallpaper.com",
+    "media": "https://cdn.mos.cms.futurecdn.net/WeHXTcHmHRkXUVSRnPDB3n-1920-80.jpg",
+    "pinned": true,
+    "so_what": "创作者练习设计观察，可以先换一个使用者的身高、动作与视角，再审视习以为常的比例。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Zyme 康普茶视觉：把气泡的形变，留在字母轮廓与传播排版里",
+    "note": "新收录案例结合 Gaya 和 Messina Sans Mono，以字形变化呼应发酵主题，形成可延展到包装与社交图的识别。",
+    "url": "https://fontsinuse.com/uses/81598/zyme-kombucha",
+    "source": "fontsinuse.com",
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81598/zyme-kombucha&k=6ddd32d42dec6973fbfc0fbc8ad3b865&v=8c2b53e2",
+    "pinned": false,
+    "so_what": "小品牌选字体时，可以找产品本身的一种变化方式，让文字先承担一部分表达。"
+  },
+  {
+    "category": "审美提升",
+    "title": "罗马美术学院年报用古典比例与高饱和色彩，把年度记录排成视觉叙事",
+    "note": "新收录的十一月作品从文艺复兴图像、书籍版式和信息图中取线索，再组织为当代报告的章节语言。",
+    "url": "https://fontsinuse.com/uses/81581/rufa-annual-report-2025",
+    "source": "fontsinuse.com",
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81581/rufa-annual-report-2025&k=673251f84d718cc09c566117e4406b64&v=b0929f3e",
+    "pinned": false,
+    "so_what": "内容创作者做长报告，可以先为章节安排不同的视觉节奏，让信息层级在翻页时就能被读到。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Awai no Ya 木宅在有限面积里安排抬高平台、细柱与转角采光",
+    "note": "建筑报道介绍住宅如何回应预算、边界与隐私，通过上层伸出和开窗位置处理空间关系。",
+    "url": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori/",
+    "source": "dezeen.com",
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_sq2.jpg",
+    "pinned": false,
+    "so_what": "设计师看建筑案例时，可以先画出视线、光线与人的移动，再把这种关系带回界面和画面。"
+  },
+  {
+    "category": "产品营销",
+    "title": "微预算电影如何进入 Criterion：先研究对的人，再写一封具体的邮件",
+    "note": "节目公开介绍回看创作、发行与个人联系的过程，也区分电影节入选、发行和收回成本。一次成功触达不能概括成万能模板。",
+    "url": "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/the-travel-companion.webp?id=68830814&width=1200&height=600&coordinates=0%2C39%2C355%2C239",
+    "pinned": true,
+    "so_what": "独立创作者推广作品前，先说明它为何适合这个编辑或渠道，让邮件建立在具体了解上。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Complô 酒吧把密探藏进字标，让角色和语气一路延伸到餐巾与纸杯",
+    "note": "Studio Sek 以名称里的“阴谋”组织形象、口号和动效，顾客也被邀请进入同一套轻松叙事。",
+    "url": "https://mindsparklemag.com/designs/complos-bar-identity-hides-a-fedora-wearing-spy-inside-its-wordmark",
+    "source": "mindsparklemag.com",
+    "media": "https://mindsparklemag.com/storage/media/33774/complo-bar-brand-identity-poster-and-sandwich-wrap-studio-sek-mindsparkle-mag-1.jpg",
+    "pinned": false,
+    "so_what": "小品牌可以先定一个能在每次接触里继续出现的角色或动作，让包装和文案彼此认得。"
+  },
+  {
+    "category": "产品营销",
+    "title": "We Are Rewind 与 Gorillaz 联名：把乐队视觉、老专辑与磁带载体放在一起",
+    "note": "新款音响借乐队纪念节点与 Jamie Hewlett 的视觉语言连接收藏体验；合作的说服力来自内容和载体本来就相配。",
+    "url": "https://www.wallpaper.com/tech/the-gb-001-gz-boombox-pairs-french-firm-we-are-rewind-with-globe-spanning-group-gorillaz",
+    "source": "wallpaper.com",
+    "media": "https://cdn.mos.cms.futurecdn.net/XeHz3efnerkFiAb8cHXFCm-2560-80.jpg",
+    "pinned": false,
+    "so_what": "独立品牌找合作时，先问双方放在一起能带来什么完整体验，再决定标志应当放多大。"
+  },
+  {
+    "category": "产品营销",
+    "title": "小红书内容电商观察：从客服提问和购后评价里，找回具体使用场景",
+    "note": "作者用商家案例讨论细分需求与内容表达，部分对白牌和品牌的判断较为绝对；可取的方法是先研究谁在什么情况下购买。",
+    "url": "https://www.woshipm.com/share/6505417.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/13/ff9f86b8-d9e9-11ed-bd74-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "独立产品写推广内容，可以先整理十条真实咨询，围绕用户正在犹豫的那件事做一篇演示。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《Dear Upstairs Neighbors》主创谈混合管线：手工动画保留表演，模型探索绘画质感",
+    "note": "这篇标注为付费内容的主创访谈介绍手绘前期、二维与三维动画及定制风格迁移；团队明确未把节省时间和预算作为项目重点。",
+    "url": "https://www.animationmagazine.net/2026/12/pixar-alum-connie-he-takes-us-behind-the-scenes-of-her-oscar-qualified-short-dear-upstairs-neighbors/",
+    "source": "animationmagazine.net",
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Dear-Upstairs-Neighbor.png",
+    "pinned": true,
+    "so_what": "漫剧创作者试混合制作，可以先固定角色表演与节奏，再比较模型在哪一层增加了需要的表达。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "LibTV 桌面实测分享：用 Blender 白模预演，再让视频模型接续镜头",
+    "note": "作者展示本地素材、白模、画布与后期衔接，设备表现和本地模型要求属于个人测试口径，不能保证所有电脑得到相同速度。",
+    "url": "https://www.woshipm.com/ai/6505476.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/14/91c50a22-da9e-11ed-af94-00163e0b5ff3.png",
+    "pinned": false,
+    "so_what": "多镜头漫剧先用白模核准比例、站位和机位，再把已经明确的空间关系交给生成工具。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "effects 用原生绘制生成代码视频，让代理有条件多渲染一次再修改",
+    "note": "项目以 Odin、Skia 和编码器组织画面，公开机器与负载条件，也指出全屏着色器等耗时项；这里是代码动效工具，不是端到端漫剧模型。",
+    "url": "https://effects.fipso.dev/",
+    "source": "effects.fipso.dev",
+    "media": "https://effects.fipso.dev/og.jpg?v=9c36d52544",
+    "pinned": false,
+    "so_what": "独立创作者做字幕、界面与图形段落，可以先试清晰的代码模板，把画面修改变成可重复操作。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《Lil Kev》导演谈第二季：数字制作中的手工感，怎样为人物和故事服务",
+    "note": "新访谈介绍粗粝而有控制的画风、文化经验和不同集数的视觉安排。这是传统动画参考，不宣称作品由 AI 制作。",
+    "url": "https://www.animationmagazine.net/2026/12/lil-kev-supervising-director-musa-brooker-dishes-on-s2-on-kevin-hart-animated-comedy/",
+    "source": "animationmagazine.net",
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Lil-Kev-S2-image.jpg",
+    "pinned": false,
+    "so_what": "漫剧团队定画风时，把人物气质和故事语气也写进参考说明，让美术选择有共同方向。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《Bridged》导演回看首部长片：改编旧小说之后，用充分前期应对十七天拍摄",
+    "note": "作者讲述从父亲旧手稿发展出电影，以及分镜准备、现场取舍与制作经验；十七天指拍摄日程，不是改编所用时间。",
+    "url": "https://nofilmschool.com/henry-quilici-bridged",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.png?id=68812487&width=1200&height=600&coordinates=0%2C0%2C0%2C1",
+    "pinned": true,
+    "so_what": "独立编剧写低成本项目，可以把场景、动作和制作资源一起推演，在纸上先找到最需要保住的部分。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "分场拆解方法重读：把剧本拆成事件，而不只是抄录场景标题",
+    "note": "近期阅读指南重新指向这篇旧方法文，以《飞屋环游记》示范事件、页码与人物的记录，帮助继续追查结构和主题。",
+    "url": "https://gointothestory.blcklst.com/2012/06/how-to-read-a-screenplay-part-2-the-scene-by-scene-breakdown.html",
+    "source": "gointothestory.blcklst.com",
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/03/1_ZEFDlngsc7QJ8FuFa2eLxQ.webp",
+    "pinned": false,
+    "so_what": "编剧练习时，先为每个连续事件写一句发生了什么，再回看哪些选择改变了故事方向。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《黄金三镖客》台词精读：先用声音和画面误导，再让一句话完成反转",
+    "note": "新分析围绕马刺、脚步与窗边来客的关系，说明对白如何接住已经建立的悬念，同时显露人物看待世界的方式。",
+    "url": "https://nofilmschool.com/the-good-the-bad-and-the-ugly-spurs",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68826684&width=1200&height=600&coordinates=144%2C0%2C144%2C0",
+    "pinned": false,
+    "so_what": "编剧写一句有力的台词前，先安排观众已经看见和听见了什么，让语言成为场面的结果。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《Uka-uka》导演谈童年记忆：让幽默与死亡的阴影，留在同一段经历里",
+    "note": "新访谈从祖父的工作、童年偷听和代际经验讲起，延伸到定格与 CG 制作；个人感受先形成故事内核，技术再帮助呈现。",
+    "url": "https://www.animationmagazine.net/2026/12/uka-uka-director-henri-veermae-unveils-the-hand-crafted-magic-of-his-award-winning-short/",
+    "source": "animationmagazine.net",
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/UKA-UKA_Still_03.jpg",
+    "pinned": false,
+    "so_what": "创作者从生活取材，可以先保留一个忘不掉的具体瞬间，再追问它为什么至今让人不安或发笑。"
+  },
+  {
+    "category": "产品经理",
+    "title": "生产率提高之后，为何工时未同步缩短？一篇数据叙事重问效率收益的去向",
+    "note": "作者结合历史工时、生产率和薪酬资料提出解释；不同统计口径与国家经历需要分开读，不能据此认定单一因果。",
+    "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+    "source": "teodordermendzhiev.com",
+    "media": "https://iandaily.xyz/digest/2026-12-05-why-arent-we-working-less-2d73c63db094.jpg?v=2026-12-05",
+    "pinned": true,
+    "so_what": "产品人评估提效项目，也记录省下的时间最终变成休息、质量改善还是新增任务。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Aakash 更新产品经理求职指南：先找与经历匹配的公司，再安排触达",
+    "note": "公开部分强调候选人与目标公司的匹配，以及推荐和面试叙事；样本和结果来自作者辅导经验，完整书籍需要订阅。",
+    "url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
+    "source": "news.aakashg.com",
+    "media": "https://substackcdn.com/image/fetch/$s_!aYmq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb3182-eb97-4746-8037-428997c41e5f_1456x971.png",
+    "pinned": false,
+    "so_what": "转型中的产品人先列出哪些团队最需要自己的实际经验，再用一项作品解释为什么适合。"
+  },
+  {
+    "category": "产品经理",
+    "title": "开发者记录 macOS 27.3 授权新流程：安全提示怎样帮助人理解真实权限",
+    "note": "作者批评多步警告与权限说明之间的落差，属于开发者对所见流程的记录和观点，不作为苹果所有版本行为的官方定义。",
+    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+    "source": "wojciechkulik.pl",
+    "media": "https://wojciechkulik.pl/images/covers/accessibility-permission.jpeg",
+    "pinned": false,
+    "so_what": "产品人设计授权时，让用户先知道为什么需要、会发生什么，再检查确认步骤是否真的帮助理解。"
+  },
+  {
+    "category": "产品经理",
+    "title": "即梦积分延期卡的产品观察：创作者按项目工作，使用量本来就不均匀",
+    "note": "作者从集中生成与淡旺季节奏讨论积分有效期；具体会员权益按平台当前说明核对，这里关注计费周期与真实工作的关系。",
+    "url": "https://www.woshipm.com/ai/6505411.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/14/703f6744-da9e-11ed-af94-00163e0b5ff3.png",
+    "pinned": false,
+    "so_what": "做创作订阅产品，先研究客户何时真正需要产出，让权益设计容得下准备、等待与集中交付。"
+  }
+]

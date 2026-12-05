@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-05",
+  "checked_at": "2026-12-05T01:36:23.423152+00:00",
+  "candidate_sha256": "e85e34a429abffd0421249261d5ecdc58c610d6c84210c356f696cca2349ff67",
+  "used_sha256": "2a0ddac997c63dfe8fc0c5938593ca4e16cf835e2faa619cea322279900612c7",
+  "previous_url_count": 4376,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!YNmN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd830e0e8-e706-404f-af9f-829287aeb974_1920x1080.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!YNmN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd830e0e8-e706-404f-af9f-829287aeb974_1920x1080.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://openrouter.ai/blog/images/ai-coding-agents.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://openrouter.ai/blog/images/ai-coding-agents.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://thatsawrap.video/",
+      "status": "200",
+      "content_type": "text/html;charset=UTF-8",
+      "final_url": "https://thatsawrap.video/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://thatsawrap.video/img/share-dbcd3fabad97e6f49a8a5a1ec2aee89d.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://thatsawrap.video/img/share-dbcd3fabad97e6f49a8a5a1ec2aee89d.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://weavon.org/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://weavon.org/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://weavon.org/assets/og-card.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://weavon.org/assets/og-card.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6504981.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6504981.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/e792f2ba-d9e1-11ed-a8b0-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/e792f2ba-d9e1-11ed-a8b0-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6505413.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6505413.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/17/b3b41098-dcf5-11ed-ab4d-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/17/b3b41098-dcf5-11ed-ab4d-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sspai.com/post/119956",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://sspai.com/post/119956",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://rssfile.sspai.com/2026/12/4/article/526b0559-2860-6387-0bcd-8212ff053352.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://rssfile.sspai.com/2026/12/4/article/526b0559-2860-6387-0bcd-8212ff053352.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/chuangye/6505484.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/chuangye/6505484.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/a088c6e0-da8d-11ed-8763-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/a088c6e0-da8d-11ed-8763-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://semigodking.github.io/cleardesktop/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://semigodking.github.io/cleardesktop/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-05-cleardesktop-windows-organizer-7328aea9e793.jpg?v=2026-12-05",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-05-cleardesktop-windows-organizer-7328aea9e793.jpg?v=2026-12-05",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://polylute.app/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://polylute.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://polylute.app/assets/img/og-polylute-1200x630.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://polylute.app/assets/img/og-polylute-1200x630.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://motion.dev/magazine/surprising-findings-of-motion-performance-lab",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://motion.dev/magazine/surprising-findings-of-motion-performance-lab",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://motion.dev/images/magazine/performance-lab-og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://motion.dev/images/magazine/performance-lab-og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/hero-sharkninja-jet-hairdryer_dezeen_2364_col_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/hero-sharkninja-jet-hairdryer_dezeen_2364_col_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://typepart.com",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://typepart.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://typepart.com/opengraph-image?7555284769bc2fe3",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://typepart.com/opengraph-image?7555284769bc2fe3",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.diyadventcalendar.org/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.diyadventcalendar.org/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.diyadventcalendar.org/share-card-v2.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.diyadventcalendar.org/share-card-v2.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/design-interiors/architecture-for-dogs-book-kenya-hara-lars-mueller",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/design-interiors/architecture-for-dogs-book-kenya-hara-lars-mueller",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/WeHXTcHmHRkXUVSRnPDB3n-1920-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/WeHXTcHmHRkXUVSRnPDB3n-1920-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81598/zyme-kombucha",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81598/zyme-kombucha",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81598/zyme-kombucha&k=6ddd32d42dec6973fbfc0fbc8ad3b865&v=8c2b53e2",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81598/zyme-kombucha&k=6ddd32d42dec6973fbfc0fbc8ad3b865&v=8c2b53e2",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81581/rufa-annual-report-2025",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81581/rufa-annual-report-2025",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81581/rufa-annual-report-2025&k=673251f84d718cc09c566117e4406b64&v=b0929f3e",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81581/rufa-annual-report-2025&k=673251f84d718cc09c566117e4406b64&v=b0929f3e",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_sq2.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_sq2.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/the-travel-companion.webp?id=68830814&width=1200&height=600&coordinates=0%2C39%2C355%2C239",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://nofilmschool.com/media-library/the-travel-companion.webp?id=68830814&width=1200&height=600&coordinates=0%2C39%2C355%2C239",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/complos-bar-identity-hides-a-fedora-wearing-spy-inside-its-wordmark",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/complos-bar-identity-hides-a-fedora-wearing-spy-inside-its-wordmark",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/33774/complo-bar-brand-identity-poster-and-sandwich-wrap-studio-sek-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/33774/complo-bar-brand-identity-poster-and-sandwich-wrap-studio-sek-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/tech/the-gb-001-gz-boombox-pairs-french-firm-we-are-rewind-with-globe-spanning-group-gorillaz",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/tech/the-gb-001-gz-boombox-pairs-french-firm-we-are-rewind-with-globe-spanning-group-gorillaz",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/XeHz3efnerkFiAb8cHXFCm-2560-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/XeHz3efnerkFiAb8cHXFCm-2560-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6505417.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6505417.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/ff9f86b8-d9e9-11ed-bd74-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/ff9f86b8-d9e9-11ed-bd74-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/pixar-alum-connie-he-takes-us-behind-the-scenes-of-her-oscar-qualified-short-dear-upstairs-neighbors/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/pixar-alum-connie-he-takes-us-behind-the-scenes-of-her-oscar-qualified-short-dear-upstairs-neighbors/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Dear-Upstairs-Neighbor.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Dear-Upstairs-Neighbor.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6505476.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6505476.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/91c50a22-da9e-11ed-af94-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/14/91c50a22-da9e-11ed-af94-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://effects.fipso.dev/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://effects.fipso.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://effects.fipso.dev/og.jpg?v=9c36d52544",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://effects.fipso.dev/og.jpg?v=9c36d52544",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/lil-kev-supervising-director-musa-brooker-dishes-on-s2-on-kevin-hart-animated-comedy/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/lil-kev-supervising-director-musa-brooker-dishes-on-s2-on-kevin-hart-animated-comedy/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Lil-Kev-S2-image.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Lil-Kev-S2-image.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/henry-quilici-bridged",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/henry-quilici-bridged",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68812487&width=1200&height=600&coordinates=0%2C0%2C0%2C1",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68812487&width=1200&height=600&coordinates=0%2C0%2C0%2C1",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/2012/06/how-to-read-a-screenplay-part-2-the-scene-by-scene-breakdown.html",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/how-to-read-a-screenplay-part-2-the-scene-by-scene-breakdown-d9f5a72e58ee/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/03/1_ZEFDlngsc7QJ8FuFa2eLxQ.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/03/1_ZEFDlngsc7QJ8FuFa2eLxQ.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/the-good-the-bad-and-the-ugly-spurs",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/the-good-the-bad-and-the-ugly-spurs",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68826684&width=1200&height=600&coordinates=144%2C0%2C144%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68826684&width=1200&height=600&coordinates=144%2C0%2C144%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/uka-uka-director-henri-veermae-unveils-the-hand-crafted-magic-of-his-award-winning-short/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/uka-uka-director-henri-veermae-unveils-the-hand-crafted-magic-of-his-award-winning-short/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/UKA-UKA_Still_03.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/UKA-UKA_Still_03.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-05-why-arent-we-working-less-2d73c63db094.jpg?v=2026-12-05",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-05-why-arent-we-working-less-2d73c63db094.jpg?v=2026-12-05",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!aYmq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb3182-eb97-4746-8037-428997c41e5f_1456x971.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!aYmq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb3182-eb97-4746-8037-428997c41e5f_1456x971.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://wojciechkulik.pl/images/covers/accessibility-permission.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://wojciechkulik.pl/images/covers/accessibility-permission.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6505411.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6505411.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/703f6744-da9e-11ed-af94-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/14/703f6744-da9e-11ed-af94-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
