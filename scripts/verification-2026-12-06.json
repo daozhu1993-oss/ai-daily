@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-06",
+  "checked_at": "2026-12-06T07:36:10.000735+00:00",
+  "candidate_sha256": "f289172251857e3fbb3d914f99f5ab9308682e107b32d8d82465ade92280e5b9",
+  "used_sha256": "0b70e5cb4ff53b6796780ef472e54d8cbea40fa27cc226e1fb888bb82af89650",
+  "previous_url_count": 4412,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://microsoft.github.io/FreeHand/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://microsoft.github.io/FreeHand/social-preview.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://microsoft.github.io/FreeHand/social-preview.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://andonlabs.com/evals/mmm-bench",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://andonlabs.com/mmm_bench_og.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://andonlabs.com/mmm_bench_og.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/allenai/molmo3",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://uikits.tech",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://uikits.tech/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://uikits.tech/opengraph-image?9e2eacae2c667639",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://uikits.tech/opengraph-image?9e2eacae2c667639",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6506064.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6506064.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/9c392bba-d9df-11ed-8d63-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/9c392bba-d9df-11ed-8d63-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/slchy/xiaomi-ai-glasses2grok-and-so-on",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/slchy/xiaomi-ai-glasses2grok-and-so-on",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/dc5f32ee0e51e99e496c27854c781afb9363b221e735c9002f8b5cf3aebaad07/slchy/xiaomi-ai-glasses2grok-and-so-on",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/dc5f32ee0e51e99e496c27854c781afb9363b221e735c9002f8b5cf3aebaad07/slchy/xiaomi-ai-glasses2grok-and-so-on",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://opu.sh/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://opu.sh/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opu.sh/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opu.sh/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/chuangye/6505890.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/chuangye/6505890.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/20/3338ba1a-df4b-11ed-9dfa-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/20/3338ba1a-df4b-11ed-9dfa-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://namios.dev/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://namios.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://namios.dev/og/nami.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://namios.dev/og/nami.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/Jolly-J/FilamentVault",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/Jolly-J/FilamentVault",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/d4731fae1c87c42e8dad746d24e81a3650abfd907916c65925d00d05d9e41227/Jolly-J/FilamentVault",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/d4731fae1c87c42e8dad746d24e81a3650abfd907916c65925d00d05d9e41227/Jolly-J/FilamentVault",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://getmead.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://getmead.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://getmead.app/assets/og-image.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://getmead.app/assets/og-image.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.ifanr.com/1698237",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.ifanr.com/1698237",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ASW.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ASW.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bspicesim.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://bspicesim.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bspicesim.com/assets/img/og-home.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://bspicesim.com/assets/img/og-home.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://getcatpad.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://getcatpad.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://getcatpad.com/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://getcatpad.com/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://carbonapp.eu/en",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://carbonapp.eu:443/en/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://carbonapp.eu/og-image-en.png?v=2",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://carbonapp.eu/og-image-en.png?v=2",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/kengo-kumakai-water-culture-house-copenhagen_dezeen_2364_hero_6-2048x1152.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/kengo-kumakai-water-culture-house-copenhagen_dezeen_2364_hero_6-2048x1152.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81344/zeitler-design",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81344/zeitler-design",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81344/zeitler-design&k=ba148d170456a94ad33dc7b6b32f39a8&v=920d302e",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81344/zeitler-design&k=ba148d170456a94ad33dc7b6b32f39a8&v=920d302e",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontstand.com/news/foundry-profiles/xyz-type",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://fontstand.com/news/foundry-profiles/xyz-type",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://fontstand.com/news/assets/Uploads/articles/XYZ-Type-Collaborating-Their-Way-to-a-Solution/2_WQYqW-0V__FillMaxWzEyMDAsNjMwXQ.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://fontstand.com/news/assets/Uploads/articles/XYZ-Type-Collaborating-Their-Way-to-a-Solution/2_WQYqW-0V__FillMaxWzEyMDAsNjMwXQ.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/05/ian-schrager-public-west-hollywood-hotel/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/05/ian-schrager-public-west-hollywood-hotel/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager-company_dezeen_sq1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager-company_dezeen_sq1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.ifanr.com/1698533",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.ifanr.com/1698533",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796368818603-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796368818603-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://tornikeo.com/your-attention-costs-100k/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/movie-poster-design-eye-tracking",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/movie-poster-design-eye-tracking",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68815870&width=1200&height=600&coordinates=0%2C55%2C0%2C56",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68815870&width=1200&height=600&coordinates=0%2C55%2C0%2C56",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/voycs-3d-brand-world-puts-two-people-in-conversation-at-its-centre",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/voycs-3d-brand-world-puts-two-people-in-conversation-at-its-centre",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/33750/voyc-conversation-intelligence-fintech-brand-identity-ooh-posters-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/33750/voyc-conversation-intelligence-fintech-brand-identity-ooh-posters-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6506055.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6506055.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/2ecb8e6e-da8f-11ed-aeb8-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/2ecb8e6e-da8f-11ed-aeb8-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://beforesandafters.com/2026/12/05/words-of-great-encouragement-realizing-rocky-for-project-hail-mary/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://beforesandafters.com/2026/12/05/words-of-great-encouragement-realizing-rocky-for-project-hail-mary/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://beforesandafters.com/wp-content/uploads/2026/12/21.Rocky-VFX-table-top-work-31.07.24-_frame_000913.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://beforesandafters.com/wp-content/uploads/2026/12/21.Rocky-VFX-table-top-work-31.07.24-_frame_000913.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/how-primetime-was-shot-alexa-35-at-iso-6400-a-16mm-print-dv-hidden-cameras-and-a-1982-tube-camera/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/how-primetime-was-shot-alexa-35-at-iso-6400-a-16mm-print-dv-hidden-cameras-and-a-1982-tube-camera/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/11/primetime-a24-robert-pattinson-chris-hansen-close-up.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/11/primetime-a24-robert-pattinson-chris-hansen-close-up.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/the-view-director-alli-sadegiani-shares-the-story-behind-his-oscar-qualified-short/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/the-view-director-alli-sadegiani-shares-the-story-behind-his-oscar-qualified-short/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/The-View_Still_14.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/The-View_Still_14.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://industrialscripts.com/writing-for-one-location/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://industrialscripts.com/writing-for-one-location/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://industrialscripts.com/wp-content/uploads/2026/11/IS-Whitepaper-One-Location-Boxshot.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://industrialscripts.com/wp-content/uploads/2026/11/IS-Whitepaper-One-Location-Boxshot.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/2012/06/how-to-read-a-screenplay-part-3-plotline-points-and-sequences.html",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/how-to-read-a-screenplay-part-3-plotline-points-and-sequences-563d15568b2a/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/03/1_ZEFDlngsc7QJ8FuFa2eLxQ.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/03/1_ZEFDlngsc7QJ8FuFa2eLxQ.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/production-designer-neil-patel",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/production-designer-neil-patel",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68823730&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68823730&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/grand-the-autobiography-of-gromit-as-told-to-nick-park-book-excerpt/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/grand-the-autobiography-of-gromit-as-told-to-nick-park-book-excerpt/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Grand2.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Grand2.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6505910.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6505910.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2026/12/05/c68559ee-f07d-11f1-8645-00163e4b86a1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2026/12/05/c68559ee-f07d-11f1-8645-00163e4b86a1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6505995.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6505995.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/ccb73bac-da8d-11ed-aeb8-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/ccb73bac-da8d-11ed-aeb8-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6505894.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6505894.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/e792f2ba-d9e1-11ed-a8b0-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/e792f2ba-d9e1-11ed-a8b0-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.producttalk.org/ch-11-measuring-impact/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.producttalk.org/ch-11-measuring-impact/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/2026/11/book_transparent_shadow--medium.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/2026/11/book_transparent_shadow--medium.webp",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
