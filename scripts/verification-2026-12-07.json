@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-07",
+  "checked_at": "2026-12-07T02:00:19.893055+00:00",
+  "candidate_sha256": "59ba7ca93012b006400e0b348f47a5be2698d566b54b4f5da9f73fbb5cf17ddd",
+  "used_sha256": "cdc685ae402e188596105446e1871e53494eecbc6ad83e79b8b40afc5150996a",
+  "previous_url_count": 4448,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://www.openui.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.openui.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.openui.com/og/home.jpg?v=ab061ade4a",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.openui.com/og/home.jpg?v=ab061ade4a",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32723",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32723",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/201811151614001643_47.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/201811151614001643_47.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32720",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32720",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202308291638468779_1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202308291638468779_1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-07-claude-drone-4cb79473e3d5.jpg?v=2026-12-07",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-07-claude-drone-4cb79473e3d5.jpg?v=2026-12-07",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://plannotator.ai/inbox/review/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://plannotator.ai/inbox/review/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://plannotator.ai/assets/inbox/inbox-review-og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://plannotator.ai/assets/inbox/inbox-review-og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tale.dev/",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://tale.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tale.dev/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://tale.dev/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6505993.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6505993.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/6b68f534-da8d-11ed-8c17-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/6b68f534-da8d-11ed-8c17-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://structurify.io/en/pptx-fidelity/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://structurify.io/en/pptx-fidelity/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://structurify.io/_astro/xdoc-runtime-social.B6sNECVw.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://structurify.io/_astro/xdoc-runtime-social.B6sNECVw.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://liaoji.gcdev.dev/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://liaoji.gcdev.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://liaoji.gcdev.dev/brand/og-card.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://liaoji.gcdev.dev/brand/og-card.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://cfdeck.bevelic.dev/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://cfdeck.bevelic.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cfdeck.bevelic.dev/assets/overview-demo.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://cfdeck.bevelic.dev/assets/overview-demo.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://zazai.dev/openstream/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://zazai.dev/openstream/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-07-openstream-mac-2a0d083a3200.jpg?v=2026-12-07",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-07-openstream-mac-2a0d083a3200.jpg?v=2026-12-07",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://brandship.tabwright.dev/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://brandship.tabwright.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-07-brandship-svg-508675ef6c2d.jpg?v=2026-12-07",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-07-brandship-svg-508675ef6c2d.jpg?v=2026-12-07",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://thomask.github.io/WaveformQL/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://thomask.github.io/WaveformQL/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://thomask.github.io/WaveformQL/share.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://thomask.github.io/WaveformQL/share.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://simpane.garume.work/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://simpane.garume.work/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-07-simpane-site-e5b7d03f3dfa.jpg?v=2026-12-07",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-07-simpane-site-e5b7d03f3dfa.jpg?v=2026-12-07",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ui.watermelon.sh/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://ui.watermelon.sh/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ui.watermelon.sh/og/index.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://ui.watermelon.sh/og/index.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza_dezeen_2364_hero_10.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza_dezeen_2364_hero_10.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/design-interiors/okaju-kyoto-dye-house-book",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/design-interiors/okaju-kyoto-dye-house-book",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/m5cTiHrSL2tPZ7vejwhZfb-2560-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/m5cTiHrSL2tPZ7vejwhZfb-2560-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card&k=a19d89fa4ccef2698064657ba7df89fc&v=4c52b5a7",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card&k=a19d89fa4ccef2698064657ba7df89fc&v=4c52b5a7",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-hero_dezeen_2364_col_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-hero_dezeen_2364_col_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6506119.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6506119.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/07/07/47087d62-1c97-11ee-94c6-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/07/07/47087d62-1c97-11ee-94c6-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6506078.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6506078.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/fb6ed1a4-d9dd-11ed-9d2f-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/fb6ed1a4-d9dd-11ed-9d2f-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6506080.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6506080.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/45484966-d9ea-11ed-a8b0-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/45484966-d9ea-11ed-a8b0-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81816/nature-magazine-1927-1928",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81816/nature-magazine-1927-1928",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81816/nature-magazine-1927-1928&k=c67f7733fbf8484336aa0bfd3ee8224f&v=58712539",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81816/nature-magazine-1927-1928&k=c67f7733fbf8484336aa0bfd3ee8224f&v=58712539",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6506076.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6506076.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/17/bb8a148e-dcf5-11ed-897e-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/17/bb8a148e-dcf5-11ed-897e-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://beforesandafters.com/2026/12/07/134-pages-on-the-vfx-of-backrooms/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://beforesandafters.com/2026/12/07/134-pages-on-the-vfx-of-backrooms/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://beforesandafters.com/wp-content/uploads/2026/12/backroomscover_half.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://beforesandafters.com/wp-content/uploads/2026/12/backroomscover_half.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://puszke.itch.io/asepritemodelmaker",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://puszke.itch.io/asepritemodelmaker",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://img.itch.zone/aW1nLzMzMzE4NDYwLnBuZw==/original/WPVBCq.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://img.itch.zone/aW1nLzMzMzE4NDYwLnBuZw==/original/WPVBCq.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/loren-bouchard-lifts-the-curtain-on-his-charming-new-bobs-burgers-christmas-short/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/loren-bouchard-lifts-the-curtain-on-his-charming-new-bobs-burgers-christmas-short/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Bobs-Burgers_On-the-Fort-Day-of-Christmas-0018.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Bobs-Burgers_On-the-Fort-Day-of-Christmas-0018.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://industrialscripts.com/how-to-write-theme/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://industrialscripts.com/how-to-write-theme/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://industrialscripts.com/wp-content/uploads/2026/08/image11-1024x1024.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://industrialscripts.com/wp-content/uploads/2026/08/image11-1024x1024.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/2012/06/how-to-read-a-screenplay-part-4-subplots-relationships-and-character-functions.html",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/how-to-read-a-screenplay-part-4-subplots-relationships-and-character-functions-56d347c682ae/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/03/1_ZEFDlngsc7QJ8FuFa2eLxQ.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/03/1_ZEFDlngsc7QJ8FuFa2eLxQ.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/the-grinch-christmas-monster",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/the-grinch-christmas-monster",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68805693&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68805693&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/michael-caine-quiet-american-oscar",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/michael-caine-quiet-american-oscar",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68823230&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68823230&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!J4k3!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00ceb8ae-bf0e-4f78-aecc-e8043b32db0d_2048x2048.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!J4k3!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00ceb8ae-bf0e-4f78-aecc-e8043b32db0d_2048x2048.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.producttalk.org/what-ai-changes-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.producttalk.org/what-ai-changes-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/10/what-ai-changes-atp.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/10/what-ai-changes-atp.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6505901.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6505901.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/c9/61/c9611878c80d075e12d0204fe8da49b94a60e66bcbd1faa638c7f19ebb7fd98b.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/c9/61/c9611878c80d075e12d0204fe8da49b94a60e66bcbd1faa638c7f19ebb7fd98b.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ecdlp.live/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://ecdlp.live/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ecdlp.live/og-image.png?v=6",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://ecdlp.live/og-image.png?v=6",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}

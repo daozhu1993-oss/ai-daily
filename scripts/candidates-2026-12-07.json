@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "OpenUI 提出生成式界面开放标准：一份规范同时渲染到 React、Vue、Svelte 与原生端",
+    "note": "项目提供开放协议与脚手架，让大模型直接流式输出结构化交互组件，而非大段纯文本，并支持多前端框架统一渲染。",
+    "url": "https://www.openui.com/",
+    "source": "openui.com",
+    "media": "https://www.openui.com/og/home.jpg?v=ab061ade4a",
+    "pinned": true,
+    "so_what": "做对话式 AI 应用时，先盘点用户最常重复操作的三类卡片，把自由文本回答升级成可直接点选的组件。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "YouTube 将“纯 AI 生成音乐”移出订阅分成池，同步推出声音克隆检测与下架入口",
+    "note": "据官方公告与媒体报道，新规区分“纯 AI 生成”与“AI 辅助”，纯 AI 曲目暂不下架也不涉及广告分成调整，但不再分享订阅收益并受声线克隆扫描约束。",
+    "url": "https://news.aibase.com/zh/news/32723",
+    "source": "news.aibase.com",
+    "media": "https://pic.chinaz.com/picmap/201811151614001643_47.jpg",
+    "pinned": false,
+    "so_what": "靠批量纯生成内容吃平台分成的红利正在收口，创作者需要尽快把人工创意、编排或真实声线做成不可替代部分。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "“氛围编程”赛道洗牌：估值 1 亿美元的 Anything 宣布 2027 年初停运托管与 Agent 平台",
+    "note": "行业媒体援引官方公告称，曾上线两周 ARR 破 200 万美元的 Anything 将于明年 1 月 4 日停运托管、引导用户迁至 Replit，并关停 Skydive 代理平台退还积分。",
+    "url": "https://news.aibase.com/zh/news/32720",
+    "source": "news.aibase.com",
+    "media": "https://pic.chinaz.com/picmap/thumb/202308291638468779_1.jpg",
+    "pinned": false,
+    "so_what": "前期增长快不等于留存和托管成本模型跑通，独立开发者选型第三方 AI 建站托管时务必保留随时导出与迁移的能力。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "开发者给 Claude 接上百元美元 Tello 无人机：真正决定能否起飞的是深度估计与防撞护栏",
+    "note": "作者在概念验证中用 C 解码视频、本机跑 Depth Anything V2，并加了 0.35 米硬防撞层，绝不让模型直接下发未校验飞行指令，指出实时延时与载荷才是核心约束。",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "source": "oleksgorpynich.com",
+    "media": "https://iandaily.xyz/digest/2026-12-07-claude-drone-4cb79473e3d5.jpg?v=2026-12-07",
+    "pinned": false,
+    "so_what": "把大模型接进物理世界或高风险系统时，先把确定性的安全拦截层写死在模型之外，再谈自主规划能力。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Plannotator Inbox 把代码评审做成“风险收件箱”：用自然语言定规则，让代理先排优先级",
+    "note": "工具支持按团队自定义风险条件将 PR 标为高中低三档，区分重排、移动与真实逻辑改动，并把高风险变更的评审意见直接回传给编程代理。",
+    "url": "https://plannotator.ai/inbox/review/",
+    "source": "plannotator.ai",
+    "media": "https://plannotator.ai/assets/inbox/inbox-review-og.jpg",
+    "pinned": true,
+    "so_what": "代理产码速度暴涨后，瓶颈会立刻转移到评审；先给团队写清“哪些改动算高风险”，再让模型替你做第一轮分流。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "开源项目工作台 Tale：把人类团队、共享任务和多种编程代理收进同一张看板",
+    "note": "支持自托管，允许把需求说明、文件与上下文留在共享项目里，同时把子任务派发给 Claude、Codex、Gemini 或 Cursor 在持久沙箱中并行交付。",
+    "url": "https://tale.dev/",
+    "source": "tale.dev",
+    "media": "https://tale.dev/og.png",
+    "pinned": false,
+    "so_what": "多人加多代理协作时，最怕上下文散落在各自终端里；把任务输入、交付物和人工验收收口到同一看板再提速。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "ADE 架构实测与众生相：在多个编程代理外面再包一层工作台，究竟打通了什么",
+    "note": "作者在 Mac 上实测 Orca 并梳理 Warp、Air 等产品，指出多窗口可视化调度和分支隔离已较成熟，但跨代理记忆与生态互通远未丝滑；结论基于作者单机实测。",
+    "url": "https://www.woshipm.com/ai/6505993.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/14/6b68f534-da8d-11ed-8c17-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "别急着为“统一管理壳”重构整套习惯，先看清你当前缺的是并行分支视图，还是跨工具共享上下文。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "六款办公套件 PPTX 转 PDF 还原度实测：同份幻灯片逐页对照 PowerPoint、Keynote 与开源方案",
+    "note": "基准页面公开同一份 30 页公开演示文稿在默认设置下的导出样本，支持在线逐页对比 PowerPoint、Xdoc、Keynote、Google Slides、LibreOffice 与 ONLYOFFICE。",
+    "url": "https://structurify.io/en/pptx-fidelity/",
+    "source": "structurify.io",
+    "media": "https://structurify.io/_astro/xdoc-runtime-social.B6sNECVw.png",
+    "pinned": false,
+    "so_what": "搭自动化文档或汇报流时，别只看接口能否生成文件，拿一份含复杂版式的样本文稿做逐页视觉对照再上线。"
+  },
+  {
+    "category": "一人公司",
+    "title": "聊记把微信聊天记录做成离线本机档案：支持全文搜索、静态网页导出与 MCP 接入",
+    "note": "应用面向 Windows 与 Mac，所有解析默认留在本机，支持按会话与日期检索、导出断网可读网页包、可选 Docker 自托管同步及接入编程代理 MCP。",
+    "url": "https://liaoji.gcdev.dev/",
+    "source": "liaoji.gcdev.dev",
+    "media": "https://liaoji.gcdev.dev/brand/og-card.png",
+    "pinned": true,
+    "so_what": "围绕高频却脆弱的个人数字资产做“本地可控+开放格式导出”，是一人公司极易建立信任的切入点。"
+  },
+  {
+    "category": "一人公司",
+    "title": "CFDeck 把 Cloudflare DNS、R2 图床和 Tailscale 内网收进一块本地控制台",
+    "note": "v1.0.1 正式版覆盖 macOS、Windows 与安卓，凭本机加密 Token 集中管理域名续费、解析、拖图上传 R2、内网设备 IP 与 Workers 部署，减少多后台来回切换。",
+    "url": "https://cfdeck.bevelic.dev/",
+    "source": "cfdeck.bevelic.dev",
+    "media": "https://cfdeck.bevelic.dev/assets/overview-demo.webp",
+    "pinned": false,
+    "so_what": "面向开发者的效率工具不必另起云服务，把大家每天重复切换的三五个高频操作合并到一块本地面板就足够好用。"
+  },
+  {
+    "category": "一人公司",
+    "title": "OpenStream 开源离线 Mac 语音听写：按住 Option 说话、松手落字，全程不离本机",
+    "note": "这款 MIT 开源应用仅在 Apple Silicon 本地运行模型，支持通话分说话人纪要与安全换行保护，避免长语音在聊天框或终端里误触发发送。",
+    "url": "https://zazai.dev/openstream/",
+    "source": "zazai.dev",
+    "media": "https://iandaily.xyz/digest/2026-12-07-openstream-mac-2a0d083a3200.jpg?v=2026-12-07",
+    "pinned": false,
+    "so_what": "做语音输入工具时，隐私离线是底线，“不会在终端里把半句话回车执行掉”这类防呆细节才真正留得住重度用户。"
+  },
+  {
+    "category": "一人公司",
+    "title": "BrandShip 在浏览器本地一次出齐 36 个品牌文件：拖入一个 SVG 自动生成图标与样式变量",
+    "note": "纯前端离线运行，支持抓取网页色板或上传单个 Logo SVG，直接打包站点图标、PWA 图标、分享头图、单色版与 CSS/Tailwind v4/React 变量文件。",
+    "url": "https://brandship.tabwright.dev/",
+    "source": "brandship.tabwright.dev",
+    "media": "https://iandaily.xyz/digest/2026-12-07-brandship-svg-508675ef6c2d.jpg?v=2026-12-07",
+    "pinned": false,
+    "so_what": "把独立开发者每次上线前最琐碎的半小时杂活压缩成“拖进去、下载压缩包”，极容易在社区形成口碑传播。"
+  },
+  {
+    "category": "产品设计",
+    "title": "《LLM UI Smells》总结 AI 界面常见坏味道：借电影“有动机的运镜”原则反击无意义炫技",
+    "note": "作者在 GitHub Gist 系统归纳大模型常见的紫色光晕、滥用毛玻璃、无意义视差与装饰标签，主张每个视觉元素都必须像电影运镜一样服务于信息导向和状态反馈。",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "source": "gist.github.com",
+    "media": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+    "pinned": true,
+    "so_what": "评审 AI 生成的前端页面时，逐项拷问每个动效、渐变和徽章“删掉它用户会迷路吗”，答不上来就果断删掉。"
+  },
+  {
+    "category": "产品设计",
+    "title": "WaveformQL 用两千行无依赖 Swift 重做 Finder 音频预览：按空格直接看波形和频谱",
+    "note": "这款 2.9 MB 的开源扩展不仅能一秒定位音频高潮、靠频谱识破假无损转码，还用独立 XPC 进程处理格式转换，严格守住只读无网沙箱边界。",
+    "url": "https://thomask.github.io/WaveformQL/",
+    "source": "thomask.github.io",
+    "media": "https://thomask.github.io/WaveformQL/share.jpg",
+    "pinned": false,
+    "so_what": "做系统级小插件时，克制体积、零多余权限和“不覆盖原文件”的安全感，本身就是最好的产品设计。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Simpane 把 iOS 模拟器直接嵌进 Ghostty 终端分屏：开发、日志和预览留在同一窗口",
+    "note": "工具通过共享内存按分屏实际像素渲染清晰画面，提供 React Native 一键重载与旁侧日志，免去开发者在代码终端和浮动模拟器窗口之间频繁切屏。",
+    "url": "https://simpane.garume.work/",
+    "source": "simpane.garume.work",
+    "media": "https://iandaily.xyz/digest/2026-12-07-simpane-site-e5b7d03f3dfa.jpg?v=2026-12-07",
+    "pinned": false,
+    "so_what": "高频工作流里的“切窗口”看似只要一秒，一天累计上百次就会打断心流；把相关视图收进同一视线区能带来立竿见影的顺手。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Watermelon UI 开源 React 动效组件与页面区块库，顺手为编程代理备齐 llms.txt 与 MCP",
+    "note": "平台除提供可复制的动效组件、完整页面区块与仪表盘模板外，还把目录结构开放为机器可读文档与 MCP 接口，方便人和代理共同调用。",
+    "url": "https://ui.watermelon.sh/",
+    "source": "ui.watermelon.sh",
+    "media": "https://ui.watermelon.sh/og/index.png",
+    "pinned": false,
+    "so_what": "2026 年做开源组件库或文档站，既要给人类准备清晰的视觉预览，也要给编程代理留好干净的机器入口。"
+  },
+  {
+    "category": "审美提升",
+    "title": "新加坡科学园 Geneo 落成：用 27 米高全木结构中庭把孤立实验楼连成公共广场",
+    "note": "12 月 6 日报道的新园以两千平方米胶合木大屋顶罩住核心广场，打破四十年前园区各楼被马路隔断的旧布局，营造如大教堂般的开放社交尺度。",
+    "url": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza/",
+    "source": "dezeen.com",
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza_dezeen_2364_hero_10.jpg",
+    "pinned": true,
+    "so_what": "当界面或空间显得割裂时，与其把每个模块装饰得更花哨，不如设计一个把所有区块自然连起来的公共中庭。"
+  },
+  {
+    "category": "审美提升",
+    "title": "京都百年染坊冈重《里胜》美学：把两百种藏在和服内衬里的手工型染纹样印成画册",
+    "note": "报道介绍日本“里胜”穿衣哲学——素净克制的外袍之内藏着经十至三十道型版叠印的华丽羽织里，只在脱衣转身时露出一角私密惊喜。",
+    "url": "https://www.wallpaper.com/design-interiors/okaju-kyoto-dye-house-book",
+    "source": "wallpaper.com",
+    "media": "https://cdn.mos.cms.futurecdn.net/m5cTiHrSL2tPZ7vejwhZfb-2560-80.jpg",
+    "pinned": false,
+    "so_what": "克制的界面并不意味着寡淡：把主路径保持素净，把巧思藏在空状态、微交互或展开细节里，反而更显高级。"
+  },
+  {
+    "category": "审美提升",
+    "title": "1968 年负空间铅字 Stereo 活版贺卡：去掉封闭轮廓，靠阴影线条让人眼自行补全立体感",
+    "note": "新收录活版案例展示 Karlgeorg Hoefer 耗时十年打磨的 Stereo 字体，刻意舍弃封闭外框，借助负空间与手写韵律让字母像悬浮在纸面之上。",
+    "url": "https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card",
+    "source": "fontsinuse.com",
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card&k=a19d89fa4ccef2698064657ba7df89fc&v=4c52b5a7",
+    "pinned": false,
+    "so_what": "画海报标题或图标时不必把每条边线都画满，善用留白与投影借观众大脑自动补全，画面会瞬间轻盈起来。"
+  },
+  {
+    "category": "审美提升",
+    "title": "伦敦十九世纪联排宅改造：拆除夹层、压低地面，用现浇混凝土和水磨石掏出挑高客厅",
+    "note": "建筑团队逆转老宅历次改建留下的低矮割裂感，通过下挖地坪、抽掉局部楼板和整面钢制旋转门，把自然光和庭院视野重新引回底层生活区。",
+    "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
+    "source": "dezeen.com",
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-hero_dezeen_2364_col_0.jpg",
+    "pinned": false,
+    "so_what": "重构老产品体验常像改老房子：比起继续打补丁，敢于拿掉多余层级、拉通主空间高度，往往一举解开局促感。"
+  },
+  {
+    "category": "产品营销",
+    "title": "豆包工作地铁广告拆解：给 AI 戴上工牌解决了认知门槛，但企业采购卡在组织改造",
+    "note": "文章分析豆包工作借 160 家企业工牌创意把权限、审计等 B 端术语翻译成日常语言，并列出个人与团队/企业席位报价，指出企业真正缺的是 AI 入职后的流程重构方案。",
+    "url": "https://www.woshipm.com/share/6506119.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/07/07/47087d62-1c97-11ee-94c6-00163e0b5ff3.jpg",
+    "pinned": true,
+    "so_what": "把复杂 To B 功能推向大众视野时，先找一个日常可感的视觉隐喻降低解释成本，再准备好面向决策层的落地路线图。"
+  },
+  {
+    "category": "产品营销",
+    "title": "小微生意用 AI 现状调查：97.4% 听说过，真正装进经营流程的仅约 6%",
+    "note": "文章援引赛迪智库对约 1.9 亿小微经营者的调研，并对比 12 元/小时数字人直播与外贸 AI 拓客样本；案例增长数据按对应平台与服务商公开口径。",
+    "url": "https://www.woshipm.com/ai/6506078.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/13/fb6ed1a4-d9dd-11ed-9d2f-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "面向中小商家推广 AI 工具别大谈宏观趋势，直接拿一个可次日看数据的单点环节（如素材、询盘或客服）帮对方算清投入产出。"
+  },
+  {
+    "category": "产品营销",
+    "title": "AI 降低内容产能门槛后，品牌为什么反而更难被记住：更新频率替代不了清晰观点",
+    "note": "文章援引 Living Group 观点指出“被看见不等于被记住”——当团队被日更指标推着批量生产平庸内容，反而会稀释品牌独特性与长期信任。",
+    "url": "https://www.woshipm.com/share/6506080.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/13/45484966-d9ea-11ed-a8b0-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "独立创作者用 AI 辅助日更时，宁可减少发稿条数，也要确保每篇至少留下一句别人说不出的明确判断。"
+  },
+  {
+    "category": "产品营销",
+    "title": "1927 年《Nature》杂志复古标题排版档案：看百年前期刊如何用花体混排建立刊物识别",
+    "note": "12 月 6 日收录的原刊扫描展示百年前杂志如何用 Kennerley Italic 大写、小型大写与花饰字母组合标题，再以规整罗马体副标稳住信息层级。",
+    "url": "https://fontsinuse.com/uses/81816/nature-magazine-1927-1928",
+    "source": "fontsinuse.com",
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81816/nature-magazine-1927-1928&k=c67f7733fbf8484336aa0bfd3ee8224f&v=58712539",
+    "pinned": false,
+    "so_what": "做系列专栏或图文封面，固定一套极具辨识度的标题排版规则，比每期临时换风格更能积累品牌资产。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "出海游戏老兵押注 AI 短剧平台 Anamana：单剧算力成本压至 2900 美元内，但海外热榜仍由实拍主导",
+    "note": "文章复盘 Gamehaus 拟 2660 万美元收购 Anamana 控股方约 56% 股权及平台披露的半月破百万美元流水与单剧算力账，同时引述 MPA 报告：AI 已占出海新剧 75%，但多平台 Top 50 仍由真人实拍主导。",
+    "url": "https://www.woshipm.com/ai/6506076.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/17/bb8a148e-dcf5-11ed-897e-00163e0b5ff3.png",
+    "pinned": true,
+    "so_what": "AI 已经把短剧试错成本打到四位数，但商业胜负不在“能批量生成”，而在能否借题材洞察与付费节奏跑出留存爆款。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "A24 恐怖长片《Backrooms》134 页视效特刊导览：从 YouTube 的 Blender 短片走向院线长片",
+    "note": "特刊导览介绍 16 岁起用 Blender 在 YouTube 创作伪纪录片短片的 Kane Parsons，如何在 A24 长片中延续亲手制作流程并与视效团队协作；本文为传统三维视效电影参考，并非 AI 生成。",
+    "url": "https://beforesandafters.com/2026/12/07/134-pages-on-the-vfx-of-backrooms/",
+    "source": "beforesandafters.com",
+    "media": "https://beforesandafters.com/wp-content/uploads/2026/12/backroomscover_half.jpg",
+    "pinned": false,
+    "so_what": "个人创作者不必等大预算才开拍，先用轻量三维流程在短片里跑通独特世界观与镜头语法，本身就能长成大项目门票。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Aseprite Model Maker 3D 插件上线：直接在像素画软件里建低模、展像素对齐 UV 并手绘贴图",
+    "note": "独立作者为像素画软件加入类 Blender 多边形建模与像素级 UV 展开，支持导出 `.obj`；作者坦诚借助 AI 辅助优化性能，并提示老电脑高倍缩放时稳定性仍在打磨。",
+    "url": "https://puszke.itch.io/asepritemodelmaker",
+    "source": "puszke.itch.io",
+    "media": "https://img.itch.zone/aW1nLzMzMzE4NDYwLnBuZw==/original/WPVBCq.png",
+    "pinned": false,
+    "so_what": "做风格化复古像素漫剧或 2.5D 短片时，这种把低模与像素手绘合二为一的小工具能大幅减少跨软件导出摩擦。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《开心汉堡店》主创谈圣诞动画短片：在停播季回归 60 年代节日特辑般的轻巧手绘叙事",
+    "note": "12 月 6 日访谈中，主创 Loren Bouchard 谈及如何从去年的 YouTube 节日歌曲升级为独立动画短片，借紧凑体量找回经典节日特辑的温情节奏；本文为传统二维动画参考，并非 AI 生成。",
+    "url": "https://www.animationmagazine.net/2026/12/loren-bouchard-lifts-the-curtain-on-his-charming-new-bobs-burgers-christmas-short/",
+    "source": "animationmagazine.net",
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Bobs-Burgers_On-the-Fort-Day-of-Christmas-0018.jpg",
+    "pinned": false,
+    "so_what": "长篇连载间隙不妨做两三分钟的番外短片，用低压力的节日或日常小切口测试新节奏、维系观众情感连接。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《异形》主题编织拆解：别在第二幕安排角色背诵主旨台词，把主题做成贯穿全片的对抗问题",
+    "note": "文章对比直白“主题演讲”与《异形》的做法，拆解后者如何将“人类制度在宇宙自然面前的无力”化作十二个情节点与冲突；原文为会员电子书页面，本条仅据公开导读与节选整理。",
+    "url": "https://industrialscripts.com/how-to-write-theme/",
+    "source": "industrialscripts.com",
+    "media": "https://industrialscripts.com/wp-content/uploads/2026/08/image11-1024x1024.png",
+    "pinned": true,
+    "so_what": "写剧本别急着借角色之口讲大道理，把想探讨的主题改写成一道没有标准答案的困境，让每个场景都逼人物做选择。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "剧本精读法重温（第四篇）：把副线当作人物关系网来拆，才能同时管住节奏与情感厚度",
+    "note": "这篇由近期阅读指南引用的旧方法文指出，梳理主角与所有核心配角的关系演变就是副线的真正位置，副线不仅调节主线节奏，更承担人物转变的情感支点。",
+    "url": "https://gointothestory.blcklst.com/2012/06/how-to-read-a-screenplay-part-4-subplots-relationships-and-character-functions.html",
+    "source": "gointothestory.blcklst.com",
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/03/1_ZEFDlngsc7QJ8FuFa2eLxQ.webp",
+    "pinned": false,
+    "so_what": "觉得故事只剩赶情节、缺人味时，单独拉出主角和一位配角的全部对手戏连着读，检查这段关系有没有经历起承转合。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "格林奇为何是最成功的圣诞怪物：从童书到真人妆造，拆解反派“可怖又可爱”的性格反差",
+    "note": "12 月 3 日分析文章回顾苏斯博士原著、1966 年动画特辑与 2000 年真人版，拆解怪物恐怖元素如何与夸张喜剧感叠加，让反派既具威胁又让人忍不住喜欢。",
+    "url": "https://nofilmschool.com/the-grinch-christmas-monster",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.png?id=68805693&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+    "pinned": false,
+    "so_what": "塑造讨喜的反派或怪人主角，可以给他们一个听起来荒唐却在自身逻辑里无比认真的执念，反差自然就出来了。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "迈克尔·凯恩《沉静的美国人》角色与表演复盘：拿掉所有装饰性演法，反而最贴近复杂主角",
+    "note": "文章悼念 93 岁离世的迈克尔·凯恩，回顾他起初认为自己与格雷厄姆·格林笔下的疲惫记者格格不入，最终却以极度克制的减法演法立住人物并力争院线上映。",
+    "url": "https://nofilmschool.com/michael-caine-quiet-american-oscar",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68823230&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+    "pinned": false,
+    "so_what": "写复杂成熟的主角时，少给对方安排情绪爆发的廉价独白，多用克制的沉默、回避和微小动作暴露内心裂痕。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Lenny 播客拆解增长最快岗位“前线部署工程师”：一年招聘涨四倍，为什么 Serval 至今零 PM",
+    "note": "12 月 6 日播客导读访谈 Serval 早期前线部署工程师 Jack Gaul，聊到 FDE 招聘年增 400%、核心能力与拒绝客户的技巧，并探讨为何走向一线部署正成为 PM 重要转型路径；完整节目需订阅或收听音频。",
+    "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+    "source": "lennysnewsletter.com",
+    "media": "https://substackcdn.com/image/fetch/$s_!J4k3!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00ceb8ae-bf0e-4f78-aecc-e8043b32db0d_2048x2048.png",
+    "pinned": true,
+    "so_what": "AI 产品越来越难靠闭门画原型猜中客户真实流程，产品经理把一只脚伸进一线交付现场，反而最能拿到真实需求定义权。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Teresa Torres 播客反思“AI 改变一切”：AI 很少制造新问题，只是放大团队原有的测试与流程漏洞",
+    "note": "播客笔记梳理了“AI 写码淹没团队”“Scrum 已死”等热议说法，指出未测代码泛滥暴露的是原本就缺自动化测试，用好代理反而需要更清晰的对齐、评审与度量。",
+    "url": "https://www.producttalk.org/what-ai-changes-all-things-product-podcast-with-teresa-torres-petra-wille/",
+    "source": "producttalk.org",
+    "media": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/10/what-ai-changes-atp.webp",
+    "pinned": false,
+    "so_what": "团队用上 AI 后如果返工更多，别先怪模型不稳定，先查验收标准、回归测试和任务边界是不是本来就没建好。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Cognition 估值报道背后的企业算账逻辑：当编程代理接手持续维护，软件采购开始和外包算同一笔账",
+    "note": "文章结合 Cognition 披露的双端同步与页面定时巡检机器人案例以及花旗财报口径，提醒不要把“照着既有版本维护”夸大成无需产品团队从零定义需求。",
+    "url": "https://www.woshipm.com/ai/6505901.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/wp-files/sha256/c9/61/c9611878c80d075e12d0204fe8da49b94a60e66bcbd1faa638c7f19ebb7fd98b.png",
+    "pinned": false,
+    "so_what": "评估 B 端 AI 工具价值时，别只和传统软件席位费比价，算清它接手持续维护与外包交付后省下的真实总账。"
+  },
+  {
+    "category": "产品经理",
+    "title": "ecdlp.live 公开椭圆曲线实时破解速度榜：把抽象的密码学风险变成人人可读的公开金丝雀",
+    "note": "这个开源 Rust 实时榜单覆盖 12 条素域曲线与 6 条配对曲线，从浏览器 36 位热身一路排到 Ed25519、secp256k1 与 P-256 生产级金丝雀，直观标尺化当前算力边界。",
+    "url": "https://ecdlp.live/",
+    "source": "ecdlp.live",
+    "media": "https://ecdlp.live/og-image.png?v=6",
+    "pinned": false,
+    "so_what": "当团队需要向老板或客户解释一项长期技术风险时，学着做一个持续更新的可观测进度尺，比口头反复预警有效得多。"
+  }
+]
