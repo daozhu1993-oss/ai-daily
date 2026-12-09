@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Google DeepMind 发布 Nano Banana 3：支持对象分离、可编辑图层与透明背景，生图进入精细控图时代",
+    "note": "12 月 8 日官方发布新一代图像模型，支持选中任意主体单独编辑而不扰动画面其余部分，并支持图层拆分与多轮人物一致性，已接入 Gemini、AI Studio、Adobe 与 Figma。",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "source": "deepmind.google",
+    "media": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+    "pinned": true,
+    "so_what": "设计稿与漫剧分镜终于不必因为改一个小物件重画整张图，把透明通道和分图层能力接进工作流能直接减少返工。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "OpenRouter 发布 2026 年度 AI 报告：平台周流量飙至 250 万亿 Token，代理调用占比已从 19% 涨至 79%",
+    "note": "报告基于全年 3.1 千万亿 Token 平台账本指出，自 9 月底以来每周处理量已超前一年总和，且自主代理 API 密钥在 11 月贡献了 79% 的调用量；统计口径基于 OpenRouter 自有流量。",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "source": "openrouter.ai",
+    "media": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
+    "pinned": false,
+    "so_what": "软件的使用主体正在从“人对着对话框打字”切向“后台代理连续调工具”，产品接口与计费设计都该按机器高频调用重算。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Claude Code 工程手记：给前沿模型“松绑”，昨天补短板的提示词套路今天可能正在拖慢效果",
+    "note": "12 月 8 日工程文章梳理了多类已过时的脚手架反模式（如强迫模型执行冗长自检仪式），提醒随模型升级定期删掉多余束缚，并开源 `harness-audit` 与 `prompt-audit` 检查命令。",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "source": "claude.dev",
+    "media": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png",
+    "pinned": false,
+    "so_what": "每次底层模型换代时，别只顾着往系统提示词里继续加规则，先做一轮减法审计，删掉已经失效的防御性指令。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "苹果研究院开源实验性交互视频模型 FastFrames：480p 响应延迟压低至 14 至 36 毫秒",
+    "note": "12 月 8 日论文开源 14B 与 1.3B 两档权重，瞄准 50 至 60 毫秒人眼延迟临界点，在单卡与八卡 B200 上分别录得 36ms 和 14ms；目前属实验研究，暂不支持苹果自研芯片。",
+    "url": "https://news.aibase.com/zh/news/32778",
+    "source": "news.aibase.com",
+    "media": "https://upload.chinaz.com/2026/1209/6393240313568963583966895.jpg",
+    "pinned": false,
+    "so_what": "当交互式视频的响应速度逼近游戏帧率，短剧、漫剧与轻游戏之间的体验边界会被重新画线，值得持续盯紧端侧进展。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Shopify 黑五前 90 天用代理舰队重写店面渲染引擎：从 20 条用例跑到支撑日均 800 亿次请求",
+    "note": "12 月 8 日工程博客复盘团队如何把原 Ruby 行为录制成可执行规范，让 AI 代理舰队在 90 天内将承载全网 5.5% 站点的店面渲染器重写为 Rust 并上线迎战黑五大促。",
+    "url": "https://shopify.engineering/rust",
+    "source": "shopify.engineering",
+    "media": "https://cdn.shopify.com/b/shopify-brochure2-assets/b3158a69087da4de38c02b5a4d026ada.jpg",
+    "pinned": true,
+    "so_what": "让代理承担核心系统重构的前提不是更长的提示词，而是先沉淀一套能自动判对错的旧系统行为测试集。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "别再像训下属一样给 AI 下死命令：用“松弛式协作”在探索期过招、在卡壳时暴露盲区",
+    "note": "作者结合近一年项目实践指出，发号施令只适合明确执行，创意和方案探索期需要来回过招并允许安全暴露“我卡住了”，才能跳出自我重复。",
+    "url": "https://www.woshipm.com/ai/6507077.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/14/7ca76bb8-da8e-11ed-aeb8-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "遇到需求方向模糊或写稿卡壳时，先别急着让 AI 给三个方案，直接把犹豫和盲区摊给它当思维陪练。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "LimitRing 在 Mac 菜单栏与 iPhone 上一圈看清 AI 额度：支持 Claude、Codex、Gemini 与 Grok",
+    "note": "软件读取本机 CLI 配置，用双环直观展示 5 小时与每周额度及重置倒计时，凭据留在本地；Mac 免费版已签名但暂未通过苹果公证，iOS 同步版暂未上架大陆区商店。",
+    "url": "https://guozhiyanji.cn/limitring/",
+    "source": "guozhiyanji.cn",
+    "media": "https://iandaily.xyz/digest/2026-12-09-limitring-15368c8b6b8c.jpg?v=2026-12-09",
+    "pinned": false,
+    "so_what": "多订阅多代理并行干活时，把额度窗口和重置节奏挂在视线边角，能少掉不少任务跑到一半撞限额的烦躁。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Strata 0.2.29 发布：6 GB 显存即可本地提速运行 Qwen4-35B-A3B 开源大模型",
+    "note": "12 月 8 日报道显示，本地推理工具继续下探消费级显卡门槛，继此前支持 4 GB 显存跑小模型后，新版把 35B MoE 模型的本地门槛压进 6 GB 显存区间。",
+    "url": "https://www.appinn.com/strata-0-2-29/",
+    "source": "appinn.com",
+    "media": "https://static3cdn.appinn.com/images/2026/12/Strata-6GB-本地运行-Qwen4-35B.jpg",
+    "pinned": false,
+    "so_what": "对注重隐私或需要离线批处理草稿的独立创作者，消费级笔记本跑起中等能力开源模型正从折腾变成日常选项。"
+  },
+  {
+    "category": "一人公司",
+    "title": "tldraw 随笔：当代理把公网变成喧嚣荒原，下一代软件和社群正退回高信任小房间",
+    "note": "文章借“互联网黑暗森林”理论指出，开放网页正被抓取与代理噪音淹没，而当人群退入邮件通讯、私密群组等高信任小网络后，软件反而能解锁公网不敢做的协作形态。",
+    "url": "https://tldraw.dev/blog/high-trust-networks",
+    "source": "tldraw.dev",
+    "media": "https://cdn.sanity.io/images/ij3ytvrl/production/65854e90e1aba1db50c114abe0e15bbf329dc6ea-2395x1406.jpg?w=1200&fit=max",
+    "pinned": true,
+    "so_what": "一人公司不必硬卷公域流量池，先为几十到几百位彼此信任的同行做好一块安静、顺手的小房间工具同样有生意。"
+  },
+  {
+    "category": "一人公司",
+    "title": "字节阿里前员工出海做 AI 陪伴故事平台 Tipsy Chat：不到 50 万日活做到 1700 万美元 MRR 且已盈利",
+    "note": "报道对比 Character.AI 破产保护，拆解 Tipsy Chat 如何借“活进自己的故事”场景互动、多模型自选和按记忆容量分层计费跑出高变现；营收与日活数据按报道及公开信息口径。",
+    "url": "https://www.woshipm.com/chuangye/6507050.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/13/f7adcde6-d9e1-11ed-9d7a-00163e0b5ff3.jpg",
+    "pinned": false,
+    "so_what": "垂直消费产品未必靠千万级免费日活取胜，把情绪投入做成可延续的互动故事和清晰付费台阶，小体量也能跑出高毛利。"
+  },
+  {
+    "category": "一人公司",
+    "title": "开源轻量 Postgres 客户端 Postbird v0.9.3：用 Electrobun 重写提速，内置隐私优先 SQL 助手",
+    "note": "这款 MIT 开源跨平台工具（官网披露累计逾 18.7 万下载）结合瞬时启动、JSONB 树形编辑、实时连接监控与 Cmd+K SQL 助手，覆盖 macOS、Windows 与 Linux。",
+    "url": "https://postbirdapp.com/",
+    "source": "postbirdapp.com",
+    "media": "https://postbirdapp.com/assets/og-image.png",
+    "pinned": false,
+    "so_what": "在成熟开发工具赛道里，把“秒开、省内存、支持现代字段编辑”叠加克制的快捷键 AI 辅助，依然有很强替代力。"
+  },
+  {
+    "category": "一人公司",
+    "title": "独立开发者开源三款纯 Swift 小工具：剪贴板历史、访达右键增强与本地邮件对照翻译",
+    "note": "三款 MIT 开源且已通过苹果公证的免费 Mac 应用体积均在 1 MB 左右，零数据上传，自动避开密码管理器内容并复用系统本机翻译，面向 macOS 26 及 Apple 芯片。",
+    "url": "https://hanbin.life/software/",
+    "source": "hanbin.life",
+    "media": "https://hanbin.life/images/studio-og.jpg",
+    "pinned": false,
+    "so_what": "把日常顺手解决自己痛点的微型工具打包成同一风格家族开源发布，是独立开发者积累个人口碑最稳的方式。"
+  },
+  {
+    "category": "产品设计",
+    "title": "前 Meta 穿戴工程师创立 Sandbar 推出语音速记戒指 Stream：轻按食指侧滑块即录音整理待办",
+    "note": "12 月 8 日报道的智能戒指采用铝材与树脂机身内置弧形电池，佩戴于食指、单手按压侧面玻璃触控板即可录音并由配套 App 自动整理成清单与日程，强调如义肢般自然贴身。",
+    "url": "https://www.dezeen.com/2026/12/08/sandbar-stream-ai-smart-ring/",
+    "source": "dezeen.com",
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/sandbar-stream-wearable-ring_dezeen_2364_sq-2.jpg",
+    "pinned": true,
+    "so_what": "好的 AI 硬件交互不是把手机塞进更小的屏幕，而是把“捕捉灵感的动作”缩减到不打断当下生活的零点五秒一按。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Fontwerk 发布等宽字体 Pangea Mono：打破单一代码字逻辑，给固定网格配上两套光学字号",
+    "note": "柏林字体设计师 Christoph Koeberlin 将等宽字体拆成两套光学尺寸：Text 版更透气中性、专为代码和界面正文阅读设计，常规版则更紧凑且保留鲜明字形性格。",
+    "url": "https://mindsparklemag.com/designs/pangea-mono-gives-the-typewriter-grid-two-optical-sizes",
+    "source": "mindsparklemag.com",
+    "media": "https://mindsparklemag.com/storage/media/33677/pangea-mono-monospaced-typeface-cover-fontwerk-type-design-mindsparkle-mag-1.jpg",
+    "pinned": false,
+    "so_what": "做技术产品界面别把所有数字、代码和标题全丢进同一款等宽字，按“正文耐看”和“标题抓眼”区分光学字号，界面质感立升。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Taptet 把 Mac 触控板变成不会弹错音的乐器：你只管敲节奏，软件替你接住每个音高",
+    "note": "软件内置 25 首曲目并支持导入 MIDI，用户在触控板或键盘上只负责掌握节拍，每个落点自动对齐调内正确音高，漏拍时伴奏继续推进，采用免费试用加买断制。",
+    "url": "https://taptet.com/",
+    "source": "taptet.com",
+    "media": "https://taptet.com/images/social.jpg?v=202611171000",
+    "pinned": false,
+    "so_what": "给外行做创作工具的绝佳心法：把最容易挫败人的技术门槛（音准）替用户兜住，把最有成就感的表达权（节奏）完整留给用户。"
+  },
+  {
+    "category": "产品设计",
+    "title": "设计师 Yuri Suzuki 在伦敦搭出微缩声音游乐园 Onomatopia：把听觉好奇心做成可触摸装置",
+    "note": "12 月 8 日报道介绍这位声音设计师如何从早期未来主义乐园与乌托邦城市取灵感，将抽象声学实验转译成老少皆能动手触发的实体交互游乐场。",
+    "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
+    "source": "itsnicethat.com",
+    "media": "https://m.itsnicethat.com/original_images/Harmony_in_Motion1.jpg?class=w1440",
+    "pinned": false,
+    "so_what": "当屏幕交互越来越同质化时，给核心操作配上克制、可预期的声学与触觉反馈，能瞬间拉开产品的记忆点。"
+  },
+  {
+    "category": "审美提升",
+    "title": "日本北本单层住宅：压低深挑檐并斜向落位，用半透明阳光房把乡间田野接进客厅",
+    "note": "12 月 8 日报道的日本乡间民宅由泷泽茂雄建筑事务所设计，借斜向布局打开四面景观，以压低屋檐、缘侧和聚碳酸酯阳光房模糊室内外边界，营造出超越面积的纵深感。",
+    "url": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto/",
+    "source": "dezeen.com",
+    "media": "https://static-2026.dezeen.com/uploads/2026/11/house-in-kitamoto-Shigeo-Takizawa-Architects_dezeen_2364_col_hero.jpg",
+    "pinned": true,
+    "so_what": "有限画幅想显出开阔感，不必硬塞更多元素，善用半透明过渡层和斜向透视把外部环境“借”进画面里。"
+  },
+  {
+    "category": "审美提升",
+    "title": "基辅疗愈空间 Dosvit：在 188 平清水混凝土里用垂帘、木框织物和柔光搭出城市避风港",
+    "note": "Bude Architects 在两层建筑内将粗粝混凝土与柔和布帘、木框织物及克制照明并置，让不同练习房间在统一极简基调里呈现出各自安定的情绪温度。",
+    "url": "https://www.wallpaper.com/architecture/dosvit-kyiv-wellness",
+    "source": "wallpaper.com",
+    "media": "https://cdn.mos.cms.futurecdn.net/EA3PCxF7i2C3Wg5ssyytvk-2560-80.jpg",
+    "pinned": false,
+    "so_what": "冷硬材质并不必然显得冰冷，只要在视线和皮肤接触的界面引入柔软织物与低色温漫反射光，就能建立很强的安定感。"
+  },
+  {
+    "category": "审美提升",
+    "title": "雅典独立摄影出版社 Void 十年：不为迎合市场妥协，用古怪讲究的装帧替艺术家出书",
+    "note": "12 月 8 日十周年专访回顾这家独立社如何自筹资金出版欧格斯·兰斯莫斯剧照书与谢德庆作品集，坚持“按自己希望被对待的方式善待创作者”的出版原则。",
+    "url": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
+    "source": "itsnicethat.com",
+    "media": "https://m.itsnicethat.com/original_images/Void-Publishing-ItsNiceThat-7.jpg?class=w1440",
+    "pinned": false,
+    "so_what": "小团队想在十年维度上建立不可替代的品位护城河，靠的不是追每一波流行风格，而是敢为真正打动自己的冷门好作品买单。"
+  },
+  {
+    "category": "审美提升",
+    "title": "沃克设计三年展《超越物质主义》视觉系统：用极窄大写字铺满橙色展墙与砖面外立面",
+    "note": "12 月 8 日收录案例展示 Arch Extra Compressed 窄长无衬线与 Signifier 衬线的搭配，将紧密排布的大写字从建筑外立面一路延展到橙色入口墙和画册书脊。",
+    "url": "https://fontsinuse.com/uses/81640/walker-design-triennial-beyond-materialism",
+    "source": "fontsinuse.com",
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81640/walker-design-triennial-beyond-materialism&k=1504cb004d27c329ca6da772fb3df759&v=b362f3e1",
+    "pinned": false,
+    "so_what": "做专题页或线下活动视觉时，选一款极具张力的窄长标题字贯穿外景、主屏和目录，再配稳重衬线托底，省去多余装饰。"
+  },
+  {
+    "category": "产品营销",
+    "title": "2026 营销 Agent 三层账单盘点：卖工具和效率已成红海，靠真成交分账四个月跑出千万 ARR",
+    "note": "文章把营销 AI 拆成内容生成、投放分发与成交结果三层，指出前两层拥挤而第三层几乎空仓，并举 K2 Lab 旗下 Moras 不收订阅费、按真订单分佣的案例；ARR 数据按报道口径。",
+    "url": "https://www.woshipm.com/chuangye/6506957.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/14/7791bb84-daa1-11ed-aee8-00163e0b5ff3.png",
+    "pinned": true,
+    "so_what": "在客户对“又一个 AI 订阅工具”产生疲劳时，敢把收费模式从卖账号推进到按可核验结果分账，往往能直接破局。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Auge 给米兰汉堡 Burgez 做的浮夸金箔品牌：不装极简克制，把快餐张扬感直接拉满",
+    "note": "12 月 8 日设计评论拆解这套反极简的餐饮视觉：毫不掩饰快餐的张扬、粗犷与炫目质感，反而把这一套流行符号做到极度精致，在一众“性冷淡汉堡店”里杀出重围。",
+    "url": "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/",
+    "source": "bpando.org",
+    "media": "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-art-direction-photography.jpeg",
+    "pinned": false,
+    "so_what": "品牌定位最怕两边不靠：如果产品卖的就是放纵、爽感或热闹情绪，与其硬套高级极简模板，不如把核心气质做透。"
+  },
+  {
+    "category": "产品营销",
+    "title": "投资机构 Founders Future 视觉重塑：把字母 F 折成一枚登山扣，跳出传统金融刻板印象",
+    "note": "设计工作室 anagram 将首字母 F 演化为阶梯状登山扣符号，搭配深林绿与亮绿及“陪伴野心抵达新地平线”口号，把枯燥的投后支持转译为可感知的攀登保护点。",
+    "url": "https://mindsparklemag.com/designs/a-carabiner-drawn-from-the-letter-f-anchors-founders-futures-new-identity",
+    "source": "mindsparklemag.com",
+    "media": "https://mindsparklemag.com/storage/media/33886/founders-future-carabiner-logo-blue-rope-brand-identity-anagram-mindsparkle-mag-1.jpg",
+    "pinned": false,
+    "so_what": "专业服务机构想摆脱冰冷西装味，先从客户最真实的旅程里找一件具体器物当品牌锚点，比写十句空泛愿景更管用。"
+  },
+  {
+    "category": "产品营销",
+    "title": "豆包对话框内测买演唱会门票实测：已接通抖音生活服务票务，但热门演出覆盖仍受平台供给限制",
+    "note": "作者 12 月 8 日实测在对话窗购票，发现周杰伦场次无法购买而王力宏场次可下单抢票，底层依赖抖音生活服务票务体系；结论为单次实测快照，凸显对话入口仍受供应链覆盖制约。",
+    "url": "https://www.woshipm.com/ai/6507123.html",
+    "source": "woshipm.com",
+    "media": "https://tu.aixq.cc/wp-content/uploads/2026/12/01-b8625bface.jpg",
+    "pinned": false,
+    "so_what": "评估大模型做交易入口的真实转化力，别只看演示里“一句话下单”有多丝滑，先查它背后到底接入了多少头部稀缺供给。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "谷歌 Gemini Notebook 基于 Nano Banana 3 上线多格漫画：资料一键转连环画，支持简体中文与逐页精修",
+    "note": "12 月 9 日报道称，更名后的 Gemini Notebook 新增漫画工作台，提供默认、水彩、可爱、奇幻及自定义画风，支持简体中文、横纵版式、逐页修改与 PDF 导出；来源为媒体转述官方公告。",
+    "url": "https://news.aibase.com/zh/news/32783",
+    "source": "news.aibase.com",
+    "media": "https://upload.chinaz.com/2026/1209/6393240476097620553983697.jpg",
+    "pinned": true,
+    "so_what": "知识科普、绘本样稿和分镜前置沟通又多了一把快刀：先把资料转成初版连环画，再利用逐页修改把分镜节奏调准。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "广电总局微短剧分档新规拆解：划定 A/B/C/D 四档与 11 条算法负面清单，换皮量产将被断流",
+    "note": "文章整理 11 月两份管理提示与 12 月 1 日治理通稿（下线有害低俗 19.5 万部次、清理同质化 28 万部次），指出 C 档虽不下架但彻底无缘推荐池，纯充值冲榜和焦虑钩子被算法拦截。",
+    "url": "https://www.woshipm.com/ai/6506965.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2024/07/30/60d5152a-4e3c-11ef-8d0b-00163e142b65.png",
+    "pinned": false,
+    "so_what": "AI 漫剧与短剧团队必须立刻告别“换皮铺量+纯情绪爽点”的旧套路，补足立意、收尾质感与差异化题材才能留在推荐池内。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "开源布料模拟求解器 NeDO：单张 4090 无监督训 98 分钟，泛化至多层服饰与零穿模动态",
+    "note": "论文提出神经可变形优化器，不依赖教师求解器与离线模拟数据，仅用 15 套服装和 56 段动作训练不到两小时，即可零样本泛化到多层服装与复杂形变并保持无穿模。",
+    "url": "https://zhoujingyu.com/nedo/",
+    "source": "zhoujingyu.com",
+    "media": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
+    "pinned": false,
+    "so_what": "三维漫剧与虚拟角色生产最怕衣料穿帮和解算太慢，这类轻量神经物理求解器正把电影级动态衣褶搬进独立创作者的显卡里。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "LumaFusion 团队发布新应用 AfterParty：把竖屏裁切、封面、字幕和多平台分发整成“发行前准备”工作台",
+    "note": "12 月 8 日报道介绍 LumaTouch 推出的新应用，专门解决成片剪完后还要面向 YouTube、TikTok、Instagram 逐一调画幅、写文案、做封面和管多版本的繁琐环节。",
+    "url": "https://nofilmschool.com/afterparty-lumatouch",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68863605&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+    "pinned": false,
+    "so_what": "很多漫剧和短片创作者把九成时间花在出片，最后草草截张图就发；把“多平台发行前准备”当独立工序管理，点击率往往立涨。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "2026 好莱坞剧本黑名单（The Black List）揭晓：从榜首《距日出 71 分钟》看高概念一句话梗概怎么抓人",
+    "note": "12 月 8 日公布的年度制片高管最喜爱未拍剧本榜中，Ian Shorr 凭借《71 Minutes to Sunrise》（活埋脱险后发现自己是吸血鬼且距日出仅剩 71 分钟）获 37 票登顶。",
+    "url": "https://nofilmschool.com/the-2026-black-list",
+    "source": "nofilmschool.com",
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=34050377&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+    "pinned": true,
+    "so_what": "检验自己新剧本的一句话梗概够不够硬，就看有没有同时立住“身份反差、紧迫倒计时和肉眼可见的外部追杀”。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "John August 谈“配角能量”与可拍摄性：怎么让辅助角色大放异彩却不抢走主角的戏",
+    "note": "12 月 8 日《Scriptnotes》节目笔记讨论辅助角色的叙事功能、如何赋予配角鲜活气场而不喧宾夺主，以及编剧在写大场面时该怎样权衡“能不能真拍出来”。",
+    "url": "https://johnaugust.com/2026/supporting-character-energy",
+    "source": "johnaugust.com",
+    "media": "https://johnaugust.com/wp-content/uploads/2021/04/ja-tw-card-small.png",
+    "pinned": false,
+    "so_what": "配角写得平板往往是因为只把他们当递信息工具人；给配角一个和主角略微错位的小私心，既能擦出火花又不会夺走主线焦点。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《猫头鹰魔法社》主创 Dana Terrace 谈独立科幻惊悚剧《Knights of Guinevere》：在大纲里故意留出“流动空间”",
+    "note": "12 月 8 日专访中，主创谈及联手 Glitch Productions 打造触感二维独立剧集的创作体会，透露目前保留两套结局方向并在大纲中预留弹性，以便好点子随时长进来；本文为传统二维动画，并非 AI 生成。",
+    "url": "https://www.animationmagazine.net/2026/12/once-upon-a-dystopia-knights-of-guinevere-creator-dana-terrace-unpacks-her-indie-horror-sci-fi-journey/",
+    "source": "animationmagazine.net",
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Knights-of-Guinevere-First-still.jpg",
+    "pinned": false,
+    "so_what": "做连载剧集和漫剧大纲时，把核心转折锚死即可，不必把每场细节锁死到窒息，给制作中冒出的意外好点子留一扇门。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "2027 编剧年度目标制定指南（第二篇）：别急着定宏大计划，先诚实盘点自己眼下的创作坐标",
+    "note": "12 月 8 日写作方法文章提醒创作者，写作漫长孤独且常伴自我怀疑，想让年度目标真正可执行，先做彻底的自我盘点，再拆成可衡量、能落地的成稿节奏。",
+    "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-2-assessing-where-you-are/",
+    "source": "gointothestory.blcklst.com",
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals---clark-tibbs-oqStl2L5oxI-unsplash.jpg",
+    "pinned": false,
+    "so_what": "岁末给明年定写作目标别只写“写出爆款”，先算清过去一年你实际完稿了几场戏、卡在哪个环节，再定一个略高于现状的周产出。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Lenny 专栏拆解“没人教过的管理课”：近半数科技从业者给直属经理打低分，用九句话校准管理棱镜",
+    "note": "12 月 8 日特邀 Raw Signal Group 创始人撰文，援引 Lenny 两年调研（经理效能是员工幸福感最大杠杆，但不到三分之一获高分、近半数被评无效），提出九句管理自检棱镜；原文为付费长文，本条仅据公开导读整理。",
+    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+    "source": "lennysnewsletter.com",
+    "media": "https://substackcdn.com/image/fetch/$s_!xBda!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2758387c-d95d-4665-8f3e-04381a049074_1456x970.png",
+    "pinned": true,
+    "so_what": "从资深执行转型带产品团队最容易踩的坑，是以为“自己最会干活”就懂管理；先拿九个维度盘点清楚团队到底缺方向、反馈还是授权。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Teresa Torres 播客拆解“先给方案再探索”：老板直接拍板要做什么功能时，产品经理还能做什么验证",
+    "note": "12 月 8 日播客笔记破除“需求方直接给方案就没法做用户探索”的迷思，指出高管同样背负业务结果并接触客户，产品经理依然可以在既定方案内拆出关键假设并低成本验证风险。",
+    "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+    "source": "producttalk.org",
+    "media": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/solution-first-discovery-atp.webp",
+    "pinned": false,
+    "so_what": "接到老板拍板的“钦定需求”别只顾着抱怨或机械画原型，顺着方案反推它依赖哪两条最脆弱的用户假设，先拿最小实验去验证。"
+  },
+  {
+    "category": "产品经理",
+    "title": "AI 办公 Agent 月活排行争议拆解：拨开未去重统计口径，三家大厂其实已在多模型与限免上拉齐",
+    "note": "文章对比 QuestMobile 10 月未去重多端月活榜单与腾讯三季报官方日活披露之间的出入，指出与其轻信单份三方榜单，更应看到三家在多模型接入、限免和送积分上已迅速趋同。",
+    "url": "https://www.woshipm.com/ai/6506967.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2025/06/24/0913e19a-50e8-11f0-92d1-00163e09d72f.png",
+    "pinned": false,
+    "so_what": "看竞品行业报告先盯三件事：统计口径是否多端去重、月活与官方日活能否对上、高增长是靠补贴拉新还是高频刚需留存。"
+  },
+  {
+    "category": "产品经理",
+    "title": "非标品 B 端系统拆解：二手奢侈品如何用“免费进销存底座 + 私域同行双通道解耦”根治全渠道超卖",
+    "note": "12 月 8 日架构拆解分析一物一码非标交易为何用不好通用 ERP，展示免费进销存获客与付费私域商城解绑、并将零售文案定价与 B2B 调货数据彻底解耦的设计思路。",
+    "url": "https://www.woshipm.com/share/6506953.html",
+    "source": "woshipm.com",
+    "media": "https://image.woshipm.com/2023/04/14/813961c8-da8d-11ed-b334-00163e0b5ff3.png",
+    "pinned": false,
+    "so_what": "做垂直行业 SaaS 别急着上来就卖重度全家桶，把商家每天最痛的防超卖台账做成免费底座，再按成交场景把私域与同行通道解耦。"
+  }
+]
