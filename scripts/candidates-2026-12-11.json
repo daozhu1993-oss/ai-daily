@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Google 发布 Gemini Transcribe 1 与 Live 1 语音转写系列",
+    "source": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "pinned": true,
+    "media": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+    "note": "Google 正式在 AI Studio 与 Gemini API 推出两款语音转写模型：Live 1 面向实时语音代理与嘈杂通话流，支持 88 种语言；Transcribe 1 专注离线长音频，单次可处理最长 8 小时录音并输出时间戳与多说话人分离，两者均支持注入最多 1,000 个自定义专词。",
+    "so_what": "语音代理与会议纪要产品不必再把长音频硬切成零碎片段，自定义词表也直接压低了垂直行业术语的识别报错。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Zyphra 开源扩散编程模型 ZAYA1.5-8B-Diffusion，推理提速最高 2.1 倍",
+    "source": "Zyphra",
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "pinned": false,
+    "media": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop",
+    "note": "Zyphra 以 Apache 2.0 协议开源 8.8B 总参、1.3B 激活参数的自投机扩散模型，用同一套权重在单次前向中完成块状掩码起草与自回归校验，在保持输出分布不变的前提下提速最高 2.1 倍，并同步支持 vLLM；按官方评测口径，其在 SWE-bench Verified 达 61.1%。",
+    "so_what": "对自建代码代理的团队而言，小激活参数配合扩散起草证明“快且省”不再只能靠牺牲输出稳定性换取。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "通义团队发布 Qwen-SVG 技术报告：用单一代码文件统一视觉、动画与音频",
+    "source": "QwenLM / GitHub",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "pinned": false,
+    "media": "https://opengraph.githubassets.com/8fa431bc03c8ced2ec7f3766cb0a1b5e501ba4daac035438be4d9a59a421ecf7/QwenLM/Qwen-SVG",
+    "note": "项目提出把图像路径、动态变换、文字排版以及基于余弦频域系数的音频编码全部写进同一份可读可改的 SVG 文件，并由浏览器与 JavaScript 解码还原画面与声音；目前仓库已公开技术报告与可下载的 SVG 及音视频样例，尚未放出模型权重与推理代码。",
+    "so_what": "当生成物从“黑盒像素”变成“可编辑代码”，创作者就能像改源文件一样微调局部，不必整段重抽。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "NVIDIA 公开 Nemotron 3 与 3.5 系列开源训练数据体系",
+    "source": "NVIDIA / Hugging Face",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "pinned": false,
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+    "note": "文章系统梳理了 Nemotron 3 与 3.5 背后在 Hugging Face 公开的预训练与后训练数据集，并标注每套数据对应的训练模型；按文内引述的 Mozilla 2026 年 9 月评估，它是同期 16 个主流开放模型家族中唯一公开训练数据的系列。",
+    "so_what": "做垂直微调或合成数据管线时，直接拆解头部厂商公开的配比与清洗配方，比盲目攒脏数据省得多。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "tldraw 复盘：折腾三版白板 MCP 后，改借用户本机浏览器打通读写",
+    "source": "tldraw Blog",
+    "url": "https://tldraw.dev/blog/building-the-tldraw-mcp-changed-how-we-think-about-the-browser",
+    "pinned": true,
+    "media": "https://iandaily.xyz/digest/2026-12-11-tldraw-mcp-browser-dc1de4bf79c9.jpg?v=2026-12-11",
+    "note": "由于白板排版、文本测量与导出重度依赖浏览器能力，tldraw 团队先后试过宿主内嵌小组件和云端无头浏览器，均卡在高延迟或无法访问既有文件；最终他们直接调用用户本机已打开的浏览器标签页，并重构同步服务端使其无需聚焦即可写入。",
+    "so_what": "给重前端应用做 MCP 时，与其在云端硬塞一套高延迟无头浏览器，不如先善用用户桌面上现成的运行环境。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "GitHub Desktop 4.0 上线：按仓库切换提交身份与 Copilot 自动拆提交",
+    "source": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+    "pinned": false,
+    "media": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png",
+    "note": "新版本正式让每个仓库自动绑定对应账号的姓名与邮箱，避免个人和公司仓混用身份，也支持按需同步给终端 Git；同时上线 Copilot 辅助提交功能，可把勾选的大片改动自动规划并拆分为主题清晰的多条提交。",
+    "so_what": "多项目并行加上 AI 高频改代码后，把身份隔离和原子化提交交由客户端兜底，能大幅降低评审和回滚摩擦。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Cloudflare Artifacts 正式开放：三个月把代理 Git 仓库撑到 4,000 万个",
+    "source": "Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "pinned": false,
+    "media": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G45WW6AWW56079SED65BX9.01M9G45XFPASRBAWM1V9Q9PE3X.png",
+    "note": "Cloudflare 披露过去 90 天内其 Artifacts 仓库规模增长约五倍至 4,000 万以上，日新建峰值达 75 万仓、月服务约 15 亿次操作，现已向含免费版在内的全部用户 GA；其核心优化是秒建强隔离小仓且闲置零开销，而非死磕单个巨型单仓。",
+    "so_what": "当每个代理会话都需要独立沙盒和版本历史，代码托管的基础假设正从“万人挤一仓”转向“按任务随建随毁”。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "IBM Research 拆解 CUGA：按事件主动唤醒并汇报的团队代理",
+    "source": "IBM Research / Hugging Face",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "pinned": false,
+    "media": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+    "note": "文章以监控 GitHub 仓库的 GitHub Watcher 为例，展示代理不再守在聊天窗里被动等提问，而是按定时或外部信号自动巡检新 PR 与议题，30 分钟内将简报直接发到团队常用的 Discord、Slack 等群聊中。",
+    "so_what": "团队里真正省心的 AI 协作不是多开一个问答框，而是把例行巡检接进现有群聊，在人开口前把异常端上桌。"
+  },
+  {
+    "category": "一人公司",
+    "title": "开发者自筹 30 万美元做 Go 开源 CMS，拒绝风投保住开源协议",
+    "source": "Hatamoto",
+    "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
+    "pinned": true,
+    "media": "https://hatamoto.dev/theme/assets/img/hatamoto-og-1200x630.png",
+    "note": "Hatamoto 作者宣布靠自有资金与亲友支持筹得 30 万美元推进开源 CMS 开发，拒绝引入风投以避免重演商业化后修改开源协议的老路；他用桌面主机加六台旧电脑搭起本地代理构建农场，并公开了托管、安全审计与基础设施的年度预算。",
+    "so_what": "一人公司在 AI 时代能用极低硬件成本撑起研发流水线，不盲目拿高倍率风投反而更容易守住产品定价与长期路线。"
+  },
+  {
+    "category": "一人公司",
+    "title": "OpenFreeMap 作者揭露 GitHub Sponsors 账务乌龙：单次赞助与手续费写反",
+    "source": "Hyperknot",
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "pinned": false,
+    "media": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
+    "note": "月访客超 2 亿的免费地图项目作者核对流水时发现，自 2024 年 9 月起 GitHub Sponsors 把 1,000 美元组织单次赞助按 6% 仅打款 60 美元、个人单次赞助则记为 0 元到账，累计约 5,400 美元被误计为平台手续费，目前作者正联系平台处理并呼吁同行核查。",
+    "so_what": "哪怕挂靠顶级大厂的收款渠道也会出现低级账务漏洞，独立开发者每月必须用导出 CSV 对账，绝不能只看入账通知邮件。"
+  },
+  {
+    "category": "一人公司",
+    "title": "LLMWorth：无返佣 AI 编程套餐查价站与免 Key MCP 接口",
+    "source": "LLMWorth",
+    "url": "https://llmworth.com/zh",
+    "pinned": false,
+    "media": "https://llmworth.com/og-default.png",
+    "note": "网站每日核验主流大模型与编程工具的 72 个套餐和 25 个官方优惠，横向对比订阅、官方 API、免费额度与本地部署门槛，不挂推广返佣链接，并开放免 Key 的 MCP/CLI 接口供 Claude Code 或 Cursor 直接查询。",
+    "so_what": "模型价格和限时活动每周都在变，这种切中真实痛点、自带 MCP 分发渠道的垂直工具站本身就是很好的一人产品样本。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Save Any Page 免费本地网页工具箱：零上传转换 Word 与思维导图",
+    "source": "Save Any Page",
+    "url": "https://saveany.page/zh/tools/",
+    "pinned": false,
+    "media": "https://saveany.page/og-zh.png",
+    "note": "工具箱把 Markdown 转真 `.docx`、打印级 PDF、富文本洗成干净 GFM，以及大纲一键转 XMind/SVG 思维导图全部放进浏览器本地执行，不上传数据、免注册、无水印，并借同一套转换引擎自然引导用户安装同名浏览器扩展。",
+    "so_what": "用一批零门槛、强隐私的免费本地单点工具承接搜索流量，再向核心付费或扩展产品导流，是小团队极稳的冷启动打法。"
+  },
+  {
+    "category": "产品设计",
+    "title": "字体大战三十余年后，OpenType 标准正式并入 Unicode 联盟",
+    "source": "Microsoft Design",
+    "url": "https://microsoft.design/articles/opentype-to-unicode/",
+    "pinned": true,
+    "media": "https://microsoft.design/wp-content/uploads/2026/10/THumb.png",
+    "note": "微软设计团队宣布 OpenType 字体格式标准正式移交至 Unicode 联盟旗下统一治理，回顾了从苹果 TrueType、Adobe PostScript 竞争到合力演进的历史；此次整合让字符编码与字形排印标准在同屋檐下协同推进。",
+    "so_what": "做全球化产品和跨端设计系统时，底层标准合流意味着多语言复杂排版、图标字体与系统渲染的长期兼容性将更稳。"
+  },
+  {
+    "category": "产品设计",
+    "title": "父亲用树莓派 5 与 3D 打印小黑胶做了台 NFC 复古游戏机 Skiva",
+    "source": "Simedw",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "pinned": false,
+    "media": "https://simedw.com/2026/12/10/skiva-retro-console/images/hero-console-zelda.jpg",
+    "note": "作者不满平板游戏满屏广告和睡前停机拉锯，用树莓派 5、Rust 与 libretro 自制复古主机：每款游戏做成内置 NFC 芯片的迷你黑胶卡片，每个孩子刷专属角色卡计时游玩，时间一到自动保存即时进度并停机，彻底终结“等我找存档点”。",
+    "so_what": "好的交互设计常靠物理边界消解情绪摩擦，把“管教规则”翻译成看得见、摸得着的刷卡仪式，比弹窗限流有效得多。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Public Letters 联合 RMIT 推出防爬取字体 Sans AI，专为剧本护航",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
+    "pinned": false,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_2.jpg",
+    "note": "设计工作室 Public Letters 与墨尔本皇家理工大学合作开发等宽字体 Sans AI，人眼可正常阅读但 AI 模型识别时会变成乱码；为契合好莱坞编剧工会诉求，其字宽严格对齐行业标准 Courier，整本 200 页剧本切换后不会移动任何一行断行。",
+    "so_what": "真正能落地的防御型设计不是让用户重学一套习惯，而是严丝合缝嵌进既有工作标准里，零成本完成替换。"
+  },
+  {
+    "category": "产品设计",
+    "title": "VHS Effect：真实模拟磁带与录像机信号链的复古视频引擎",
+    "source": "Apposite",
+    "url": "https://www.apposite.ai/vhs/",
+    "pinned": false,
+    "media": "https://www.apposite.ai/images/vhs/card.jpg",
+    "note": "区别于在清晰画面上硬贴噪点贴图的常见滤镜，该引擎按物理链路建模 T-120 HG/SP/EP 三种磁带与家用录像机输出，支持最高六代复合信号翻录，逐代还原色度滞后、亮度滚降、行抖动与高频音频衰减；其 Mac 应用目前标注即将推出。",
+    "so_what": "想让工具做出不可替代的质感，把表层“风格皮肤”往下挖一层，去还原真实介质的物理约束，往往立竿见影。"
+  },
+  {
+    "category": "审美提升",
+    "title": "弗兰克·盖里收官巨作：阿布扎比古根海姆博物馆正式对公众开放",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/",
+    "pinned": true,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-hero_dezeen_2364_col_0.jpg",
+    "note": "历时二十年、总面积 84,000 平方米的阿布扎比古根海姆正式开馆，成为已故建筑师盖里体量最大的博物馆作品；建筑外围错落十座最高达 88 米的不锈钢网与缟玛瑙锥体，既塑造强烈雕塑轮廓，又承担沙漠气候下的自然通风与遮阳功能。",
+    "so_what": "顶级视觉辨识度从来不是硬凹造型，而是把当地气候、结构力学与空间叙事拧成同一套形式语言。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Studio Bark 设计“随海岸线后撤”的可拆卸木屋",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/10/studio-bark-coastal-erosion-houses/",
+    "pinned": false,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/studio-bark-coastal-erosion-houses-suffolk-uk-hero_dezeen_2364_col_0.jpg",
+    "note": "面对英国萨福克郡每年后退四五米的海岸侵蚀，Studio Bark 为沿海庄园规划了四座采用 U-Build 平装木构体系的住宅，全屋以机械紧固件取代胶水，让建筑在土地被海水吞噬前可完整拆解内迁，并作为“材料银行”重复利用。",
+    "so_what": "承认环境不可逆变化、提前把“可迁移与可复用”写进结构本身，这种克制的系统观同样值得产品架构借鉴。"
+  },
+  {
+    "category": "审美提升",
+    "title": "米兰设计师历时四年编出《Doing Design With Kids》，让大人孩子平等共创",
+    "source": "It’s Nice That",
+    "url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
+    "pinned": false,
+    "media": "https://m.itsnicethat.com/original_images/Doing_Design_With_Kids_9.jpg?class=w1440",
+    "note": "平面设计师 Loredana Bontempi 因厌倦网上千篇一律、只让大人在一旁干等的儿童手工，邀约多家知名设计工作室耗时四年做出这本 240 页练习书，把排版、构图与视觉实验变成家长和孩子都能投入其中的共同游戏。",
+    "so_what": "做亲子或教育类产品时，别把成年人排除在乐趣之外，能让双方同时感到好玩的设计才具备真正的复购与口碑。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Studio Bookmark 为 Death Valley Nails 打造神秘书卷感品牌视觉",
+    "source": "BP&O",
+    "url": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
+    "pinned": false,
+    "media": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion.jpg",
+    "note": "BP&O 评论盛赞奥斯汀工作室 Studio Bookmark 为无毒指甲油品牌 Death Valley Nails 做的整套识别系统，反其道摒弃泛滥的无菌极简风，大胆启用哥特装饰、手绘肌理与怪诞器物意象，把“毫不掩饰的美”做成最强记忆点。",
+    "so_what": "当整个品类都被AI模板和极简风磨平时，敢于在合理边界内拥抱装饰、情绪和一点怪诞，反而最容易跳出信息流。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Ojala 冷冻卷饼请墨西哥三代街头招牌画师手绘包装，打破冷柜同质化",
+    "source": "It’s Nice That",
+    "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+    "pinned": true,
+    "media": "https://m.itsnicethat.com/original_images/4-Wedge_Ojala_Quesadillas.png?class=w1440",
+    "note": "蒙特利尔工作室 Wedge 在为新锐冷冻食品品牌 Ojala 做识别时，没有照搬常规快消包装，而是深入墨西哥街头手绘招牌传统，请来三代传承画师亲绘字形与插画，把鲜活的街头烟火气直接搬进超市冷柜。",
+    "so_what": "做消费品破局不必死磕“更精致的工业感”，去品类的真实文化源头借一套高生命力的视觉语言，货架回头率立刻拉开。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Purist Honey 把德州原生森林蜂蜜装进香水瓶，重构品类溢价",
+    "source": "Mindsparkle Mag",
+    "url": "https://mindsparklemag.com/designs/purist-honey-bottles-raw-texas-honey-like-a-fine-fragrance",
+    "pinned": false,
+    "media": "https://mindsparklemag.com/storage/media/33636/purist-honey-raw-texas-honey-packaging-brand-identity-mindsparkle-mag-1.jpg",
+    "note": "设计师 Ana-Marija Matić 为德州原生未过滤蜂蜜跳出农贸市集语境，借用沙龙香水逻辑打造琥珀玻璃瓶、车削木球瓶塞与批次编号标签，并把每批百余项农残实验室检测公开印在承诺里，让蜂蜜从厨房橱柜走进梳妆台与礼赠场景。",
+    "so_what": "提升客单价的关键常在“换参照系”——用跨品类的容器语言托高感性价值，再用硬核检测报告锁死理性信任。"
+  },
+  {
+    "category": "产品营销",
+    "title": "腾讯元宝搜索上线仅一月接入广告，平均每 10 条结果出现 1 条",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6508797.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/91e47b84-da8d-11ed-a87e-00163e0b5ff3.jpg",
+    "note": "文章观察到主打“优先官网、标注来源”的元宝搜索上线约一个月后便在结果页引入广告，频率约为每 10 条一条，并回顾当年 360 搜索同样难逃广告变现的路径，指出通用免费搜索在商业闭环上仍受现金流考核牵引。",
+    "so_what": "做免费 C 端 AI 工具前就要想清变现承重墙，否则前期靠“无广告好口碑”拉来的信任，上线商业化时很容易反噬。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Can I take a shower today：把 AI 耗水量换算成“今天还能不能洗澡”",
+    "source": "Can I take a shower",
+    "url": "https://canitakeashower.today/",
+    "pinned": false,
+    "media": "https://canitakeashower.today/og-image-v2.png",
+    "note": "这款 Chrome 扩展依据联合国用水估算口径，把用户日常刷视频、发消息与写 AI 提示词背后的机房冷却耗水实时累计起来，下班前直接告诉你“剩余额度够不够洗个澡”，把抽象碳水账变成人人秒懂的社交话题。",
+    "so_what": "议题营销和轻工具传播最怕甩出一堆行业千瓦时数字，把它翻译成一杯水、一次洗澡的生活刻度，传播力会瞬间放大。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "创作者开源 4 个即梦导演 Skill：先让 Agent 唱反调审分镜，再跑视频生成",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6508758.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2023/04/14/7b07a706-da8d-11ed-915e-00163e0b5ff3.jpg",
+    "note": "作者针对“堆长提示词硬抽视频容易机位穿帮”的痛点，在即梦多模型画布中开源四套导演 Skill，强制 Agent 在点生成前先挑出车载反向机位、穿幕跟拍与光线逻辑硬伤并自动改写节点提示词；文中提及的秒级单价与平台对比据作者实测口径。",
+    "so_what": "AI 短片降本增效的下一站不是换更贵的模型盲抽，而是把导演审片规则封装成前置 Skill，在花钱生成前先卡掉废片。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "近零投放、八成收入来自中国：韩国团队 CLIFF 靠工作室频道切入同人 AI 短剧",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6508790.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/17/55a4eb44-dcf5-11ed-897e-00163e0b5ff3.png",
+    "note": "文章援引点点数据对比两款女性向同人 AI 短剧产品：韩国 Netty 旗下 CLIFF 几乎零买量，近一月获近 40 万下载与 13 万美元收入（八成来自中国），主推可沉淀粉丝和直接打赏的 Studio 工作室频道；香港团队 EpNova 则靠两周 1.4 万条素材重投放与降门槛路线跑出近 30 万美元月收。",
+    "so_what": "当通用爽剧陷入投流内卷，把“计件搓剧”改成围绕作者人设与世界观的长期粉丝订阅，能给小团队留出高粘性利润带。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "腾讯光子工作室推出游戏资产创作 Agent「LAP」，无限画布串起五类节点",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6508756.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/17/44f00586-dcf5-11ed-8851-00163e0b5ff3.png",
+    "note": "腾讯光子工作室推出资产平台 LAP（拉普），在无限画布内集成文字、图片、视频、音频与 3D 模型五种节点，支持对话生图、多阶段角色进化工作流复用与团队空间协作，并接入国内外多款主流生图视频模型；目前处于邀请码内测阶段。",
+    "so_what": "游戏美术和漫剧资产管线正加速向“节点化可复用模板”收拢，把个人摸索出的三视图与定妆流程沉淀为团队资产才是复利。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "迪士尼真人版《海洋奇缘》水面实拍与数字生物特效幕后预告",
+    "source": "befores & afters",
+    "url": "https://beforesandafters.com/2026/12/11/how-those-extensive-on-water-shots-on-moana-were-made-plus-key-creatures-and-characters/",
+    "pinned": false,
+    "media": "https://beforesandafters.com/wp-content/uploads/2026/12/MNA-FP-0015.jpg",
+    "note": "文章预览了真人版《海洋奇缘》的视效制作脉络，由 Bill Westenhofer 统筹、ILM 与 Wētā FX 等四家视效工作室协同，把实景水体拍摄与数字海洋、巨蟹和火山怪物无缝融合；该片为传统电影视效流程，并非 AI 生成。",
+    "so_what": "漫剧和 AI 视频里水面反光与生物交互最容易露馅，研究顶级实拍结合 CG 的光影过渡规律，能帮你更准地给镜头写约束。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《DISC》主创拆解：如何在一天、一间酒店房间拍出冲奥喜剧短片",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/blake-winston-rice-disc",
+    "pinned": true,
+    "media": "https://nofilmschool.com/media-library/image.png?id=68884568&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+    "note": "导演兼联合编剧 Blake Winston Rice 复盘仅用一天在单间酒店房拍完冲奥短片《DISC》的经验：先用极其尴尬的私密物理危机和倒计时搭稳三幕人物弧光，再按真实房间尺寸在自家卧室排演走位和分镜表，把有限预算全花在刀刃上。",
+    "so_what": "小成本短剧和漫剧最忌场景乱跳，把强冲突锁进单一封闭空间，靠密集动作节拍和人物尴尬关系就能撑出高级喜剧张力。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "对照 Netflix 新版《傲慢与偏见》，重看乔·赖特如何让摄影机长出性格",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/joe-wright-pride-prejudice-camera",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=61242973&width=1200&height=600&coordinates=0%2C39%2C0%2C40",
+    "note": "借 Netflix 新剧引发的口碑争议，文章结合拉片拆解 2005 年乔·赖特版《傲慢与偏见》的镜头语言：摄影机不是端坐一旁记录台词的旁观者，而是借推轨、穿门与长镜头调度主动放大人物心动与阶级压迫。",
+    "so_what": "写分镜和剧本动作描写时，别只顾着把对白写满，提前设计“视线穿过哪道门、镜头何时贴近”才能让年代戏不发闷。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Adult Swim 短片《Scribes》主创访谈：用中世纪“附魔印刷机”讽刺 AI 焦虑",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/director-jac-clinch-discusses-his-clever-ai-satire-the-adult-swim-smalls-short-scribes/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Screenshot-2026-12-10-at-9.16.44-AM-e1796943823804.png",
+    "note": "伦敦动画人 Jac Clinch 分享新作《Scribes》在 Adult Swim 播映后获 9 万观看、转发率超同类短片五倍的创作思路：他把当代动画师面对 AI 的焦虑置换进中世纪修道院，让画插画的修士对抗一台“恶魔附体的印刷机”；作品为传统动画短片，并非 AI 生成。",
+    "so_what": "表达热点情绪时，正面喊口号往往像说教，找一个历史错位的荒诞寓言做“外壳”，既能消解说教感又极易引发二次传播。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Scott Myers 2027 写作目标第四讲：把现实生活写进计划，别列注定破产的愿望清单",
+    "source": "Go Into The Story",
+    "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-4-practical-matters/",
+    "pinned": false,
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Productivity---kris-n9u9ZEoH2yM-unsplash.jpg",
+    "note": "系列第四篇聚焦写作者最容易忽略的 S.M.A.R.T. 里的“现实可行性”：作者提醒兼职写手不要在年初写下脱离本职工作、家庭和精力的空想指标，否则一月受挫就会连带放弃整个故事，唯有贴合日常节奏的最小完成量才能滚出完稿。",
+    "so_what": "长期连载或业余写剧本拼的不是某一周爆肝几万字，而是设计一套哪怕工作忙到飞起也能守住底线的日更最小闭环。"
+  },
+  {
+    "category": "产品经理",
+    "title": "微软 Office EVP 拆解 Excel Copilot 评测体系：为何跑分落后、真实用量却遥遥领先",
+    "source": "Product Growth",
+    "url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
+    "pinned": true,
+    "media": "https://substackcdn.com/image/fetch/$s_!CQ73!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffdf6ea7f-ffc0-4b24-88fc-51212854f1da_1456x819.jpeg",
+    "note": "微软高管 Sumit Chauhan 复盘 2025 年 9 月在 SpreadsheetBench 跑分仍不及人类时果断上线 Excel Copilot 的决策：外部单点测试里竞品插件答对率更高，但 Copilot 在真实活跃用量上大幅领先，印证离线评测只是起点，工作流位置与上线后指标闭环同样关键。",
+    "so_what": "做 AI 产品别陷入“跑分不到 95 分不敢发”的完美主义，先找准高频真实入口小步放量，用线上留存和修正数据反哺模型。"
+  },
+  {
+    "category": "产品经理",
+    "title": "海外巨头怎么把 AI 办公卖进企业？既靠既有席位，也靠员工自下而上倒逼",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6508875.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/d34ae8a8-d9e1-11ed-9d7a-00163e0b5ff3.jpg",
+    "note": "文章对比两类企业 AI 获客路径：美国消防员信用社 CIO 坦言即便 ChatGPT 文本更优，也因数据与合规环境全在微软内而选 Copilot；而 Anthropic 与 OpenAI 则靠开发者和员工先自费使用，再在企业内部形成几百人排队倒逼采购。",
+    "so_what": "做 B 端 AI 产品经理要看清自家位置：大厂拼的是系统无缝嵌入与合规省心，创业团队则必须做出让个人员工愿意自费带进公司的尖刀体验。"
+  },
+  {
+    "category": "产品经理",
+    "title": "买单的不用，用的不买单：B/G 端产品怎么绕过甲方听到真用户的声音",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6499164.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/7791bb84-daa1-11ed-aee8-00163e0b5ff3.png",
+    "note": "作者结合招投标系统交付案例拆解 B/G 端调研三大失真：签单前见不到一线操作员、调研会上员工顾忌甲方不敢说真话、系统用久了甚至连用户自己都会“被旧流程驯化”把软件逻辑当成真实业务，唯有追问“用纸质流程时怎么做”才能还原真需求。",
+    "so_what": "接手企业系统或内部提效工具时，千万别把甲方领导口述当一线真相，多去现场看员工怎么在系统外偷偷拉 Excel 才是金矿。"
+  },
+  {
+    "category": "产品经理",
+    "title": "一个真正好用的 AI 产品，为什么不一定需要聊天框？",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6508617.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/17/cc6dea64-dcf5-11ed-8851-00163e0b5ff3.png",
+    "note": "文章反思当下几乎所有软件都在角落硬加聊天框的设计惯性，将 AI 交互拆为对话式、嵌入式、主动式与任务型 Agent 四种形态：修图选区和报销单异常提示直接做在原界面里，比让用户切去对话框重新解释上下文省心得多。",
+    "so_what": "交互设计的目标是压低任务成本而不是炫耀“能聊天”，目标明确、操作高频的功能尽量做成嵌入式按钮或自动触发。"
+  }
+]
