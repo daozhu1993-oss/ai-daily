@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-10",
+  "checked_at": "2026-12-10T05:43:45.030612+00:00",
+  "candidate_sha256": "5df7e4fcb3bc66b15d1e4a807bf6c7e09f328200e84257b85c4e7a7a229e4927",
+  "used_sha256": "8d111e84b132d4c97471c3ef539f66c8ffd1e9597525160da3c52e5071c87690",
+  "previous_url_count": 4556,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://assets.skild.ai/site/v1/blog/fd-d774726c786601b6d54c/flowdpg-hero-02.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://assets.skild.ai/site/v1/blog/fd-d774726c786601b6d54c/flowdpg-hero-02.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://weightspacelabs.ai/theta/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://weightspacelabs.ai/theta/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-10-theta-weightspace-3ac4454c9ac7.jpg?v=2026-12-10",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-10-theta-weightspace-3ac4454c9ac7.jpg?v=2026-12-10",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/MiniMax-AI/minimax-code",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/e548a90e7e0b8db917a776d83138e31513cdbac2ff8663e4cd856fa13d32b2ef/MiniMax-AI/minimax-code",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/e548a90e7e0b8db917a776d83138e31513cdbac2ff8663e4cd856fa13d32b2ef/MiniMax-AI/minimax-code",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/google/anneal",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/google/anneal",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/1d0fdba2fd1464298e1238bf975a1413dfc68029bc3061cd6ec3a92b95f630e0/google/anneal",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/1d0fdba2fd1464298e1238bf975a1413dfc68029bc3061cd6ec3a92b95f630e0/google/anneal",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/recall-eval",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6507935.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6507935.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/2026/12/dcm1X4uSCpSdFob51lBJ.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/2026/12/dcm1X4uSCpSdFob51lBJ.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://neovim.io/news/release-0.13/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://neovim.io/news/release-0.13/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://neovim.io/logos/neovim-logo-social-preview.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://neovim.io/logos/neovim-logo-social-preview.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/youtube/w_728,c_limit/S6r0rjsbcGg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/youtube/w_728,c_limit/S6r0rjsbcGg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://brume.tools/image-editor",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://brume.tools/image-editor",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://brume.tools/image-editor/card.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://brume.tools/image-editor/card.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://linestobefound.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://linestobefound.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://linestobefound.com/og-20261126-16x9.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://linestobefound.com/og-20261126-16x9.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://reminds-app.com/tools",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://reminds-app.com/tools",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://reminds-app.com/imgs/index-banner-top-desktop.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://reminds-app.com/imgs/index-banner-top-desktop.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_hero.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_hero.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://designsystemgallery.com",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://designsystemgallery.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://designsystemgallery.com/previews/hallmark-editorial.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://designsystemgallery.com/previews/hallmark-editorial.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://experienceham.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://experienceham.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://experienceham.com/press/media/og.jpg?v=2",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://experienceham.com/press/media/og.jpg?v=2",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/11/lza-luner-coffee-cafe-pavilion-china-hero_dezeen_2364_col_2.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/11/lza-luner-coffee-cafe-pavilion-china-hero_dezeen_2364_col_2.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/residential/fgmf-walkway-house-brazil",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/residential/fgmf-walkway-house-brazil",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/ehi8NERNK6kiGAiWMmJQwN-2560-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/ehi8NERNK6kiGAiWMmJQwN-2560-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://m.itsnicethat.com/original_images/luke-stephenson-photography-itsnicethat-3_g8NjouX.jpg?class=w1440",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://m.itsnicethat.com/original_images/luke-stephenson-photography-itsnicethat-3_g8NjouX.jpg?class=w1440",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.pentagram.com/work/kyong-park-prize",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.pentagram.com/work/kyong-park-prize",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pentagram-production.imgix.net/68d86786-3491-4728-9add-60c715f57ab4/Storefront_KyongParkPrize_CaseStudy_00_Thumbnail.gif?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=75%2C0%2C1360%2C850&w=900&s=8ad5b6664e3f6451eacd1744a5ece032",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pentagram-production.imgix.net/68d86786-3491-4728-9add-60c715f57ab4/Storefront_KyongParkPrize_CaseStudy_00_Thumbnail.gif?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=75%2C0%2C1360%2C850&w=900&s=8ad5b6664e3f6451eacd1744a5ece032",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-main-hd.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-main-hd.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/website/grilli-type",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/website/grilli-type",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/33984/grilli-type-swiss-type-foundry-website-grand-opening-homepage-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/33984/grilli-type-swiss-type-foundry-website-grand-opening-homepage-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6508192.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6508192.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tu.aixq.cc/wp-content/uploads/2026/12/01-80bee4a7d3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://tu.aixq.cc/wp-content/uploads/2026/12/01-80bee4a7d3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81670/moropoulos-winery-mantinia-remuage-2020",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81670/moropoulos-winery-mantinia-remuage-2020",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81670/moropoulos-winery-mantinia-remuage-2020&k=dbe0a1b277061ddc6b84cf17e2702a2a&v=e7578894",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81670/moropoulos-winery-mantinia-remuage-2020&k=dbe0a1b277061ddc6b84cf17e2702a2a&v=e7578894",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6502942.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6502942.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/08/22/2b5c181e-40df-11ee-9458-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/08/22/2b5c181e-40df-11ee-9458-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6507887.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6507887.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/2ecb8e6e-da8f-11ed-aeb8-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/2ecb8e6e-da8f-11ed-aeb8-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://beforesandafters.com/2026/12/09/making-directly-3d-printed-prosthetics-make-up-effects-for-wicker/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://beforesandafters.com/2026/12/09/making-directly-3d-printed-prosthetics-make-up-effects-for-wicker/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://beforesandafters.com/wp-content/uploads/2026/12/7_The-Wicker-Husband_On-Set_Olivia-Colman-and-Alexander-Skarsgard-Pictured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://beforesandafters.com/wp-content/uploads/2026/12/7_The-Wicker-Husband_On-Set_Olivia-Colman-and-Alexander-Skarsgard-Pictured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/soul-catcher-directors-amanda-strong-and-pamela-post-get-to-the-indigenous-heart-of-their-oscar-qualified-animated-short/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/soul-catcher-directors-amanda-strong-and-pamela-post-get-to-the-indigenous-heart-of-their-oscar-qualified-animated-short/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Soul-Catcher_9.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Soul-Catcher_9.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/brandon-feldman-canopy",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/brandon-feldman-canopy",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=34050398&width=1200&height=600&coordinates=0%2C21%2C0%2C22",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=34050398&width=1200&height=600&coordinates=0%2C21%2C0%2C22",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/naked-gun-writers-development-hell",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/naked-gun-writers-development-hell",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68868000&width=1200&height=600&coordinates=55%2C0%2C56%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68868000&width=1200&height=600&coordinates=55%2C0%2C56%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/london-calling-living-the-dream-creator-george-gendi-delves-into-office-absurdity-in-adult-netflix-comedy/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/london-calling-living-the-dream-creator-george-gendi-delves-into-office-absurdity-in-adult-netflix-comedy/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Living-the-Dream_S1E101_EPS-25-DVis_C-178_EN-20260922_ONS_ProRes422HQ_TEXTED_VF-2-0-21-34-03.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Living-the-Dream_S1E101_EPS-25-DVis_C-178_EN-20260922_ONS_ProRes422HQ_TEXTED_VF-2-0-21-34-03.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/reflections-of-2026-black-list-project-lab-participants/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/reflections-of-2026-black-list-project-lab-participants/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Black-List-banner.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Black-List-banner.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!GcNL!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd55e13d8-1952-43ee-9276-3f4cbee0d853_728x524.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!GcNL!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd55e13d8-1952-43ee-9276-3f4cbee0d853_728x524.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/evaluating/6507965.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/evaluating/6507965.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/07/07/47087d62-1c97-11ee-94c6-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/07/07/47087d62-1c97-11ee-94c6-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6507762.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6507762.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/68dd45fc-da9e-11ed-aee8-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/14/68dd45fc-da9e-11ed-aee8-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6507915.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6507915.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/09/12/c32b362e-5116-11ee-bda9-00163e142b65.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/09/12/c32b362e-5116-11ee-bda9-00163e142b65.jpg",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
