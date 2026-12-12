@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Claire Vo 72 小时实测 GPT-6.3 Astra：70 个子代理通宵清理近 25 万行代码",
+    "source": "Lenny’s Newsletter",
+    "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "pinned": true,
+    "media": "https://substackcdn.com/image/fetch/$s_!Q0-f!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad0e0178-48c7-49e5-8a1c-7398b06f3f39_728x524.png",
+    "note": "产品人 Claire Vo 分享抢先实测 GPT-6.3 Astra 与 Codex 持久模式的 72 小时经历：在 12 小时内调度 70 个子代理跨三个仓库清理近 25 万行代码，并用代码做出 3D 动画与对账流程，同时也直言它“是极佳工程师却是糟糕 PM”，仍会出现视觉套话。",
+    "so_what": "长时自治代理已能通宵做重构和 QA，但产品判断、方向取舍和审美把关依然必须留在人手里。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Cloudflare 开源 Rust 推理引擎 Infire，分享自研 GPU 推理栈实战教训",
+    "source": "Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "pinned": false,
+    "media": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2KRJAMD7JVSNAS3FBEEX.png",
+    "note": "Cloudflare 正式以开源参考实现形式公开其用 Rust 编写的大模型推理引擎 Infire，复盘从单卡 Llama 到多卡 Kimi K2.5 的调度、显存与注意力机制改造经验；官方也坦承它在新模型支持上落后主流引擎一代，意在沉淀类型安全与内存安全推理实践。",
+    "so_what": "不是每个团队都要自造推理引擎，但拆解大厂为何“造完再开源作参考”，能帮你判断哪些底层该自研、哪些该直接复用。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Anthropic 主动式工作智能体 Claude Duet 结束预览，面向 150 多国开放",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32845",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1211/6393258124237605345920447.png",
+    "note": "据行业媒体转述 Anthropic 官方发布，主动式工作智能体 Claude Duet 取消等候名单，向全球 150 多个国家和地区的 Pro/Max/Ultra/Team 用户开放；它默认搭载 Claude Opus 5.5 并在云端拥有独立电脑与浏览器，可定时巡检邮件、日历与 Slack 推进任务，企业版仍处私测。",
+    "so_what": "从“人发提示词才干活”变成“睡醒先看代理晨间简报”，工作软件的默认形态正从对话框转向后台值守。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "微信 AI 助理“小微”迈向全面开放，iOS 端已支持对话一键开启首页入口",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6509374.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/05/06/e303c1ac-ec01-11ed-8df9-00163e0b5ff3.jpg",
+    "note": "文章实测微信小微正加速摆脱灰度限制：iOS 用户在其他入口对它说“启动小微”即可把常驻入口装到首页左上角，并覆盖 30 余个微信场景；腾讯财报披露其日活已超 3,000 万，WeLM 压低推理成本后，面向 14 亿用户全面铺开的账单才算得过来。",
+    "so_what": "超级 App 里的国民级 AI 入口从不靠炫技上线，唯有把单次推理成本压进盈亏线，才能真正推向全量用户。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Hugging Face 多智能体实验：同等预算下，什么时候让智能体“开口聊”才划算？",
+    "source": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "pinned": true,
+    "media": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+    "note": "Hugging Face 工程团队在相同 4,096 Token 预算下，系统对比了单智能体串行、四个独立智能体投票（maj@4）以及带留言板的四人协作群（Team@4），测试不同线索分布下的解题率与耗时，试图量化多智能体通信究竟何时提效、何时只是空烧算力。",
+    "so_what": "盲目堆多智能体群聊往往既慢又贵，先按相同 Token 预算拿单兵和独立投票做基线，才能避免把算力浪费在互相客套上。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "PostHog 坦诚复盘 12 月入侵事件：329 把第三方 AI 密钥从日志与提示词中被盗",
+    "source": "PostHog Blog",
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "pinned": false,
+    "media": "https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png",
+    "note": "开源产品分析平台 PostHog 公开披露 12 月 6 日至 8 日遭遇链式漏洞入侵，攻击者目标直指 AI 推理密钥，盗走 329 把客户以明文贴进查询、配置或 LLM Trace 的第三方 API Key 并查看了 321 位客户邮箱；团队已修复漏洞并新增明文密钥扫描脱敏机制。",
+    "so_what": "AI 时代 API 密钥就是真金白银的算力支票，务必把密钥清理出日志、提示词和可观测性埋点，别让测试随手一贴变成账单黑洞。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "BosAPI：开源自托管企业 AI 安全网关，用团队限额替代裸发上游密钥",
+    "source": "BOS API",
+    "url": "https://bosapi.net/",
+    "pinned": false,
+    "media": "https://bosapi.net/assets/og-card.png?v=1f99989e9c06",
+    "note": "项目面向自托管团队提供统一 AI 网关，把云端 API、订阅 OAuth 与本地私部署模型收口到同一入口，支持按团队与应用签发带模型白名单、QPS 上限和滚动配额的子密钥，并内置提示词与回复双向安全检查与审计归因。",
+    "so_what": "结合 PostHog 入侵教训，团队哪怕只有十来人，也不该再把主账号 Key 直接发到每台员工电脑上，早晚得上统一网关。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "安全研究者剖析索尼 A7 IV 相机 BootROM 后门，警示联网硬件与内容溯源盲区",
+    "source": "David Buchanan",
+    "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-12-sony-camera-bootrom-b488988b6cac.jpg?v=2026-12-12",
+    "note": "研究者在审计支持 C2PA 真实性签名的索尼 A7 IV 相机时，发现其运行已停止维护的 Linux 4.9 内核、缺乏安全启动链且同型号共用加密密钥，进而揭开底层后门风险；若联网相机被植入恶意代码，连带 WiFi 密码、照片和签名密钥都可能失守。",
+    "so_what": "内容溯源和防伪标准写得再漂亮，只要底层设备安全偷工减料，整条“真实性证明”链条就会在源头被击穿。"
+  },
+  {
+    "category": "一人公司",
+    "title": "开源游戏引擎 Godot 4.8 正式发布：新增 3D 拖尾、界面音效与自由主屏停靠",
+    "source": "Godot Engine",
+    "url": "https://godotengine.org/releases/4.8/",
+    "pinned": true,
+    "media": "https://godotengine.org/storage/releases/4.8/images/og_image.jpg",
+    "note": "Godot 社区正式推出 4.8 版本，重点回应一线开发者诉求：内置用于刀光和胎痕的 Trail3D 节点、为 Control 界面控件原生加入音效支持，并允许把主屏插件自由拖拽成可停靠面板，进一步打磨工作台体验。",
+    "so_what": "对独立游戏人和小团队而言，开源免抽成的 Godot 持续补齐 3D 特效与 UI 细节，让小成本做出高完成度作品更省心。"
+  },
+  {
+    "category": "一人公司",
+    "title": "TokenGauge：纯本地 iOS 编程额度仪表盘，把多家 AI 套餐进度放进锁屏与手表",
+    "source": "TokenGauge / GitHub",
+    "url": "https://github.com/Jenhaoo/TokenGauge",
+    "pinned": false,
+    "media": "https://repository-images.githubusercontent.com/1491453795/b6c2d0a4-bcc1-4fbd-8d3d-51481259ca40",
+    "note": "开源 iOS 应用将 Claude、Codex、Gemini、DeepSeek、OpenRouter、Kimi 与自建网关等多平台多账号额度收进同一视图，支持桌面小组件、实时活动与 Apple Watch；全程直连官方接口、凭证只存本机 Keychain，无后端无埋点。",
+    "so_what": "同时订了三四家编程模型后，最怕关键时刻撞限额，这种零后端、强隐私的贴身小工具是极典型的“解自己痒”好作品。"
+  },
+  {
+    "category": "一人公司",
+    "title": "SoundBench：32 款纯浏览器本地运行的免费音频处理工具箱",
+    "source": "SoundBench",
+    "url": "https://soundbench.net/",
+    "pinned": false,
+    "media": "https://soundbench.net/og/home.png",
+    "note": "网站集合了无损格式互转、AI 人声分离、语音转文字、响度归一、10 段均衡与假无损检测等 32 款音频工具，全部在用户浏览器本地解码编码，免注册、无水印、不限次，且保留 24-bit 高采样率无损精度。",
+    "so_what": "纯前端本地处理既替创作者省去上传等待和隐私顾虑，也把独立站长的服务器带宽成本压到了接近零。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Underlay：让 Mac 一键 0.75 秒冷启动全屏 Arch Linux，原生吃满 GPU 加速",
+    "source": "Underlay",
+    "url": "https://seg6.space/underlay/",
+    "pinned": false,
+    "media": "https://seg6.space/underlay/media/poster.jpg",
+    "note": "这款工具省去手动折腾 QEMU、分区和引导配置的繁琐步骤，首次打开自动装好 Arch Linux ARM，之后快捷键秒切全屏桌面并接管触控板手势，支持 Vulkan 1.4 与 OpenGL 4.6；按作者在 M4 Pro 实测，冷启动 0.75 秒、支持 120Hz 刷新。",
+    "so_what": "把原本需要半天折腾命令行的开发者环境封装成“拖进应用文件夹即用”，本身就是技术型一人产品极佳的溢价点。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Rust 浏览器引擎 Servo 0.9.0 发布：补齐原生 Popover、表单伪类与 Google Docs 支持",
+    "source": "Servo Blog",
+    "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+    "pinned": true,
+    "media": "https://iandaily.xyz/digest/2026-12-12-servo-0-9-0-release-b12ceaba2d97.jpg?v=2026-12-12",
+    "note": "由 67 位贡献者、585 次提交推进的 Servo 0.9.0 正式上线，完整支持无需 JS 即可实现轻点关闭的原生 popover 与顶层模态框、多种现代 CSS 表单状态伪类，并显著改善了 Google Docs 等复杂网页应用的兼容性。",
+    "so_what": "当应用内嵌 WebView 越来越重，轻量、内存安全的 Rust 引擎逐步补齐现代 Web 标准，给下一代桌面与跨端壳提供了新选项。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Okipi：受翻面章鱼毛绒启发的手绘情绪桌面小宠，一次买断无订阅",
+    "source": "Okipi",
+    "url": "https://www.hiokipi.com/",
+    "pinned": false,
+    "media": "https://www.hiokipi.com/opengraph-image?d3d87590fd5dd35a",
+    "note": "这款桌面宠物借鉴翻面章鱼玩具的双面情绪设计，多戳几下或摇晃会变暴躁、轻拍几下又恢复平静，支持自由换色戴帽、跟随光标与打字反应；提供 7 天免绑卡试用及最低 4.99 美元起买断，作者也坦诚因暂未购买代码签名目前安装会弹出系统提示。",
+    "so_what": "工具软件都在拼效率指标时，把极简物理玩具的“情绪反馈”搬上桌面，反而能用买断小额付费做出高好感度产品。"
+  },
+  {
+    "category": "产品设计",
+    "title": "hypr-tiling：把 Hyprland 平铺窗口体验带进 React 控制台与类 IDE 应用",
+    "source": "hypr-tiling",
+    "url": "https://hypr-tiling.n-uf.com/",
+    "pinned": false,
+    "media": "https://hypr-tiling.n-uf.com/social/hypr-tiling-social-preview.png",
+    "note": "面向数据大盘、交易终端和类 IDE 界面的 React 动态平铺布局引擎，支持运行时拖拽停靠、分组、最大化与全键盘驱动，同时让业务代码完全掌控布局树状态；每个面板均输出真实语义 HTML 并附带 `/llms.txt` 方便爬虫与模型读取。",
+    "so_what": "复杂 AI 工作台越来越需要多面板并排对照，把可控平铺状态树和键盘流做成标准组件，比自己手糊拖拽框稳得多。"
+  },
+  {
+    "category": "产品设计",
+    "title": "HeadStart：用普通摄像头或手机，免费给 100 多款 PC 游戏加上低延迟头部追踪",
+    "source": "HeadStart",
+    "url": "https://headstart.decoupled.cam/announcement/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-12-headstart-head-tracking-92d5cb3bb1a7.jpg?v=2026-12-12",
+    "note": "独立开发者推出免费工具 HeadStart，借定制轻量化视觉模型把普通电脑摄像头变成低延迟头部追踪器，支持 Windows 与 Linux 上百款第一/第三人称游戏，不改动游戏原文件、无广告无遥测，让视线与瞄准自由解耦。",
+    "so_what": "把原本需要几百美元专用外设的交互体验用普通摄像头免费做平，最能说明“软件降维替代专用硬件”的设计威力。"
+  },
+  {
+    "category": "审美提升",
+    "title": "伦敦 V&A《Biocolour》特展：用红海藻、菌丝与木纤维结构色告别有毒工业染料",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+    "pinned": true,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10.jpg",
+    "note": "正在伦敦 V&A 博物馆展出至 2027 年 11 月的《Biocolour》展，集中呈现红海藻提炼的明艳粉红织物、真菌培植的菌丝砖块，以及靠木质纤维微观结构折射出的孔雀羽般结构色，展示生物基色彩如何兼顾视觉张力与生态可持续。",
+    "so_what": "看腻了高饱和数字荧光色后，从天然生物染料和物理结构色里找灵感，能给实体包装和品牌主色调带来极耐看的温润层次。"
+  },
+  {
+    "category": "审美提升",
+    "title": "荷兰设计师 Hella Jongerius 为阿布扎比古根海姆接驳车编织 3D 太阳能外衣",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
+    "pinned": false,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/orbit-loom-guggenheim-abu-dhabi-hella-jongerius-sq-2048x2048.jpg",
+    "note": "配合阿布扎比古根海姆开馆，纺织大师 Hella Jongerius 在标志性巨型三轴织机上创作十套名为 Orbit Loom 的立体彩色织物外罩，并直接把模块化太阳能线缆织入布面，让美术馆接驳高尔夫球车既像移动雕塑又能部分靠日光充电。",
+    "so_what": "真正高级的跨界从不是在工业品表面贴一层装饰花纹，而是让手工织物结构与新能源功能在物理层面长在一起。"
+  },
+  {
+    "category": "审美提升",
+    "title": "墨尔本 Haines II 老木屋改造：按翻新 1970 年代老跑车的思路平衡历史与现代",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/11/foomann-architects-haines-ii/",
+    "pinned": false,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_2.jpg",
+    "note": "受屋主翻新经典老跑车的思路启发，Foomann Architects 忠实保留了 19 世纪维多利亚式木屋的临街立面与铁艺门廊，却把波纹水泥板与镀锌钢打造的现代扩建藏在原有屋脊后方，让访客步入室内后才收获新旧碰撞的惊喜。",
+    "so_what": "做老产品改版或品牌升级时，守住用户最熟悉的“临街记忆点”，再把真正激进的现代结构藏进体验纵深里，往往阻力最小。"
+  },
+  {
+    "category": "审美提升",
+    "title": "《Supergraphic Landscapes》书封拆解：用几何色块切开字母，把图形当作城市结构",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/81714/supergraphic-landscapes-by-joseph-altshuler-a",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81714/supergraphic-landscapes-by-joseph-altshuler-a&k=d374a951fa6a61acf00f7f6c9eed1729&v=6029b07a",
+    "note": "Span 工作室为城市超级图形专著设计装帧，直接把封面做成一幅由密到疏的方块、圆弧与三角图形场，刻意让书名字母在几何交界处断裂，并让三大章节各自绑定专属几何符号贯通内页导视与作者标签。",
+    "so_what": "做书籍、专辑或专题页视觉系统时，挑两三个基础几何母题贯穿封面到目录标签，比堆砌花哨装饰更有秩序感和高级感。"
+  },
+  {
+    "category": "产品营销",
+    "title": "零订阅费、只按成交分佣：AI 商业智能体 Moras 如何跑通“卖结果”？",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6508586.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2023/04/14/652f9e84-da8d-11ed-96fe-00163e0b5ff3.jpg",
+    "note": "文章拆解 K2 Lab 旗下全球创作者商业智能体 Moras 的“结果经济”模式：不收订阅费和 Token 费，由平台先承担生成试错成本，待达人真实卖货后再从商家佣金分成；据公司披露，公测四个多月 ARR 达 1,000 万美元、累计协助 GMV 超 3,000 万美元，且次月净佣金已覆盖算力。",
+    "so_what": "当 AI 工具订阅续费普遍承压，敢于把收费口从“过程工具费”挪到“可结算结果”，前提是把履约边际成本死死压在分账线之下。"
+  },
+  {
+    "category": "产品营销",
+    "title": "McIntosh × Virgil Abloh 联名 MT5 黑胶唱机：用标志性交通橙重塑发烧音响",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/tech/mcintosh-mt5-virgil-abloh-precision-turntable",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/dJJfiRSVpstarWDokU8vVj-2560-80.jpg",
+    "note": "随纽约 The Shed 新展亮相的联名 MT5 黑胶唱机，是已故设计师 Virgil Abloh 与传奇音响品牌 McIntosh 规划的六件合作系列第二作，在保留经典绿光转盘与不锈钢机身基础上引入 RAL 2009 交通橙与五层定制印制玻璃面板。",
+    "so_what": "高端硬核老牌做年轻化联名，切忌把自家标志性识别稀释掉，而应把联名色块精准叠在最硬核的经典部件之上。"
+  },
+  {
+    "category": "产品营销",
+    "title": "一件赠品究竟有多大力量？别再用印 Logo 的敷衍马克杯消耗品牌好感",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6509284.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/e2a19322-da8d-11ed-b35a-00163e0b5ff3.png",
+    "note": "文章借烈酒酒器、三顿半原力礼和瑞幸周边拆解赠礼设计的四把标尺：顺着品牌世界观走、放大使用仪式感、耐用得让人愿意留在家中，以及能自然引发“哪儿买的”社交追问，反对把廉价印标小物伪装成慷慨。",
+    "so_what": "无论是实体礼盒还是数字产品里的分享卡片，真正能带来转介绍的赠品，是用户愿意长久摆在桌面而不是转身丢进角落的好物件。"
+  },
+  {
+    "category": "产品营销",
+    "title": "玛莎拉蒂发布鸥翼门概念车 Tridente：用“情感现代主义”与百年血统突围",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/transportation/maserati-tridente-concept-car",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/qjqZMAyUiKw2bGiEqFHzNa-1920-80.jpg",
+    "note": "面对共享平台和海外竞品夹击，玛莎拉蒂推出致敬黄金年代的鸥翼门四座 GT 概念车 Tridente，试图通过“情感现代主义”重申 112 年品牌辨识度；文章直言当参数与平台趋同时，放大独特历史与情绪符号已成为传统豪牌突围关键。",
+    "so_what": "在产品参数越来越接近的红海里，能讲清“只有我能讲的历史情绪”往往比再多加两项平庸配置更能拉回溢价。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "国内“全量人审”去产能，中国 AI 短剧加速海外大航海",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/it/6509307.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2023/04/20/f07ba78c-df4a-11ed-9648-00163e0b5ff3.jpg",
+    "note": "文章梳理 12 月“凡播必审”落地后国内短剧进入去产能周期，而海外短剧持续爆发：援引 DataEye 与券商口径，2026 年上半年中国厂商占海外短剧约 85% 下载量与 93% 内购收入，2D/3D 漫剧与仿真人 AI 短剧制作成本较上年下降 80%–90%，正从粗放赌爆款走向叙事工业化与本土化。",
+    "so_what": "靠低质换皮铺量吃流量红利的窗口正在关闭，AI 降下来的成本应该立刻转投到更扎实的本土剧本、角色一致性与审核合规上。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "社区共创虚拟形象“千问大小姐”上线千问 APP，AI 工具借二创 IP 拉近用户",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32848",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/thumb/2026/1211/26121110403174627548.jpg",
+    "note": "据行业媒体报道，由社区创作者与网友共同塑造、多次登上视频平台热门的二创虚拟形象“千问大小姐”正式上线千问 APP，用户切换主题即可互动；针对网友呼吁引入更多热门二创角色，官方回应暂未安排其他角色入驻。",
+    "so_what": "工具本身容易被新模型替代，但一旦长出有梗、有人格的社区共创 IP 角色，用户的情感粘性和自来水二创就很难被抄走。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《Whalefall》特效幕后：实景搭造鲸鱼胃、机械臂立体扫描再接数字视效",
+    "source": "befores & afters",
+    "url": "https://beforesandafters.com/2026/12/11/building-practical-whale-stomachs-scanning-them-with-stereo-robotics-cameras-and-crafting-digital-vfx/",
+    "pinned": false,
+    "media": "https://beforesandafters.com/wp-content/uploads/2026/12/whalefallcover.jpg",
+    "note": "文章介绍灾难片《Whalefall》如何呈现潜水员被抹香鲸吞入腹中后的多腔室逃生：由 Wētā Workshop 等团队先搭建实体鲸鱼内部置景，再用立体机械臂相机扫描转入数字视效与水下合成；该片为传统电影实体与 CG 视效流程，并非 AI 生成。",
+    "so_what": "做奇观类漫剧或短片时，最怕纯靠想象画出的生物内部像塑料玩具，参考实景湿润材质与受限打光逻辑能让画面立刻可信。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Netflix 与 CDPR 官宣《赛博朋克 2077》动画选集，7 家工作室演绎 8 种画风",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/netflix-announces-cyberpunk-2077-inspired-animated-anthology-november-anime-chart-revealed/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Cyberpunk-Night-City-Stories_Trailer_Still_018.png",
+    "note": "Netflix 与 CD PROJEKT RED 公布定档 2027 年的 8 集动画选集《Cyberpunk: Night City Stories》，交由包括《爱死机》导演在内的 7 家工作室分别打造风格迥异的独立短片，基努·里维斯也将回归配音；该项目为传统动画制作，并非 AI 生成。",
+    "so_what": "同一世界观拆成多画风单元短片，既能持续激活大 IP 热度，也是中小型动画与 AI 漫剧团队切入成熟宇宙的理想合作形态。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "迪士尼传奇搭档书摘：Ron Clements 与 John Musker 如何写出《小美人鱼》",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/making-disney-magic-how-to-make-a-big-splash-book-excerpt/",
+    "pinned": true,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Making-Disney-Magic-cover-crop.jpg",
+    "note": "书摘还原两位迪士尼名导延续整套职业生涯的双人编剧法：先一起用索引卡定好节拍、人物关系和基调，再由擅长角色台词的 John 手写狂草 500 页散漫草稿铺开各种喜剧与表演可能，最后由慢工出细活的 Ron 筛选收拢成 90 页定稿；原作为传统手绘动画创作，非 AI 生成。",
+    "so_what": "写剧本卡壳常因为一边发散一边自我审查，哪怕是一个人写，也可以刻意拆成“狂草发散”和“冷血剪裁”两轮完全分开跑。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "别再满篇写“他看了看”：让剧本动作描写更有潜台词的 100 个“看”动词",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/100-words-for-looking",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68909208&width=1200&height=600&coordinates=159%2C0%2C159%2C0",
+    "note": "文章整理了 100 个按情绪、意图和强度分类的英文“看”动词（从匆匆一瞥、偷瞄到紧盯审视），演示如何仅靠替换平淡的“looks at”，就在不加一句解释台词的情况下向演员和摄影机传递人物心理状态。",
+    "so_what": "中文剧本和漫剧分镜同理，把“看了看”换成“瞟、盯、扫、避开视线”，画面景别、停留时长和人物心虚立刻就立住了。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "独立导演 Vivian Kerr 拆解“第二部长片难题”：筹拍第一部时就要写好下一本",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/the-second-feature-problem-and-how-vivian-kerr-solved-it",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/scrap.jpg?id=68909426&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+    "note": "独立影人 Vivian Kerr 复盘如何打破首作之后漫长空窗：在为首部微预算长片《Scrap》融资跑影展期间，她就同步写完了第二部剧本《Séance》，当投资人追问“下部拍什么”时立刻接住机会，并分享了如何平衡身兼编导演制与向投资人透明沟通。",
+    "so_what": "做网文、短剧还是独立影人，最忌把所有筹码压在手头这一部上线后的反馈上，永远让下一份成熟大纲在抽屉里待命。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "阿里·艾斯特与理查德·林克莱特对谈：熬过漫长废稿期，欢迎演员与自己“对着干”",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/aster-linklater-austin-film-society",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=61243990&width=1200&height=600&coordinates=0%2C94%2C0%2C95",
+    "note": "两位作者型导演对谈成长弯路，戳破“一战成名”的错觉，直言二十多岁写出一堆失败剧本是常态；阿里·艾斯特更强调自己欢迎演员在片场质疑甚至“反抗”他的设定，因为真正鲜活的人物往往诞生于剧本与表演的碰撞中。",
+    "so_what": "编剧和导演最危险的状态是把初稿当成不容置疑的圣旨，保留核心意图的同时给合作者留出碰撞空间，角色才不会像念提词器。"
+  },
+  {
+    "category": "产品经理",
+    "title": "B 端 AI 留存分化：只讨好老板的工具，正在让一线员工悄悄“关机”",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6509370.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2026/12/12/8a159adc-f5d2-11f1-b262-00163e4b86a1.jpg",
+    "note": "文章援引调查称 89.2% 的职场人感叹依赖 AI 后独立思考变少，直指 B 端办公 AI 的单边设计死局：只迎合买单老板的提效焦虑、用繁琐流程和现成标准答案替员工做决定，最终产出高度同质化，续费节点反而被砍，唯有留出思考与质疑空间的工具才能长留。",
+    "so_what": "做 B 端 AI 产品别把员工当成“只需点确认的肉身按钮”，帮人放大判断力而不是摘走大脑，产品才不会在次年续费时出局。"
+  },
+  {
+    "category": "产品经理",
+    "title": "字节跳动公布员工 Token 管理方案：研发月享 1,500 美元、数字员工进团队池",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32855",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/thumb/202306131153564241_2.jpg",
+    "note": "据行业媒体报道，字节跳动 12 月 11 日发布内部 Token 治理细则：技术与数据等序列月享 1,500 美元基础额度，其他序列 500 美元；首次增设独立团队池承载协作项目与“数字员工”消耗，个人超额部分则按 1–1.5 倍、1.5–5 倍至 5 倍以上阶梯共担，超 5 倍全额自理。",
+    "so_what": "企业鼓励全员用 AI 很快就会撞上账单失控，这套“高基础兜底 + 数字员工进公池 + 超额阶梯共担”提供了极清晰的组织治理样板。"
+  },
+  {
+    "category": "产品经理",
+    "title": "a16z 合伙人拆解制造业 AI：巨头垄断了控制层，AI 真正要接管的是“推理层”",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6509392.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/6ffcbdf6-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+    "note": "文章转述 a16z 三位企业软件合伙人对炼油、化工等 24 小时连续流程制造的调研：传统工业软件巨头把控着稳态控制层，但一旦出现缓慢压力漂移等异常仍极度依赖即将退休的老师傅查病根；AI Agent 无需推翻老系统，直接接管故障归因推理层就是巨大机会。",
+    "so_what": "切入重资产传统行业最忌喊“颠覆旧系统”，沿着老软件只管记录不管归因的断点切进去，既少阻力又直连真金白银损失。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Personal Agent 的最大消费增量，或许不在年轻白领而在老年人",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6509299.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/2026/12/TDHYx9Cp0wNQzyJA5xUG.jpeg",
+    "note": "文章对照拼多多与红果短剧的增长史指出：对熟练用手机的年轻人，AI 助理只是省几分钟的效率改进；但对面对挂号、订酒店、投屏层层门槛的 3.23 亿银发人群而言，Personal Agent 带来的是“从做不到到第一次能独立办成”的能力跃迁，蕴藏更大增量。",
+    "so_what": "设计个人助理时别只盯着极客自动化脚本，谁能把挂号、缴费、打车压缩成一句自然对话且安全防误触，谁就摸到了真正的大众蓝海。"
+  }
+]
