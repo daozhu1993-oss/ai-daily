@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-14",
+  "checked_at": "2026-12-14T05:44:11.335068+00:00",
+  "candidate_sha256": "2d64186fd1a5cabd4a0d4d0c3a62b181eb370b6dfa77633763a17e9961653968",
+  "used_sha256": "0853c5b3f0196baaa7d8aa8053dfe7cc406682c4787d6b71b2d991d9655e8ab1",
+  "previous_url_count": 4700,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32875",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32875",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202604171658595298_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202604171658595298_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32864",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32864",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1214/6393283694176994784989658.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://upload.chinaz.com/2026/1214/6393283694176994784989658.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-14-ace-music-v1-flash-9e93d90dd32e.jpg?v=2026-12-14",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-14-ace-music-v1-flash-9e93d90dd32e.jpg?v=2026-12-14",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32861",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32861",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/202607311440204282_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/202607311440204282_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sniptide.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://sniptide.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://sniptide.com/opengraph-image",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://sniptide.com/opengraph-image",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://rscode.app/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://rscode.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-14-rscode-rust-vscode-b9de786fcbe0.jpg?v=2026-12-14",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-14-rscode-rust-vscode-b9de786fcbe0.jpg?v=2026-12-14",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6509731.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6509731.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/07/07/45438cd8-1c97-11ee-816e-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/07/07/45438cd8-1c97-11ee-816e-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32871",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32871",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202307181533299002_4.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202307181533299002_4.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.v2ex.com/t/1264361",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.v2ex.com/t/1264361",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.v2ex.com/avatar/923f/af2f/857556_xlarge.png?m=1796466322",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.v2ex.com/avatar/923f/af2f/857556_xlarge.png?m=1796466322",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://getartcraft.com/apps/pdfcraft",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://getartcraft.com/apps/pdfcraft",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://getartcraft.com/images/apps/pdfcraft/og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://getartcraft.com/images/apps/pdfcraft/og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gridsail.vercel.app/zh/use-cases/sku-to-excel.html",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gridsail.vercel.app/zh/use-cases/sku-to-excel.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-14-gridsail-sku-excel-e7a0b13f502a.jpg?v=2026-12-14",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-14-gridsail-sku-excel-e7a0b13f502a.jpg?v=2026-12-14",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://pgpony.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://pgpony.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pgpony.app/assets/img/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://pgpony.app/assets/img/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/tech/plaudits-for-the-plaud-one-we-give-the-companys-wearable-ai-earbuds-a-try",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/tech/plaudits-for-the-plaud-one-we-give-the-companys-wearable-ai-earbuds-a-try",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/mg7VFUpEnhqcbGpeTZ8Kk-2560-80.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/mg7VFUpEnhqcbGpeTZ8Kk-2560-80.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.mattmontag.com/media/2026/12/CleanShot-2026-12-12-at-15.54.09.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.mattmontag.com/media/2026/12/CleanShot-2026-12-12-at-15.54.09.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://playground.fredrivett.com/library",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://playground.fredrivett.com/library",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://playground.fredrivett.com/library/card",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://playground.fredrivett.com/library/card",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://r0exper.github.io/say-it-well/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://r0exper.github.io/say-it-well/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://r0exper.github.io/say-it-well/share.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://r0exper.github.io/say-it-well/share.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca-hero_dezeen_2364_col_2.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca-hero_dezeen_2364_col_2.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_sq_1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_sq_1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/residential/book-new-northwest-tide-pool-house-usa",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/residential/book-new-northwest-tide-pool-house-usa",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/Q8YDjZ39WzxqKLpsU3EaRe-2560-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/Q8YDjZ39WzxqKLpsU3EaRe-2560-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://internetaesthetics.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://internetaesthetics.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://internetaesthetics.com/og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://internetaesthetics.com/og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.pentagram.com/work/moss",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.pentagram.com/work/moss",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pentagram-production.imgix.net/ccbc1c2e-4169-4e77-a6e2-693ac0c4f88d/01_Moss_LogoVideo_Blackcopy.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=96%2C0%2C1728%2C1080&w=900&s=59ab5ba7c0568342bb9d340b9c41e015",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pentagram-production.imgix.net/ccbc1c2e-4169-4e77-a6e2-693ac0c4f88d/01_Moss_LogoVideo_Blackcopy.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=96%2C0%2C1728%2C1080&w=900&s=59ab5ba7c0568342bb9d340b9c41e015",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6509859.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6509859.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/10/11/74e312fa-67cf-11ee-9c6b-00163e142b65.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/10/11/74e312fa-67cf-11ee-9c6b-00163e142b65.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6509708.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6509708.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/31/a7/31a795330f0458bac42f71763bc61fd8bd65c3931ae263d9d6f51e84c45d1212.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/31/a7/31a795330f0458bac42f71763bc61fd8bd65c3931ae263d9d6f51e84c45d1212.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/82086/gershwin-s-rhapsody-in-blue-and-tchaikowsky-s",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/82086/gershwin-s-rhapsody-in-blue-and-tchaikowsky-s",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82086/gershwin-s-rhapsody-in-blue-and-tchaikowsky-s&k=e7406debea896d7a195d6f4ca0616b86&v=b687cc24",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82086/gershwin-s-rhapsody-in-blue-and-tchaikowsky-s&k=e7406debea896d7a195d6f4ca0616b86&v=b687cc24",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32874",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32874",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/201906242208064335_2.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/201906242208064335_2.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/tech-reviews-autodesks-3ds-max-27-photocraft-onyx-ai-matte/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/tech-reviews-autodesks-3ds-max-27-photocraft-onyx-ai-matte/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Autodesk-3ds-max.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Autodesk-3ds-max.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://premotio.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://premotio.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://premotio.com/og-image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://premotio.com/og-image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/not-your-average-oscar-season-animation-picks/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/not-your-average-oscar-season-animation-picks/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Oscar-Picks-Chris-Robinson.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Oscar-Picks-Chris-Robinson.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/son-lux-interview-your-mother",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/son-lux-interview-your-mother",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68899978&width=1200&height=600&coordinates=0%2C416%2C0%2C417",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68899978&width=1200&height=600&coordinates=0%2C416%2C0%2C417",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/costume-designer-lynn-ollie-transplant",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/costume-designer-lynn-ollie-transplant",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68855577&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68855577&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/frank-miller-batman-quote",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/frank-miller-batman-quote",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68881224&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68881224&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-5-going-public/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/writing-goals-2027-part-5-going-public/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals-5.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals-5.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!Xcle!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a3ebbb1-6d19-4d0b-8c51-e5263b1ba73d_3000x3000.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!Xcle!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a3ebbb1-6d19-4d0b-8c51-e5263b1ba73d_3000x3000.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6509857.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6509857.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/05/06/a27d3370-ec01-11ed-bbb6-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/05/06/a27d3370-ec01-11ed-bbb6-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6509860.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6509860.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/3712e2a4-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/3712e2a4-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6509844.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6509844.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/2026/12/aaWt6SdybH3CUJ9HaH7x.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/2026/12/aaWt6SdybH3CUJ9HaH7x.jpg",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
