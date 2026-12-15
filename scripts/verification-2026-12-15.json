@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-15",
+  "checked_at": "2026-12-15T01:45:23.495200+00:00",
+  "candidate_sha256": "19f8f1f9034903e1b1a3a8d72a56b46177b76459ff3b8bb51e2ec45b16ba6ba5",
+  "used_sha256": "4b77e3562b97de88c5a90037279e0d5c533741e3f5a1ac4dd9b255d61f769157",
+  "previous_url_count": 4736,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32893",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32893",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202608141616493935_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202608141616493935_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32890",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32890",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/202502061723419905_1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/202502061723419905_1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32894",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32894",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202304071742183477_2.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202304071742183477_2.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6510377.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6510377.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/0a/af/0aaf024c8ecf68d60797d2e0fcaf0e020779b5b3ff3f122dbb8ed469a51bf8ee.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/0a/af/0aaf024c8ecf68d60797d2e0fcaf0e020779b5b3ff3f122dbb8ed469a51bf8ee.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://chonk.gg/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://chonk.gg/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://chonk.gg/images/social/home-1cea2fef06204f145cc6d736d544a57d.png?vsn=d",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://chonk.gg/images/social/home-1cea2fef06204f145cc6d736d544a57d.png?vsn=d",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://disein.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://disein.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://disein.app/img/og/home.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://disein.app/img/og/home.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/Attachments/69689637-1E26-4F75-B3C6-05EA0BFE4489.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://tadhglewis.dev/github-sponsors-not-paid/Attachments/69689637-1E26-4F75-B3C6-05EA0BFE4489.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tailremote.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://tailremote.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tailremote.com/og-image.jpg?v=20261212",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://tailremote.com/og-image.jpg?v=20261212",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6510297.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6510297.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/05/06/55520c24-ec01-11ed-bbb6-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/05/06/55520c24-ec01-11ed-bbb6-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://app.needai.top/app/tactile",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://app.needai.top/app/tactile",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.needai.top/uploads/tactile/01_preferences_overview.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.needai.top/uploads/tactile/01_preferences_overview.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://claude.com/blog/make-widgets",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://claude.com/resources/articles/make-widgets",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sspai.com/post/120661",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://sspai.com/post/120661",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://rssfile.sspai.com/2026/12/14/article/65e135ac-6a4c-b5cb-a5f4-8617c044bd6a.jpeg?imageMogr2/auto-orient/ignore-error/1",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://rssfile.sspai.com/2026/12/14/article/65e135ac-6a4c-b5cb-a5f4-8617c044bd6a.jpeg?imageMogr2/auto-orient/ignore-error/1",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6510301.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6510301.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/dea1ec3a-d9df-11ed-8d63-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/dea1ec3a-d9df-11ed-8d63-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6510254.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6510254.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/11/04/17b34d08-9a81-11ef-8da6-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/11/04/17b34d08-9a81-11ef-8da6-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.ecb.europa.eu/euro/banknotes/shared/img/socialmedia/social-default.jpg?41c0621cace3d2de86489185e5ed9513",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.ecb.europa.eu/euro/banknotes/shared/img/socialmedia/social-default.jpg?41c0621cace3d2de86489185e5ed9513",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/turku-music-centre-fuuga-pes-architects-finland-architecture-public-leisure_dezeen_2364_hero.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/turku-music-centre-fuuga-pes-architects-finland-architecture-public-leisure_dezeen_2364_hero.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/11/woods-dangaran-moccasin-flats-_dezeen_2364_sq1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/11/woods-dangaran-moccasin-flats-_dezeen_2364_sq1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontwerk.com/en/text/sternglas-neue-din",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontwerk.com/en/text/sternglas-neue-din",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://fontwerk.com/media/pages/text/sternglas-neue-din/e6f73433fa-1797259203/sternglas-zirkel-x_neue-din-font-in-use_01_s01-xx01-br03-bridle-20-dunkelbraun-mood-detail.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://fontwerk.com/media/pages/text/sternglas-neue-din/e6f73433fa-1797259203/sternglas-zirkel-x_neue-din-font-in-use_01_s01-xx01-br03-bridle-20-dunkelbraun-mood-detail.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/chuangye/6510225.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/chuangye/6510225.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/d34a618a-d9e1-11ed-9d7a-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/d34a618a-d9e1-11ed-9d7a-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6510375.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6510375.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/47dc4078-d9eb-11ed-a6e8-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/47dc4078-d9eb-11ed-a6e8-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6510293.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6510293.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/22/f9/22f90c83c927282c41135ad8582ed3f530c26518924e7d1e75c6de723e452872.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/22/f9/22f90c83c927282c41135ad8582ed3f530c26518924e7d1e75c6de723e452872.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/design-interiors/visual-comms/do-re-mi-books-interview",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/design-interiors/visual-comms/do-re-mi-books-interview",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/QMzCEArry2iXwAbfLfUch3-1920-80.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/QMzCEArry2iXwAbfLfUch3-1920-80.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://hyperframes.studio/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://hyperframes.studio/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://hyperframes.studio/og-home-2026-12.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://hyperframes.studio/og-home-2026-12.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6510305.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6510305.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/0d78bf02-da8f-11ed-a86f-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/0d78bf02-da8f-11ed-a86f-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/aaron-blaise-brings-hand-drawn-animation-to-browsers-with-paperpop-app/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/aaron-blaise-brings-hand-drawn-animation-to-browsers-with-paperpop-app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/PaperPop-01-Pencil-to-Color.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/PaperPop-01-Pencil-to-Color.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.studiobinder.com/blog/villain-arc/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.studiobinder.com/blog/villain-arc/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://s.studiobinder.com/wp-content/uploads/2026/10/Villain-arc-character-transformation-and-dark-storytelling-narrative-paths-StudioBinder.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://s.studiobinder.com/wp-content/uploads/2026/10/Villain-arc-character-transformation-and-dark-storytelling-narrative-paths-StudioBinder.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/king-baldwin-kingdom-of-heaven",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/king-baldwin-kingdom-of-heaven",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68925754&width=1200&height=600&coordinates=142%2C0%2C142%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68925754&width=1200&height=600&coordinates=142%2C0%2C142%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/composer-stuart-michael-thomas",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/composer-stuart-michael-thomas",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68909280&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68909280&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-6-schedule/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/writing-goals-2027-part-6-schedule/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals---alexa-williams-YwBX02K60A4-unsplash.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals---alexa-williams-YwBX02K60A4-unsplash.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!MC1Y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d986adc-d264-4a30-a918-6586b9b77c82_1456x1048.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!MC1Y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d986adc-d264-4a30-a918-6586b9b77c82_1456x1048.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6510238.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6510238.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2025/04/24/d0baff1e-20fd-11f0-9b1e-00163e09d72f.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2025/04/24/d0baff1e-20fd-11f0-9b1e-00163e09d72f.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/marketing/6510309.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/marketing/6510309.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/13505876-d9eb-11ed-9d7a-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/13505876-d9eb-11ed-9d7a-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6510410.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6510410.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/2026/12/SSRylX77beSdp75F6HhE.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/2026/12/SSRylX77beSdp75F6HhE.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}

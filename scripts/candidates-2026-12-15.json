@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Apple 智能 12 月 15 日在华正式上线：接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32893",
+    "pinned": true,
+    "media": "https://pic.chinaz.com/picmap/thumb/202608141616493935_0.jpg",
+    "note": "据行业媒体报道，Apple 智能 12 月 15 日起在中国正式上线并接入阿里巴巴千问，覆盖符合条件的 iPhone、iPad 与 Mac 机型；用户可在系统设置中启用并通过 Siri、写作工具、视觉智能三触点调用，数据外发前均需显式征得同意并支持一键跳转千问 App 续聊。",
+    "so_what": "大模型竞争已跨过独立 App 拉新阶段，真正决定国民级触达的，是谁能顺滑嵌进操作系统的原生触发点。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "DeepSeek-V4.1-Flash-1214 更新上线：英伟达与昇腾 950DT 联合训练，强化电脑操控与并行工具调用",
+    "source": "DeepSeek API Docs",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "pinned": false,
+    "media": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+    "note": "DeepSeek 12 月 14 日发布 V4.1-Flash-1214 并同步更新网页端、App 与 API，调用方式与价格不变；新版借并行工具调用显著压缩端到端等待耗时，在官方无网 OSWorld V2.1 子集评测达 83.3、Terminal Bench 4.1 达 61.1，可直接在 DeepSeek Harness、Claude Code 与 Codex 中调用电脑操作能力。",
+    "so_what": "高频调用的 Flash 级模型同时把并行工具调用和 GUI 电脑操作做到可用水位，长程 Agent 的单位任务成本还会继续下探。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "OpenAI 发布桌面端语音控电脑功能 Skydive：运行提速 17 倍，引入两阶段实时安全堆栈",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32890",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/202502061723419905_1.jpg",
+    "note": "据行业媒体报道，OpenAI 12 月 14 日为桌面版 ChatGPT 推出语音控电脑功能 Skydive，运行速度较现有语音功能提升 17 倍、最快模式每分钟点击达 300 次；安全侧弃用逐条提示词审核改用激活探针加推理审查两阶段机制，面向月费 100/500 美元用户按周额度开放，患有肌肉萎缩症的编剧已借其实现纯语音剪片。",
+    "so_what": "当语音操控延迟压到接近手指反应速度，桌面交互正在从“打字派活”迈向“边说边执行”，同时倒逼安全风控全面实时化。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Cloudflare 签下超 86 亿美元 7 年期 CPU 算力大单，同日发布 Cloudflare Everywhere",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32894",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/thumb/202304071742183477_2.jpg",
+    "note": "Cloudflare 宣布与一家未具名美国头部 AI 企业签署超 86 亿美元的 7 年期 CPU 计算基础设施合同（含 79 亿美元基础订单与超 7.5 亿美元扩展选项），预计 2027 年二季度末交付首批 45% 算力并带来约 23 亿美元新增资本支出；同日发布支持自有数据中心与私有云部署的 Cloudflare Everywhere。",
+    "so_what": "Agent 大规模运行不只吃 GPU，边缘调度、工具执行与沙盒容器正在把通用 CPU 算力与合规私有部署推成新一轮硬基建。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Figma MCP 官方实操：把线上代码拉回可编辑画布评审，再指挥 Codex 重做新手引导",
+    "source": "Figma Blog",
+    "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+    "pinned": true,
+    "media": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+    "note": "Figma 开发者布道师以虚构网页应用 Tally 为例，演示如何用 Figma MCP 服务器把已在代码里跑偏的线上页面直接抓回设计画布评审，改清银行账户绑定前的价值说明，再交由 Codex 同步回生产代码，减少“直接改代码导致设计稿长期脱节”的返工。",
+    "so_what": "以前总觉得设计与代码同步只能单向从 Figma 导出，打通 MCP 双向回拉后，小团队也能一边快写代码一边保住设计系统一致。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "复盘 OpenClaw 退潮：百万用户的网易 LobsterAI 3.0 将引擎全面切换为 DeepSeek Harness",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510377.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/0a/af/0aaf024c8ecf68d60797d2e0fcaf0e020779b5b3ff3f122dbb8ed469a51bf8ee.png",
+    "note": "文章复盘 2026 年初“养龙虾”热潮的退潮：大厂纷纷收缩或转向，曾跑出百万用户、活跃次日留存超 80%（按文章披露口径）的网易开源办公产品 LobsterAI 3.0 也亲手替换掉了长链路易幻觉、权限混乱的 OpenClaw，改用工程底座更确定的 DeepSeek Harness。",
+    "so_what": "个人玩票可以容忍 Agent 偶尔拆家，但真进了办公与生产主链路，能留存下来的永远是把非确定智能关进确定性框架的工程方案。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Chonk：全本地同步、纯键盘的 macOS GitHub PR 客户端，顺手审查 Agent 本地改动",
+    "source": "Chonk",
+    "url": "https://chonk.gg/",
+    "pinned": false,
+    "media": "https://chonk.gg/images/social/home-1cea2fef06204f145cc6d736d544a57d.png?vsn=d",
+    "note": "面向高频代码评审的 macOS 客户端，提前把 PR 讨论与 diff 拉回本地实现秒开，支持按单个改动块而非整文件标记已审（同事补一行只标出新增差异），并内建 Local changes 视图，方便开发者在提交前直接审阅编程 Agent 刚写的本地改动。",
+    "so_what": "当编程 Agent 每天吐出成百上千行补丁，开发者的瓶颈已经从“写代码”彻底转成“审代码”，把评审体验压到纯键盘毫秒级响应非常刚需。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Dis：让设计师与编程 Agent 共用同一块可撤销画布的 Mac 原生工具",
+    "source": "Dis",
+    "url": "https://disein.app/",
+    "pinned": false,
+    "media": "https://disein.app/img/og/home.png",
+    "note": "一款原生 macOS 设计工具（Beta 免费），支持 Claude Code、Codex 与 Cursor 通过 MCP 直接在画布上修改布局、裁图调色与响应评论；Agent 做的每一步修改都保持真实自动布局、组件变体、Design Tokens 与完整版本历史，随时可撤销回溯。",
+    "so_what": "当编程 Agent 动辄直接改写整页样式，给它一块和人共用、每步可回退的原生设计画布，比在聊天框里用文字反复“微调 2 像素”高效得多。"
+  },
+  {
+    "category": "一人公司",
+    "title": "开发者实名曝光 GitHub Sponsors 长期拖欠赞助款：核出至少 5,553 澳元逾期未付或久催才发",
+    "source": "Tadhg Lewis",
+    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+    "pinned": true,
+    "media": "https://tadhglewis.dev/github-sponsors-not-paid/Attachments/69689637-1E26-4F75-B3C6-05EA0BFE4489.png",
+    "note": "开发者 Tadhg Lewis 公开整理公开投诉记录：自己去年 750 澳元赞助款在超过 60 天服务条款后被拖欠整整 131 天，今年继续核出至少 5,553 澳元处于未付或反复催促后才结算状态（属作者统计下限），直指平台面对私下工单冷处理、只有闹上热搜才迅速修 Bug。",
+    "so_what": "独立开发者靠单一平台接赞助或收款时一定要留好备用通道并定期核账，大平台的财务边界 Bug 往往比代码故障更伤现金流。"
+  },
+  {
+    "category": "一人公司",
+    "title": "TailRemote：不到 500 KB 的开源浏览器远程桌面，走 Tailscale 或局域网零中继直连",
+    "source": "TailRemote",
+    "url": "https://tailremote.com/",
+    "pinned": false,
+    "media": "https://tailremote.com/og-image.jpg?v=20261212",
+    "note": "AGPL-3.0 开源跨端远控项目，macOS 仅 0.52 MB、Windows 仅 0.49 MB；作者手写轻量 WebRTC 引擎省掉庞大依赖，无需账号、客户端或中继服务器，走 Tailscale 或局域网即可在任意浏览器端到端加密控电脑，并直接附带 `SKILL.md` 供 AI 代理自动安装配置。",
+    "so_what": "给独立开发工具顺手写一份标准 `SKILL.md` 让人直接丢给 Claude Code 或 Codex 安装，正成为极客产品最低成本的增长分发技巧。"
+  },
+  {
+    "category": "一人公司",
+    "title": "不接单、不催款的 4 种平台分成活实账：表情包 36 万次发送仅赚 125 元，PPT 模板段位看 30 天节奏",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510297.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/05/06/55520c24-ec01-11ed-bbb6-00163e0b5ff3.jpg",
+    "note": "作者对照微信表情与千图网官方文档核对“卖文件不接单”的真实收益公式：有作者 6 组表情被发送 36 万次全年只收 125 元，更适合作为满 200 下载解锁红包封面平台的低门槛跳板；而 PPT 模板买断 30–80 元、分成看近 30 天滚动过稿数，切“细分行业+岗位”窄词才排得上前。",
+    "so_what": "想做被动数字资产变现别轻信“月入过万”截图，先把平台真实的结算公式、段位衰减规则和细分长尾供给摸透再下场。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Tactile 妙触：纯 Swift 6 重写的 macOS 120Hz 手势引擎，常驻内存不到 15 MB、35 元一次买断",
+    "source": "Tactile 妙触",
+    "url": "https://app.needai.top/app/tactile",
+    "pinned": false,
+    "media": "https://www.needai.top/uploads/tactile/01_preferences_overview.png",
+    "note": "致敬停更经典 Jitouch、对标功能愈发臃肿的 BetterTouchTool，作者用原生 Swift 6 重写高帧率触控板与妙控鼠标手势工具，据官网标注常驻内存低于 15 MB、支持字符绘字与分应用绑定，核心手势永久免费，Pro 终身买断限时 35 元。",
+    "so_what": "工具软件变重变贵后总会出现“原生轻量化替代”的窗口，核心高频功能免费建立口碑、进阶能力低价买断，非常适合一人公司冷启动。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Claude 手机端上线自定义小组件 Beta：用自然语言连接应用，把实时卡片直接钉上主屏",
+    "source": "Anthropic / Claude",
+    "url": "https://claude.com/blog/make-widgets",
+    "pinned": true,
+    "media": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+    "note": "Anthropic 在 Claude 手机端推出 Widgets Beta（面向 Pro 及以上订阅），用户用自然语言描述想看的内容与样式，即可生成会议准备、发布倒计时或商店订单等桌面卡片并绑定已连接应用；卡片每 15–60 分钟后台刷新且计入订阅额度，Android 端还支持卡片内滚动与直接输入。",
+    "so_what": "当每个人都能用一句话给自己搓出专属信息卡片，“通用 App 界面”正在被拆解为按当下任务动态生成的个人微界面。"
+  },
+  {
+    "category": "产品设计",
+    "title": "少数派访谈：从双屏 iPhone Duo 到触屏 Mac，游戏开发者如何重做方寸之间的操作手感",
+    "source": "少数派",
+    "url": "https://sspai.com/post/120661",
+    "pinned": false,
+    "media": "https://rssfile.sspai.com/2026/12/14/article/65e135ac-6a4c-b5cb-a5f4-8617c044bd6a.jpeg?imageMogr2/auto-orient/ignore-error/1",
+    "note": "少数派对话多款游戏研发团队，拆解跨硬件形态的细腻交互适配：《绝区零》为双屏 iPhone Duo 放弃简单等比放大、重调拇指够得着的招架按键；《宝可梦 TCG Pocket》借 OLED 与逐帧运镜做出划手撕卡包和实境卡体验；《inZOI》则把游戏内平板自然映射到触屏 MacBook Pro。",
+    "so_what": "多端适配绝不是把界面按分辨率等比拉大，真正的好设计会顺着每块屏幕的握持姿势、拇指半径和物理材质重新定义交互反馈。"
+  },
+  {
+    "category": "产品设计",
+    "title": "给产品设计配一个 Personal Agent：用 OJO 接真实仓库做评审与设计重构的三块拼图",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510301.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/dea1ec3a-d9df-11ed-8d63-00163e0b5ff3.jpg",
+    "note": "作者把 36k+ Star 的开源图库站接入设计空间 OJO 做重构，总结设计领域个人代理缺一不可的三块拼图：直连 GitHub/Figma 的真实项目上下文、敢打不及格分并揪出截断与动效硬伤的“设计总监顾问层”，以及用高完成度 Showcase 锁定审美锚点再派单执行。",
+    "so_what": "Vibe Coding 解决的是“一天跑出能用的站”，想甩掉一眼可见的 AI 味，必须在写代码前引入懂审美的评审层和明确视觉参照。"
+  },
+  {
+    "category": "产品设计",
+    "title": "微信灰度「方言转文字」覆盖 14 类方言 171 城：比功能更狠的是把数据标注嵌进聊天主流程",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510254.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2024/11/04/17b34d08-9a81-11ef-8da6-00163e142b65.png",
+    "note": "微信开启「可方言转文字」灰度测试，支持西南官话、闽方言、湘方言、粤方言等 14 类方言、覆盖 24 省区 171 城；文章梳理微信如何先靠方言小游戏顶着争议完成冷启动语料采集，再在语音转写旁直接放“帮助改进”按钮，把高转化标注自然织进日常聊天。",
+    "so_what": "面对极度分散的长尾数据难题，单靠一次性外包采集永远补不齐，把纠错反馈做成顺手又利己的主流程微交互才是长久飞轮。"
+  },
+  {
+    "category": "审美提升",
+    "title": "新一代欧元纸币设计方案定稿：以“河流与飞鸟”为主题，把多样性与韧性印上六种面额",
+    "source": "欧洲央行",
+    "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+    "pinned": true,
+    "media": "https://www.ecb.europa.eu/euro/banknotes/shared/img/socialmedia/social-default.jpg?41c0621cace3d2de86489185e5ed9513",
+    "note": "欧洲央行管理委员会从 10 套入围方案中选定德国 Atelier Goppel-Toperngpong 的“河流与飞鸟”设计作为下一代欧元纸币入选方案，通过流经欧洲地貌的水系与丰富鸟类隐喻多元共生的共同体力量，计划 2030 年代初进入流通（配图按官方规范标明为未来纸币设计方案）。",
+    "so_what": "在极度受限的方寸版面里承载跨国公共视觉记忆，借自然生态的流动叙事替代僵硬政治符号，是高阶品牌叙事的绝佳教材。"
+  },
+  {
+    "category": "审美提升",
+    "title": "芬兰图尔库 Fuuga 音乐厅：锯齿暗铜外壳与明亮浅色云杉木厅的材质反差",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga/",
+    "pinned": false,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/turku-music-centre-fuuga-pes-architects-finland-architecture-public-leisure_dezeen_2364_hero.jpg",
+    "note": "PES Architects 在芬兰图尔库滨河落成 15,300 平方米的音乐中心：外立面用深色锯齿状铜板呼应隔壁红砖剧院与周边尺度，内里则是明亮温暖的 1,342 座椭圆形浅色云杉木音乐厅，并在夜晚借双层通高门厅的陶瓷墙灯光把室内氛围自然溢向河畔街道。",
+    "so_what": "好作品既懂如何与周边语境礼貌对话，也懂在“外冷内暖、外暗内明”的材质反差里制造让人迈进门那一刻怦然心动的空间情绪。"
+  },
+  {
+    "category": "审美提升",
+    "title": "犹他红岩荒漠私宅 Moccasin Flats：三座玻璃连廊串联的低矮沙色方体，托起 366 米高台地",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert/",
+    "pinned": false,
+    "media": "https://static-2026.dezeen.com/uploads/2026/11/woods-dangaran-moccasin-flats-_dezeen_2364_sq1.jpg",
+    "note": "洛杉矶事务所 Woods + Dangaran 受大地艺术启发，在犹他南部荒漠用玻璃连廊将三座低矮沙色平顶方体顺坡串联，以厚重水平线条衬托背后 366 米高的垂直红岩台地；室内克制使用橡木、洞石与 12,000 磅当地原石壁炉，绝不与窗外壮阔荒漠抢戏。",
+    "so_what": "当页面或画面里已经有一个极具压迫感的主视觉主角，周边容器就该学着压低姿态、退居水平配角，把舞台完整留给核心内容。"
+  },
+  {
+    "category": "审美提升",
+    "title": "德国表厂 Sternglas 十周年限量表 Zirkel X：用 Neue DIN 可变字轴在毫米级表盘里逐个调数字",
+    "source": "Fontwerk",
+    "url": "https://fontwerk.com/en/text/sternglas-neue-din",
+    "pinned": false,
+    "media": "https://fontwerk.com/media/pages/text/sternglas-neue-din/e6f73433fa-1797259203/sternglas-zirkel-x_neue-din-font-in-use_01_s01-xx01-br03-bridle-20-dunkelbraun-mood-detail.jpg",
+    "note": "汉堡包豪斯风格表厂 Sternglas 邀 5,000 名老用户调研共创十周年限量千枚的 38 毫米 Zirkel X，围绕“圆”的秩序设计拉丝表盘，并选用 Fontwerk 的 Neue DIN 可变字体，在毫米级空间内按每个刻度位置与功能逐个微调字宽与笔画粗细。",
+    "so_what": "做数据仪表盘、移动端小字号标签或精致封面时，别满足于套一套默认粗细，善用可变字体字轴微调比例，精致度立马上一个台阶。"
+  },
+  {
+    "category": "产品营销",
+    "title": "发明 GEO 的三位普林斯顿学者创办 Curium：融资 900 万美元、半年 ARR 破 200 万，痛批市面仪表盘只测虚荣指标",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/chuangye/6510225.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2023/04/13/d34a618a-d9e1-11ed-9d7a-00163e0b5ff3.jpg",
+    "note": "2023 年写下 GEO 奠基论文的三位普林斯顿学者带着创业公司 Curium 走出隐身，获 900 万美元种子轮，上线 6 个月签下纽交所、HelloFresh 等 20 余家企业客户做到 200 万美元 ARR（按文章披露口径）；他们拆穿常见 GEO 面板“塞品牌词就能拉高可见度”的统计幻觉，直指权威引语、具体数据与清晰信源才真能撬动 AI 推荐。",
+    "so_what": "新赛道早期往往充斥着“只画漂亮监控图表、不解决怎么改”的虚荣工具，真正能让大客户掏钱买单的，是直接闭环到结果优化的能力。"
+  },
+  {
+    "category": "产品营销",
+    "title": "不盖房、97.6% 收入靠倒腾碎片地皮：日本 Toggle Holdings 靠 AI 拼地把净利拉升 225%",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510375.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/47dc4078-d9eb-11ed-a6e8-00163e0b5ff3.jpg",
+    "note": "日本上市“AI 地产商”Toggle Holdings 2026 财年营收 272.9 亿日元（+120.9%）、净利 18.3 亿日元（+225%），市盈率逼近东京电子；它专啃大房企嫌碎的 5–10 亿日元小地块，靠 AI 结合法规 1 分钟穷举拼地建房方案、先找下游开发商询价锁利润，遇钉子户现场重算绕行组合。",
+    "so_what": "AI 变现最狠的打法往往不是卖一套 SaaS 订阅，而是用 AI 压垮传统行业最繁琐的测算摩擦，自己下场把冷门碎片存量资产做成高周转流水线。"
+  },
+  {
+    "category": "产品营销",
+    "title": "海外 AI 陪伴大洗牌：Character.AI 破产后，韩国 OOC 单月内购 591 万美元，Mira 把恋爱模拟搬进沙盒小岛",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510293.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/22/f9/22f90c83c927282c41135ad8582ed3f530c26518924e7d1e75c6de723e452872.png",
+    "note": "在 Character.AI 申请破产、多款老牌应用下架之际，海外 AI 陪伴正转向精细化互动付费：据行业报道，韩国互动番剧 OOC 11 月内购达 591 万美元，西湖心辰推出的女性向应用 Mira 则用内心独白、角色模拟手机、剧情生图与自建居民小岛，把纯聊天拆成多层情绪消费点。",
+    "so_what": "免费泛聊天撑不起高昂推理成本，把单一对话框改造成有记忆、有关系推进、有可收藏剧情产出的互动剧场，才是情感类产品的变现正途。"
+  },
+  {
+    "category": "产品营销",
+    "title": "伦敦独立童书社 Do Re Mi Books：先靠一本吐司形状纸板书刷屏，把怪趣日本插画带进英国市场",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/design-interiors/visual-comms/do-re-mi-books-interview",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/QMzCEArry2iXwAbfLfUch3-1920-80.png",
+    "note": "艺术家 Anna Watanabe 与作家 Sam Voulters 今年在伦敦创立独立童书社 Do Re Mi Books，首本吐司造型童书便在社媒刷屏；他们放弃先讲大道理的传统童书套路，把低幼读物当成延展艺术项目，专注发掘未曾在英出版的怪趣日本插画师做成亮色纸板书。",
+    "so_what": "内容品牌想在拥挤老品类里零预算破圈，第一件单品就要有自带社交货币的物理巧思，并用鲜明审美立场筛出第一批死忠审美同好。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "HyperFrames：HeyGen 开源的代码驱动 AI 视频编辑器，用 HTML/CSS 写镜头并登顶 GitHub 趋势",
+    "source": "HyperFrames",
+    "url": "https://hyperframes.studio/",
+    "pinned": true,
+    "media": "https://hyperframes.studio/og-home-2026-12.jpg",
+    "note": "HeyGen 以 Apache-2.0 开源的代码化视频编辑工具，官网展示已获超 10 万 GitHub Stars；创作者可用 Claude Code、Codex 或免费跨端桌面应用，直接把原始素材与漫画冲击帧、纸片标题、动态贴纸和字幕特效写成可编辑结构输出成片，无需在传统时间线上逐帧手调。",
+    "so_what": "对节奏感强、包装密集的短片与漫剧预告来说，用代码管镜头动效和字幕排版，既能无限复用模板又能让 AI 精准修改单个元素。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "当 GPT-6.3 Astra 开始靠写 Blender 代码拍短片，Seedance 这类视频模型还剩什么位置？",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510305.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/0d78bf02-da8f-11ed-a86f-00163e0b5ff3.jpg",
+    "note": "文章结合重建伦敦水晶宫、《清明上河图》与作者自测文旅片案例，剖析语言模型直接写 Blender/Three.js 代码拍片为何能告别“改一只鸟整屏全变”的抽卡噩梦，并预判 AI 视频将分化为纯代码 3D 渲染、“代码白模预演 + 视频模型出最终画面”混合流与纯真人/情绪生成三条路线。",
+    "so_what": "漫剧创作者不必在代码和视频模型之间二选一，用代码先把空间构图、运镜和白模走位定死，再喂给视频模型渲染质感，控制力会高出一个维度。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "OCTOPUS CINEMA 发布 Colori：一句话提示词生成本地 GPU 实时运行的 Premiere 视频特效与调色工具",
+    "source": "CineD",
+    "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/",
+    "pinned": false,
+    "media": "https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured.jpg",
+    "note": "英国影像软件商 OCTOPUS CINEMA 推出 Colori，创作者输入自然语言描述即可生成带独立滑块、拾色器与下拉菜单的专属 GPU 视频工具，在 macOS/Windows 独立端或免费 Premiere 插件里离线实时运行；官方称仅上传提示词文本不传视频画面，免费版每月含 8 次额度，Resolve 与 Nuke 版规划中。",
+    "so_what": "后期管线里大量零碎风格化滤镜和调色需求，以前要么等插件商更新要么硬啃 Shader，现在用自然语言现造现跑本地实时插件正变得触手可及。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "迪士尼《熊的传说》导演推出浏览器手绘动画工具 PaperPop：支持洋葱皮、律表与纯本地创作",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/aaron-blaise-brings-hand-drawn-animation-to-browsers-with-paperpop-app/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/PaperPop-01-Pencil-to-Color.jpg",
+    "note": "动画导演 Aaron Blaise 与制片人 Nick Burch 宣布 12 月 17 日全球上线免安装浏览器逐帧动画工具 PaperPop，提供洋葱皮、传统律表及摄像头拍纸上铅笔测试功能，导演计划全程用它制作下一部短片《Blue》；官方明确不含任何生成式 AI 工具、作品留在本地，属传统手绘动画参考，非 AI 生成。",
+    "so_what": "在 AI 视频容易泛滥同质化光滑画面的当下，这种零硬件门槛的逐帧手绘工具能帮独立创作者把真实笔触和传统节奏感重新带回短片。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "反派弧光（Villain Arc）完整拆解：为什么令人难忘的反派从不觉得自己是坏人",
+    "source": "StudioBinder",
+    "url": "https://www.studiobinder.com/blog/villain-arc/",
+    "pinned": true,
+    "media": "https://s.studiobinder.com/wp-content/uploads/2026/10/Villain-arc-character-transformation-and-dark-storytelling-narrative-paths-StudioBinder.jpg",
+    "note": "长文系统区分“没有变化的障碍型反派（如《大白鲨》）”与“围绕信念演化的反派弧光”：真正让人难忘的反派（如达斯·维达、老白、汉尼拔）都在按自洽世界观追求合理目标，区别于主角走向自我觉醒，反派弧光往往在一次次冲突测试里走向更偏执的自我确信。",
+    "so_what": "写对手戏时别再只给反派贴“残忍”“变态”标签，先把他为什么坚信自己是在纠正错误写透，主角和观众才会真正被他的逻辑刺痛。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "重读《天国王朝》导剪版“下棋对白”：鲍德温四世一句“灵魂只归你自己保管”如何定调全片",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/king-baldwin-kingdom-of-heaven",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68925754&width=1200&height=600&coordinates=142%2C0%2C142%2C0",
+    "note": "作者精读编剧 William Monahan 笔下麻风国王鲍德温四世与铁匠巴里安的静室棋局：全片虽有宏大战争与权谋，却在一场安静对弈里点明“国王可以摆布你的肉身如棋子，但你的灵魂只能由你自己交代”，用一句极简台词把历史宏大叙事稳稳落回个人良知抉择。",
+    "so_what": "写大题材或高概念故事最忌全篇喊口号，找一场安静的一对一动作戏（如下棋、吃饭）埋下一句贯穿人物命运底线的台词，全片立意立刻立住。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "配乐师 Stuart Michael Thomas 访谈：给电影配乐像做减法雕塑，要学会“给故事让路”和反向配乐",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/composer-stuart-michael-thomas",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68909280&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+    "note": "曾为 Netflix 与翠贝卡入围片配乐的 Stuart Michael Thomas 分享创作纪律：即便看过粗剪，见导演第一句仍是“请告诉我你想讲什么故事”；从摇滚乐队转行电影必须戒掉“铺得越满越好”的惯性，影片会在生理上“排斥”错误的音乐，高张力戏里反着画面情绪做克制留白反而更有劲。",
+    "so_what": "给短剧或动画配音配乐时别用震耳欲聋的 BGM 替观众翻译情绪，真正高级的声音设计是做减法、给留白，甚至在最激烈的画面里突然收声。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Scott Myers 2027 写作目标第六讲：用五级日历与“1 点到 5 点写 5–7 页”守住稳定产出",
+    "source": "Go Into The Story",
+    "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-6-schedule/",
+    "pinned": false,
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals---alexa-williams-YwBX02K60A4-unsplash.jpg",
+    "note": "资深编剧导师 Scott Myers 拆解自己全职写剧本时的铁律“1 to 5, 5 to 7”（每天下午 1 点到 5 点交付 5 到 7 页，写完即可收工），并分享身兼多职后如何把年度目标拆进年/季/月/周/日五层日历，借助待办绿色改完成蓝色的视觉反馈稳住长期写作节奏。",
+    "so_what": "长篇与连载最怕等灵感爆发式熬夜，把写作时间段和每日页数锚定下来、完成后给自己明确的收工奖励，普通人也能靠纪律稳稳写完大作品。"
+  },
+  {
+    "category": "产品经理",
+    "title": "《How I AI》双案例拆解：GPT-6.3 Astra 72 小时实测 + Metaview 如何跑出 90% 全员 AI 采用率",
+    "source": "Lenny’s Newsletter",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+    "pinned": true,
+    "media": "https://substackcdn.com/image/fetch/$s_!MC1Y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d986adc-d264-4a30-a918-6586b9b77c82_1456x1048.png",
+    "note": "Claire Vo 实测 GPT-6.3 Astra 搭配 Codex 持久模式 72 小时，靠 70 个子代理通宵清理近 25 万行技术债并跑通前端 QA，但直言 Astra 是顶级工程师却是糟糕的产品策略师；同期 Metaview 分享如何在一年内把周活 AI 采用率从不足 20% 做到近 90%——不看买了多少许可证，而是按人按部门追踪真实用法，并让财务运营用 Claude Code+MCP 取代单人维护的祖传表格。",
+    "so_what": "模型越擅长通宵把规格写成代码，产品经理“定义该做什么、用真实使用指标推动团队落地”的策略判断就越无可替代。"
+  },
+  {
+    "category": "产品经理",
+    "title": "企业 AI 转型第一课：预算只够做一个部门时，如何用“退货单”与四条标尺挑出最先落地的业务",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510238.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2025/04/24/d0baff1e-20fd-11f0-9b1e-00163e09d72f.png",
+    "note": "作者用家具公司“客服部与质量部抢 AI 预算”的真实咨询案例提醒：先拉最近一批退货单看真因，别落入“团队会做什么就推什么”的陷阱；并基于 25 个过往项目经验总结首发试点四标尺——AI 擅长且易验收、不依赖跨系统打通、业务真有积压活、负责人愿拿真实环节试跑。",
+    "so_what": "推进公司内部或客户的第一个 AI 项目时，死磕“少跨部门墙、当天能核对结果”的小切口拿下首胜，远比一上来画大中台蓝图靠谱。"
+  },
+  {
+    "category": "产品经理",
+    "title": "未来词汇与商业前瞻：当 AI 让生成变得廉价，独立思考与“核验真伪”正变成新稀缺市场",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/marketing/6510309.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/13505876-d9eb-11ed-9d7a-00163e0b5ff3.jpg",
+    "note": "文章借一组描述 AI 时代新人类行为的未命名新词（如即时答案导致探究欲丧失的 Unwondering、核验真伪耗费的心理成本 Veritax、算法话术循环 Loopspeak），结合哈佛商学院与 BCG 实验及法拉利深度伪造诈骗案，指出“真实性经济”和激发人类发问的产品正成为下一波商业入口。",
+    "so_what": "做产品规划别总围着“AI 还能替用户省哪一步”打转，去盯着技术富足反手制造的新焦虑与信任成本，往往能先一步定义新赛道。"
+  },
+  {
+    "category": "产品经理",
+    "title": "当 AI 看懂 SDK 之后：实测用 HarmonyOS SDK Skills 三句话跑通三个鸿蒙系统功能",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6510410.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/2026/12/SSRylX77beSdp75F6HhE.png",
+    "note": "作者实测用 DevEco Code 配合 HarmonyOS 统一路由入口 `hmos-one-sdk-skill`，仅靠三条自然语言指令就为会员助手 App 加上服务卡片、系统分享与华为账号登录；指出 AI 编程真正耗时的不是写代码，而是查文档、选接口和排错，把 API 规范与诊断流程封装成 Skill 才是平台降门槛的关键。",
+    "so_what": "给外部开发者或内部业务线开放能力时，光扔一份几百页文档已经过时了，把最佳实践、避坑规则和排错流程打包成标准 Skill 才是新一代开发者体验。"
+  }
+]
