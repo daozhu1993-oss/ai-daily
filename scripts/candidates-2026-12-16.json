@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Diffusers.js 预览版：把图像、短视频和音乐生成搬进浏览器本地 GPU",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "pinned": true,
+    "media": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+    "note": "Hugging Face 发布基于 WebGPU 的扩散模型 JavaScript 库，首批覆盖八个模型家族，可直接读取 Hub 权重；首次加载通常需下载数 GB，部分权重还需授权，远非任意手机即开即用。",
+    "so_what": "独立开发者可以试做无需云端推理费的创作工具，但要先测目标设备显存、下载等待与各模型的商用许可。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Gemini Decision 2 上线：不写长答案，直接给决策选项打分",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32918",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1216/6393300912987513284420094.png",
+    "note": "据 AIbase 报道，Gemini Decision 2 已接入 Decisions API，支持多模态输入与选项概率输出，端到端延迟为 120–170 毫秒；这是面向高频分类、审核与路由的决策接口，并非聊天模型提速的通用结论。",
+    "so_what": "做客服分流、内容筛选或任务路由时，先判断是否只需要一个分数；少生成一大段解释，往往比继续调长提示词更合适。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Phonon 再缩小：最小 11.5 MB 的离线英文语音模型，开放权重限非商用",
+    "source": "Gradium / Hugging Face",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "pinned": false,
+    "media": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+    "note": "Gradium 发布 4.5M、6.8M 与 13M 三款英文 TTS，含 codec 的最小量化下载为 11.5 MB，后两款可使用定制音色；权重采用 CC BY-NC 4.0，不能把“可下载”理解为可直接商用。",
+    "so_what": "玩具、离线网页与轻设备语音原型有了更小的试验底座；准备卖产品时，需要另核商业授权，不能只看参数和体积。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Lyria 4：先规划全曲，再单独重写段落或替换乐器轨",
+    "source": "Google DeepMind",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "pinned": false,
+    "media": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+    "note": "Google 的音乐模型把时间标记的歌曲结构作为编辑基础，支持围绕录音生成、局部改写与分轨替换；各入口开放能力不同，Gemini App 先向符合条件的 Ultra 用户提供早期预览，编辑功能仍分批开放。",
+    "so_what": "创作工具的价值正在转向“保住满意部分，只改不满意部分”；做任何生成产品，都值得把局部修改设计成核心流程。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "GitHub Noodles 邀请制预览：让决策理由、可点原型与 Agent 任务一起留在仓库旁",
+    "source": "GitHub Blog",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+    "pinned": true,
+    "media": "https://blog.github.com/media/changelog/github-noodles-in-technical-preview/noodles_header.jpg",
+    "note": "Noodles 把 Markdown、白板、交互 HTML 原型和带负责人、理由的决策放在同一协作空间，可转成 Issue 并供本地 Agent 经 MCP 读取；目前须申请获邀，Copilot 能力还涉及 AI Credits。",
+    "so_what": "别只给代理一张待办清单，把“为什么这么定”和已认可的原型一起留存，才能减少下一轮协作重复争论和返工。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "WorkBuddy 企业版 AICC 实践：给敏感推理补上可验证的隔离边界",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510809.html",
+    "pinned": false,
+    "media": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-6c664dc6cb388c458ff7379f8177.png",
+    "note": "文章拆解可信执行环境、字段级加密与远程证明如何配合：先验证推理节点，再释放密钥；同时明确 AICC 保护的是推理环节，不能替代仓库权限、密钥管理，也不会追溯加密此前已发出的内容。",
+    "so_what": "给企业做 AI 方案，先画清数据经过哪些环节、由谁解密、能拿出什么验证证据，比笼统承诺“数据安全”更有说服力。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Tabbit 2.0“页问”发布：浏览器登录态、本地文件与微应用进入同一任务流",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32909",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1215/6393294681657325307895621.jpg",
+    "note": "据 AIbase 报道，美团将本地执行引擎、网页控制与授权目录连接起来，并用“妙用”生成带持久化存储的桌面微应用；本地任务模式先向专业版开放，不能把官网可下载等同于全功能免费。",
+    "so_what": "小团队做办公代理时，值得围绕已有登录态、目录权限与产物原地编辑建立闭环，减少用户在浏览器和文件夹之间搬运。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "tldraw 用《异星工厂》解释交付瓶颈：Agent 写快了，PR 不能无限堆",
+    "source": "tldraw",
+    "url": "https://tldraw.dev/blog/the-factory-must-grow",
+    "pinned": false,
+    "media": "https://cdn.sanity.io/images/ij3ytvrl/production/3462bb1e16b8ba29b72ce1595a0d2826434f4fac-2395x1406.png?w=1200&fit=max",
+    "note": "工程师把代码评审比作产线最慢的一道工序：限制待审任务、缩小 PR、先自动排掉明显错误，再扩充评审能力；文章也保留一个追问——哪些环节适合工厂化，哪些还要留给手艺与品味。",
+    "so_what": "先看工作在哪里排队，再决定要不要增加 Agent；独立开发者同样应限制并行任务，把可验收交付当产出，而非生成代码量。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Expo CEO 的 Exact 实验：近乎单人做新语言，用互相链接的规格驱动 Agent",
+    "source": "The Pragmatic Engineer",
+    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+    "pinned": true,
+    "media": "https://substackcdn.com/image/fetch/$s_!UyNH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b58eb99-2787-4881-b293-e8859d03985a_885x852.png",
+    "note": "专访回顾 Charlie Cheever 近三个月主导、同事少量协助的跨端框架重写：用关联文档记录研究、决策和规格，并在多台真机验证；Exact 仍处 pre-alpha，六端目标与性能说法不等于成熟交付保证，文章含付费部分。",
+    "so_what": "个人杠杆不只来自多开窗口，更来自可定位的规格、编译反馈和真机验证；先把这些补齐，再扩大想做的产品范围。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Pond：把分散收藏变成本地可搜索、可供 MCP 调用的素材库",
+    "source": "Pond",
+    "url": "https://pond.raphaelsalaja.com/",
+    "pinned": false,
+    "media": "https://pond.raphaelsalaja.com/opengraph-image?0f20b8a7f6322183",
+    "note": "这款免费开源桌面工具把跨平台收藏、图内文字识别、视频转写和画布整理串起来，还提供 CLI、API 与 MCP；官网展示的是产品能力与开源维护，不是已经验证的盈利案例。",
+    "so_what": "独立工具未必需要再做一个内容平台，把用户散落在各处的已有资产接回来、搜得到、用得上，就是具体而持续的需求。"
+  },
+  {
+    "category": "一人公司",
+    "title": "IPA Builder：把打包、签名、分发与真机排障收进一个原生 macOS 工作台",
+    "source": "IPA Builder / GitHub",
+    "url": "https://github.com/codertj93/IPA-Builder",
+    "pinned": false,
+    "media": "https://opengraph.githubassets.com/6175194c4d27fb394c040e0abd7b2d48d6e2dc85b7bc23930e90e944f4eaaaf4/codertj93/IPA-Builder",
+    "note": "MIT 开源项目统一处理原生 iOS、Flutter 与 React Native 工程，提供签名检查、IPA 体检、分发与 USB 真机工作台；这些能力来自仓库说明，尚未在本次采编中安装复测。",
+    "so_what": "找一人产品方向时，不妨沿着专业用户每天反复切换的工具链找机会；省掉一轮签名排障，比再加一个通用聊天入口更具体。"
+  },
+  {
+    "category": "一人公司",
+    "title": "DeskDive：16.3 MB 原生 Rust 桌面代理，把接管暂停和危险点击确认留在本机",
+    "source": "DeskDive",
+    "url": "https://lymvista.github.io/DeskDive/",
+    "pinned": false,
+    "media": "https://lymvista.github.io/DeskDive/assets/deskdive-social-preview.png",
+    "note": "项目发布跨平台单文件版本，可接云端兼容接口或本地模型，并提供 MCP；官网毫秒级截图、指针与停止响应数据来自特定 Linux 硬件测试，不能外推为整项任务速度。",
+    "so_what": "挑战大厂工具可以从轻量部署、模型可替换和本地控制切入；先做好用户随时拿回鼠标的体验，再谈自主执行多少步骤。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Figma 复盘画布代码化：从网页渲染器走向真实代码环境，Sites 将于明年 2 月退场",
+    "source": "Figma Blog",
+    "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+    "pinned": true,
+    "media": "https://cdn.sanity.io/images/599r6htc/regionalized/15eeffb85f543573b0743a50b62e6949c74a22bf-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+    "note": "官方解释为何把构建搬进 Linux 沙箱、让代码独立存入 Git，并支持在真实代码库上做原型；Figma Sites 将于 2027 年 2 月 1 日停止提供，已有站点可用免费迁移工具转向 Make。",
+    "so_what": "设计工具的竞争正延伸到依赖安装、版本协作与生产代码；做原型前先确认如何进入现有工程，避免再造一套无法回流的演示。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Tunerva：复古收音机不只是一层皮，预设键、均衡器与遥控都能用",
+    "source": "Tunerva",
+    "url": "https://tunerva.app/",
+    "pinned": false,
+    "media": "https://tunerva.app/app-wide.png",
+    "note": "网页用手机与宽屏两种机身适配广播、播客及电视频道，把长按存台、真实 EQ、VU 表和手机遥控统一在硬件隐喻中；这是今日收录的体验案例，部分功能此前已更新。",
+    "so_what": "拟物设计的价值来自可学习的操作反馈；做怀旧产品时，要让旋钮和按键承担真实任务，用户才会在新鲜劲过后继续使用。"
+  },
+  {
+    "category": "产品设计",
+    "title": "从确认视觉稿到可编辑 SVG：一位设计师的四个 AI 复刻实验",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510510.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2024/07/02/08844210-386b-11ef-9bfa-00163e142b65.png",
+    "note": "作者展示 Blender、复杂 UI、SVG 图标与数据大屏实验，提出先确认视觉方向再交给模型开发；“一模一样”和耗时是作者对有限样本的体验，不能当成通用精度结论。",
+    "so_what": "可以借鉴先定视觉再实现的顺序，但交付时仍要逐项核字体、布局、交互与图形可编辑性，别把看上去相似当成验收完成。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Shaker 声学游乐场：敲杯子、换材质，让抽象参数直接变成可听的差别",
+    "source": "Shaker",
+    "url": "https://douglastarr.com/shaker/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-16-shaker-wasm-acoustics-387feb65e790.jpg?v=2026-12-16",
+    "note": "浏览器根据物体振动与碰撞模拟声音，把材质、尺寸、敲击物和房间变成可即时对比的控制项，还可导出 WAV 与场景；它是有范围限制的物理模拟，非通用拟音 AI。",
+    "so_what": "设计复杂工具时，可以先给用户一组能听、能看、能比较的例子，再解释参数；感知到差别，比先读一屏术语更容易上手。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Foodora 插画系统：75 余件资产、23 个动效，把空状态也做成同一品牌语言",
+    "source": "Mindsparkle Mag / illo",
+    "url": "https://mindsparklemag.com/designs/foodoras-app-speaks-one-illustrated-language-down-to-the-error-screens",
+    "pinned": true,
+    "media": "https://mindsparklemag.com/storage/media/34030/foodora-app-illustration-system-home-screen-icons-illo-mindsparkle-mag-1.jpg",
+    "note": "illo 用共享网格与二维渐变建立可扩展资产族，覆盖菜系图标、订单追踪、空状态与错误页，并把原则交给内部团队继续创作；统一感来自结构与规则，不只是颜色一致。",
+    "so_what": "个人产品先做一套小而完整的图标、空状态和动效规则，比在不同页面临时拼贴更能形成品牌记忆，也能减少后续扩展成本。"
+  },
+  {
+    "category": "审美提升",
+    "title": "松本清张英文书封：RL Aqva 与 Mabry 如何撑起一整套悬疑小说气质",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/81648/seicho-matsumoto-novel-series",
+    "pinned": false,
+    "media": "https://assets.fontsinuse.com/static/use-media-items/312/311360/upto-700xauto/6afde530/1_d8636e44-61c5-40e3-be4c-d57e961c356b.webp",
+    "note": "案例记录 Kamil Rekosz 在 Rachel Ake 艺术指导下为 Modern Library 设计的系列封面，以鲜明字形、色块与系列秩序承载心理悬疑感；很适合对照观察同一字体组合如何容纳不同书名。",
+    "so_what": "给内容系列做封面，先锁住字体关系和版面规则，再变化图像与色块；让读者一眼认出是一家，比每期重新发明风格更重要。"
+  },
+  {
+    "category": "审美提升",
+    "title": "迪拜阿法迪古堡改造：四座新展厅沉入地下，把主角留给老建筑",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/15/dubai-oldest-standing-building-restoration/",
+    "pinned": false,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/al-fahidi-fort-the-lovetriangle-architecture-renovations-dubai-museum_dezeen_2364_sq.jpg",
+    "note": "The Love Triangle 将新增展厅藏在浅水池下，尽量保留珊瑚石与石膏原貌，并把回收材料用于新地面；建筑师让新介入后退，博物馆最重要的展品仍是古堡本身。",
+    "so_what": "做作品集、品牌页或老产品改版时，先辨认最值得保留的主角；新增设计能否安静托住它，比新增多少视觉效果更值得衡量。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Ryodgie 的个人站：用编辑层级和作品目录代替冗长自我介绍",
+    "source": "Ryodgie Barnatia",
+    "url": "https://ryodgie.com/",
+    "pinned": false,
+    "media": "https://www.ryodgie.com/og-home.jpg",
+    "note": "设计师把品牌、网页与编辑概念按项目直接展开，说明中强调在媒体行业积累的层级、节奏和克制；站内包含概念作品，不能把全部陈列都当成商业客户项目。",
+    "so_what": "个人站可以先让作品证明能力，再解释履历；项目标签、清楚的服务范围与顺手联系入口，往往比大段宣言更利于客户判断。"
+  },
+  {
+    "category": "产品营销",
+    "title": "红果上线“果条”：制作变便宜之后，短剧团队还要算获客账",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6510744.html",
+    "pinned": true,
+    "media": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-8de5b092066226c464d93f6fc01b.jpg",
+    "note": "文章讨论版权方付费加热入口：平台称购买不改变原分成及自然推荐规则，但小团队会多一个预算选择；文中回本比例与播放收益来自引用统计，不代表任何单部作品的预期回报。",
+    "so_what": "做 AI 漫剧别只列生成费，把试错、制作、投流和回款周期放在同一张表；先设停止追加预算的线，再决定是否买曝光。"
+  },
+  {
+    "category": "产品营销",
+    "title": "重读 JTBD：用户买的不是抽象功能，而是具体场景中要完成的事",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/marketing/6510501.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/723384dc-d9df-11ed-8fc2-00163e0b5ff3.jpg",
+    "note": "作者从理论来源与奶昔案例说明，同一个“耐吃”特性在通勤与儿童加餐场景里可能一好一坏；功能、情感和社会任务需要放回当时的条件里理解，不能只凭用户画像推演。",
+    "so_what": "改落地页时，先写清谁在什么时刻遇到什么阻碍、希望怎样前进，再写功能；把购买理由落在场景，比堆“高效智能”更可检验。"
+  },
+  {
+    "category": "产品营销",
+    "title": "实体生意的前后端：低价钩子能带来人，复购承接才决定利润",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6510582.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/6fa1d006-d9ea-11ed-a6e8-00163e0b5ff3.jpg",
+    "note": "这篇经营方法文区分首次获客与后续成交、留存、转介绍，用完整客户价值解释为何活动热闹仍可能亏钱；它提供的是经营框架，没有可直接套用的实测增长保证。",
+    "so_what": "独立软件同样应把免费试用后的激活、付费与续用路径接上；评估一个增长动作，要追到后续收入和服务成本，而非停在注册数。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Nicolas Bustamante 的软件创业观察：功能容易复刻后，入口和信任如何留下价值",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/chuangye/6510572.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/0aefb984-d9ef-11ed-a8b0-00163e0b5ff3.jpg",
+    "note": "文章借 Doctrine 与 Fintool 的经历讨论垂直软件压力，以及通用平台、渠道入口和客户心智负担的变化；“AGI 虚无主义”是受访者对行业情绪的概括，不是所有 SaaS 已失去需求的事实。",
+    "so_what": "给产品定价和讲价值时，少用模型暂时不会的功能当长期壁垒，多证明接入成本、可信交付与持续服务为什么值得客户留下。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Kling 4.5 Preview 实测：先用 480p 样片试动作，再决定是否出 1080p 正片",
+    "source": "量子位",
+    "url": "https://www.qbitai.com/2026/12/517263.html",
+    "pinned": true,
+    "media": "https://upload.chinaz.com/2026/1215/6393293175078742294399496.png",
+    "note": "媒体展示列车打斗、舞蹈、微缩玩具长镜头等样例，报道最长 45 秒生成与样片模式；这是预览模型的有限实测，不能由展示片推断复杂动作每次都成功。",
+    "so_what": "漫剧可以先用低清样片验证走位、动作衔接和镜头逻辑，把预算留给已经通过故事与表演检查的镜头，再逐镜确认角色一致性。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "PixVerse V7 发布：60 秒音视频 Beta 与 0.1 秒时间标记，让长镜头有编排入口",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32899",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1215/6393292686244851119327084.png",
+    "note": "据 AIbase 报道，新版开放最长 60 秒连续音视频 Beta，支持时间标记控制及多模态参考编辑；速度、价格降幅与榜单成绩均为发布报道口径，采编未独立复现。",
+    "so_what": "写生成分镜时可把动作、镜头和音效拆成带时间标记的事件表，但仍要检查实际成片，不能把指令粒度等同于执行精度。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Param3DBench：改了货架层数，罐子还悬空吗？用参数联动检验 AI 三维资产",
+    "source": "Param3DBench",
+    "url": "https://www.param3dbench.com/",
+    "pinned": false,
+    "media": "https://www.param3dbench.com/assets/cases/10-jar-shelf-levels.jpg",
+    "note": "项目组介绍包含 200 项任务的 Blender 生成器评测，分别检查任务符合度、视觉质量、参数可控性与真实感，并以“模型×执行框架”记录结果；评的是可重建可修改资产，不只是一张漂亮渲染图。",
+    "so_what": "给系列漫剧做可复用场景时，验收要加一轮尺寸、数量和布局修改；相邻部件跟不跟着变，直接决定资产能否撑过下一集。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "HappyOyster 1.5：边生成边改角色行动，实时世界模型开始补空间记忆",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32912",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1215/6393295403365180487805986.png",
+    "note": "据 AIbase 报道，模型支持 720p、三分钟以上持续生成，并新增文本干预与增强时空记忆，官网已开放体验；最快一秒响应是厂商口径，持续生成也不等于可直接交付的完整叙事。",
+    "so_what": "可把它当场面探索与运镜试验工具，先看角色回到画面、镜头折返时是否仍一致；长时生成最终仍要服务清楚的戏剧动作。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "三次升级法：第一幕封退路，第二幕夺支撑，第三幕逼出代价",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/the-rule-of-three-escalations",
+    "pinned": true,
+    "media": "https://nofilmschool.com/media-library/image.webp?id=59807419&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+    "note": "文章把冲突升级拆成承诺、剥夺与抉择：先让主角不能轻易离开，再不断改变障碍性质，最终逼他在想得到的东西与必须成为的人之间选择，避免第二幕只是重复受挫。",
+    "so_what": "拿正在写的短剧逐场标注：这场究竟失去了什么、下一场为何更难？如果只换地点和对手，冲突可能尚未真正升级。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "从《盗火线》咖啡馆对谈学反派：让两个人各有非做不可的事",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/heat-quote",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68935214&width=1200&height=600&coordinates=160%2C0%2C160%2C0",
+    "note": "作者拆解警匪相互认可能力却无法回避冲突的场景：对立来自各自的职业、欲望与执念，不靠反派长篇自述恶意；势均力敌的价值碰撞也让结局真正带上悬念。",
+    "so_what": "写对手戏前，分别列出双方最擅长什么、坚持什么、愿意付什么代价；让两条行动线必然相撞，台词就不必替人物解释全部动机。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《泰迪熊》转二维动画的主创访谈：世界能放大，人物责任不能丢",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/ted-the-animated-series-showrunners-on-reimagining-the-thunder-buddies-in-2d/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/TED-The-Animated-Series_212320_00001.jpg",
+    "note": "两位主创谈用家庭责任稳住荒诞角色，并承认曾放弃已写一两周却“不像这部剧”的故事；本片为传统手绘动画，访谈中的多轮改写、筛看与角色草图流程可供系列创作参考。",
+    "so_what": "做角色 IP，先定哪些冲动不能变、进入新阶段后多了什么责任；每集是否属于这个系列，要比已经投入多少制作时间更先判断。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《白虎纵队》的声音叙事：借恐怖片质感，却不替观众规定情绪",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/composer-dylann-miller",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68892701&width=1200&height=600&coordinates=18%2C0%2C18%2C0",
+    "note": "作曲家解释如何把不完美的有机音色融入风、树叶和营地环境，并在轻松片段保持克制，避免把真实处境煽成单一情绪；这是纪录片声音创作访谈，可作场景叙事参考。",
+    "so_what": "写有声分镜时，先明确哪些信息由环境声、距离变化或沉默承担；别让台词和声音不断重复同一个情绪，给观众留出理解空间。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Product Builder 路线图：会交付是入场券，判断和评估仍是工作主轴",
+    "source": "Aakash Gupta",
+    "url": "https://www.news.aakashg.com/p/product-builder-roadmap-2027",
+    "pinned": true,
+    "media": "https://substackcdn.com/image/fetch/$s_!dK_I!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2273c0f3-0e09-4e78-a03c-72613ffce423_1456x835.png",
+    "note": "作者分析 247 家科技公司的 1,081 个 PM 职位，按自定义口径统计约 22% 要求亲手构建，AI PM 中约 39%；文章注明获品牌赞助，样本比例不能外推成整个就业市场。",
+    "so_what": "转型产品人可以准备一个能展示调研、取舍、构建和效果验证的完整案例；简历写清自己如何实现结果，比只罗列 AI 工具更有用。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Teresa Torres 年终实验复盘：先分清是在学技术，还是在替换真工具",
+    "source": "Product Talk",
+    "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+    "pinned": false,
+    "media": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/2026-retro-ai-experiments-atp.webp",
+    "note": "两位产品教练复盘自用开票、任务与旅行工具，既分享三天替换旧工具的经历，也承认需求没说清导致返工；维护十余个产品后，小而聚焦的项目技能比过度设计更实用。",
+    "so_what": "每次 AI 实验先写一个目的和一条成功标准；自用工具可刻意收窄范围，面向客户的产品则要补上真实边界与维护责任。"
+  },
+  {
+    "category": "产品经理",
+    "title": "声网 Call Agent 落地复盘：功能当天上线，客户结果为何仍要磨十二周",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/pd/6510756.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/2026/12/LDUhp5ZEwWbpzW2rZGq3.jpg",
+    "note": "产品负责人讲述外呼交付、驻场与 Harness 经验沉淀：必须先对齐转化的分子分母，再用实验验证技术修复是否改善业务；一个方言识别问题修好，不代表整体转化就会变好。",
+    "so_what": "做 ToB Agent，先把合格结果定义到客户愿意验收的程度，再设计试验和经验回流；“系统跑了”与“生意成立”需要两套证据。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Resend 黑客周复盘：提前攒题、跨团队组队，用四分钟讲清试验",
+    "source": "Resend",
+    "url": "https://resend.com/blog/how-we-run-hack-week",
+    "pinned": false,
+    "media": "https://cdn.resend.com/posts/hackweek-2026.jpg",
+    "note": "团队在文章中公开三周预热、48 个想法、20 组试验与限时演示的组织方式，保留日常事故响应，并允许项目失败或不进入路线图；这是此前活动的复盘，并非所有演示都已产品化。",
+    "so_what": "小团队也可固定一段探索时间，用短演示讲清学到什么，再决定是否接入主产品；别把实验办成必须宣布成功的发布会。"
+  }
+]
