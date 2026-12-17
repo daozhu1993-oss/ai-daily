@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-17",
+  "checked_at": "2026-12-17T01:50:23.540775+00:00",
+  "candidate_sha256": "344f4fe187e5cdca6559152cffda5a3f9213d30ea0b835fd1da2e6bb35bedde4",
+  "used_sha256": "3c6b70cf4a78e40ad596635de19c5bd2a7de445db000c9df6e2f5703e8493702",
+  "previous_url_count": 4808,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32944",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32944",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202611060946405299_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202611060946405299_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+      "status": "200",
+      "content_type": "image/gif",
+      "final_url": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32948",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32948",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202304261750583758_2.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202304261750583758_2.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/posthog/tastelab",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/posthog/tastelab",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/089540e6430a00c0f9287e07d27370f4410388a4b10fd66143576987b085f5c4/PostHog/tastelab",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/089540e6430a00c0f9287e07d27370f4410388a4b10fd66143576987b085f5c4/PostHog/tastelab",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6511580.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6511580.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-29b1a122ffbc8d25d19a52d14eef.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-29b1a122ffbc8d25d19a52d14eef.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32942",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32942",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202611131045429800_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202611131045429800_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6511349.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6511349.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/09/24/72da5626-7a66-11ef-b388-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/09/24/72da5626-7a66-11ef-b388-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://livingmechanisms.com/share.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://livingmechanisms.com/share.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://dot1226.github.io/iap-break-even/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://dot1226.github.io/iap-break-even/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-17-iap-break-even-model-3d7f0289d837.jpg?v=2026-12-17",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-17-iap-break-even-model-3d7f0289d837.jpg?v=2026-12-17",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-17-termina-lyra-terminal-26214024f93a.jpg?v=2026-12-17",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-17-termina-lyra-terminal-26214024f93a.jpg?v=2026-12-17",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://readferry.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://readferry.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://readferry.com/images/en-share.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://readferry.com/images/en-share.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://kaitamaki.com/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://kaitamaki.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://kaitamaki.com/og/site.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://kaitamaki.com/og/site.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.edgedrop.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.edgedrop.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.edgedrop.app/og-image.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://www.edgedrop.app/og-image.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://cloud-lab-lovis.vercel.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://cloud-lab-lovis.vercel.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cloud-lab-lovis.vercel.app/preview.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cloud-lab-lovis.vercel.app/preview.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bpando.org/wp-content/uploads/social.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://bpando.org/wp-content/uploads/social.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/biblo-turns-an-open-book-into-the-door-to-denmarks-digital-libraries",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/biblo-turns-an-open-book-into-the-door-to-denmarks-digital-libraries",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/34078/biblo-library-app-icons-visual-identity-e-types-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/34078/biblo-library-app-icons-visual-identity-e-types-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/hcch-roof-for-looking-out-pavilion-chongqing-china_dezeen_1704_col_sq.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/hcch-roof-for-looking-out-pavilion-chongqing-china_dezeen_1704_col_sq.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026&k=dfa663331b986c04cea44a0f3b59b2c2&v=094d0f1f",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026&k=dfa663331b986c04cea44a0f3b59b2c2&v=094d0f1f",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://blog.readwise.io/readwise-books-launched/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://blog.readwise.io/readwise-books-launched/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://blog.readwise.io/content/images/size/w1200/2026/12/readwise-books-cover--1--1.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://blog.readwise.io/content/images/size/w1200/2026/12/readwise-books-cover--1--1.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/michael-clasen-selling-type-like-a-fashion-label",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/michael-clasen-selling-type-like-a-fashion-label",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/33977/michael-clasen-kimera-type-foundry-founder-with-kmr-apparat-interview-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/33977/michael-clasen-kimera-type-foundry-founder-with-kmr-apparat-interview-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81817/park-at-kims-stamp",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81817/park-at-kims-stamp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81817/park-at-kims-stamp&k=9e89c66b4554e7f89d77f688af405236&v=713b7b21",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81817/park-at-kims-stamp&k=9e89c66b4554e7f89d77f688af405236&v=713b7b21",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXN6ET2EY2DSHGEH3B2DC.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXN6ET2EY2DSHGEH3B2DC.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32934",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32934",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/201906242208064335_2.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/201906242208064335_2.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32931",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32931",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1216/6393302623160012121216779.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://upload.chinaz.com/2026/1216/6393302623160012121216779.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/the-world-is-dancing-poetry-in-motion/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/the-world-is-dancing-poetry-in-motion/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/The-World-Is-Dancing-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/The-World-Is-Dancing-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/camp-studios-salil-bhayani-sounds-off-on-the-art-of-creating-music-for-animation/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/camp-studios-salil-bhayani-sounds-off-on-the-art-of-creating-music-for-animation/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/cAMP-Studio_Salil-Bhayani-At-Annecy-Film-Festival-2023.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/cAMP-Studio_Salil-Bhayani-At-Annecy-Film-Festival-2023.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/tweetstorm-eric-heisserer-on-drafts-parentheticals-respect/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/tweetstorm-eric-heisserer-on-drafts-parentheticals-respect/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/twitter-1.jpeg",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/twitter-1.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/voiceprint-exercise-writers",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/voiceprint-exercise-writers",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=34694191&width=1200&height=600&coordinates=0%2C209%2C0%2C210",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=34694191&width=1200&height=600&coordinates=0%2C209%2C0%2C210",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/screenwriting-lessons-from-shane-black",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/screenwriting-lessons-from-shane-black",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68942455&width=1200&height=600&coordinates=160%2C0%2C160%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68942455&width=1200&height=600&coordinates=160%2C0%2C160%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=34063351&width=1200&height=600&coordinates=46%2C0%2C46%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=34063351&width=1200&height=600&coordinates=46%2C0%2C46%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/evaluating/6511299.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/evaluating/6511299.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/59cc8a24-da8e-11ed-aeb8-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/59cc8a24-da8e-11ed-aeb8-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.producttalk.org/where-discovery-starts/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.producttalk.org/where-discovery-starts/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/Scaling_Product_Discovery_Framework.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/Scaling_Product_Discovery_Framework.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/adobe-generative-ai-choice",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/adobe-generative-ai-choice",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.webp?id=68941665&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://nofilmschool.com/media-library/image.webp?id=68941665&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6511201.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6511201.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/85b1c13a-d9ea-11ed-bd74-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/85b1c13a-d9ea-11ed-bd74-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}

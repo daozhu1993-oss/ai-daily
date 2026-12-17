@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Gemini Live Duplex 1 说到一半，还能听见你改主意",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "pinned": true,
+    "media": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+    "note": "Google 在 AI Studio 提供两款语音模型。Duplex 1 能同时看、听、说，手机端 Gemini 应用正陆续推送的则是 Live 1。",
+    "so_what": "给语音助手加一道验收题。它念地址时突然纠正门牌号，听它最后复述的是哪一个。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Meta 在美国测试眼镜助手 Muse，手机上的对话可以接着聊",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32944",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/thumb/202611060946405299_0.jpg",
+    "note": "据报道，用户能设置唤醒词，调用其他设备上的对话记录。遇到敏感信息，仍需解锁手机。",
+    "so_what": "跨设备产品要画出交接那一步。手里提着东西的人，能否听明白为什么此刻需要拿出手机？"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "tokenizers 升到 1.0，旧文本切出的编号会变吗",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "pinned": false,
+    "media": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+    "note": "团队报告，相对 0.23 版，部分测试最高提速 50 倍，样本中 99.99% 的编码得到相同的 token ID。这个倍数只描述分词环节。",
+    "so_what": "升级前抽一批带表情、混合语言和特殊符号的真实输入，逐个比对编号，再决定旧缓存能否沿用。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "网站怎么知道来购物的智能体得到了本人同意",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32948",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/thumb/202304261750583758_2.jpg",
+    "note": "据 AIbase 转述彭博报道，OpenAI 正研究如何向网站传递用户授权信号，也在与 Shopify 讨论人工确认环节。具体方案仍在讨论中。",
+    "so_what": "做代购工具时，把查价、加入购物车和付款分开授权，让用户随时看见自己同意到了哪一步。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "让 Claude Code 跑几个小时之前，先备好它能自己执行的检查",
+    "source": "Claude 开发者博客",
+    "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "pinned": true,
+    "media": "https://claude.dev/blog/rethinking-claude-code-best-practices/og.png",
+    "note": "Lydia Hallie 在新版指南里拆解了长任务的运行环境。她还举了个反例，过度强调必须调用鉴权函数，会让模型在无关位置也用上它。",
+    "so_what": "翻出最近三次返工记录，把其中一条改成能跑的测试，再删掉项目说明里那句含糊的提醒。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "让编程助手先交草图，选定方向再写界面",
+    "source": "PostHog · TasteLab",
+    "url": "https://github.com/posthog/tastelab",
+    "pinned": false,
+    "media": "https://opengraph.githubassets.com/089540e6430a00c0f9287e07d27370f4410388a4b10fd66143576987b085f5c4/PostHog/tastelab",
+    "note": "TasteLab 把设计评审放在浏览器里。用户可给草图分档、直接改文案或画出调整意见，再把选择送回编程助手。",
+    "so_what": "让三个草图只改变首屏的信息顺序。你能讲清为什么淘汰其中两个，下一轮才知道该保留什么。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "同样问月收入，为什么智能体查到了日表里的预估值",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6511580.html",
+    "pinned": false,
+    "media": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-29b1a122ffbc8d25d19a52d14eef.png",
+    "note": "作者用一组示例说明，同一个指标有多套定义，日表和月表连日期格式也不同。团队把别名、定义与取数关系分开记录，冲突交给人裁定。",
+    "so_what": "在报表答案旁放一个可展开的取数说明，列出表名、日期范围和计算口径，让业务同事也能查错。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "ElevenCreative MCP 把游戏里的跳跃声和角色对白送回编辑画布",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32942",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/thumb/202611131045429800_0.jpg",
+    "note": "据报道，连接器让用户在 ChatGPT 对话里生成音画素材。跑酷演示中的配乐、音效和图像分别映射到 Flow 画布，可单独修改。",
+    "so_what": "试做交互原型时给每个声音标上触发动作。改一次跳跃声，核对它有没有误替换碰撞声。"
+  },
+  {
+    "category": "一人公司",
+    "title": "一元的小猫补光灯，为什么还需要后置摄像头",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6511349.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2024/09/24/72da5626-7a66-11ef-b388-00163e142b65.png",
+    "note": "陈云飞起初想不通，屏幕朝前怎么给后摄补光？用户照着镜子自拍，正好用得上。他给 Pro 版定价一元，随后持续补上拍摄功能。",
+    "so_what": "遇到看似矛盾的需求，先让用户拍一段手和设备的位置。镜头外那面镜子，可能就决定着下一版做什么。"
+  },
+  {
+    "category": "一人公司",
+    "title": "回程前的 15 天，一个软件开发者在深圳做了台空气监测仪",
+    "source": "Thibault Mathian",
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "pinned": false,
+    "media": "https://livingmechanisms.com/share.png",
+    "note": "作者在打样日记里写到，他用 AI 辅助设计电路板，赶在回程前装上了铝壳。五块板子都得换接头，他从找件到完成返修花了三小时。",
+    "so_what": "第一次做硬件，把最可能出错的连接件先拿实物试装，排期里给返修和第二次取件各留一段时间。"
+  },
+  {
+    "category": "一人公司",
+    "title": "订阅卖出去了，账户里的钱够撑到下次结算吗",
+    "source": "IAP Break-Even",
+    "url": "https://dot1226.github.io/iap-break-even/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-17-iap-break-even-model-3d7f0289d837.jpg?v=2026-12-17",
+    "note": "这款本地试算工具用九个交互案例，把订阅收入、AI 用量、退款、投放和平台账期放到一起算。",
+    "so_what": "固定新增用户数，把重度用户的调用量翻一倍，再把回款推迟一个月，看看哪天最缺现金。"
+  },
+  {
+    "category": "一人公司",
+    "title": "一个人写终端，只留下最舍不得放弃的两个动作",
+    "source": "Termina 开发日志",
+    "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-17-termina-lyra-terminal-26214024f93a.jpg?v=2026-12-17",
+    "note": "作者喜欢 Warp 的多行编辑与命令分块，便用自己的语言 Lyra 写出 Termina。项目采用 MIT 许可，支持 macOS 和 Linux，无需账号。",
+    "so_what": "想做成熟工具的轻量版，先记一周自己反复使用的操作。用这张短清单限定首版，也交代清楚适用人群。"
+  },
+  {
+    "category": "产品设计",
+    "title": "把书拖到 Kindle 之前，先看它修了什么",
+    "source": "ReadFerry",
+    "url": "https://readferry.com/",
+    "pinned": true,
+    "media": "https://readferry.com/images/en-share.jpg",
+    "note": "ReadFerry 在本机修复、转换电子书，拷贝前列出问题与修复项。USB 传输需要桌面版 Chrome 或 Edge，多数 2024 年起推出的 Kindle 还要求使用 Mac。",
+    "so_what": "给批量处理工具加一张写入前的变更清单，特别标出哪些文件会变、哪些会原样留下。"
+  },
+  {
+    "category": "产品设计",
+    "title": "在田巻海的摄影档案里，按 S 跳到另一组里的相似画面",
+    "source": "Kai Tamaki",
+    "url": "https://kaitamaki.com/",
+    "pinned": false,
+    "media": "https://kaitamaki.com/og/site.jpg",
+    "note": "站内快捷键把两种闲逛分开了。S 跨作品寻找呼应，R 随机漫游，左右键仍按原来的顺序翻页。",
+    "so_what": "素材库可以给一张图留两条出口，沿项目继续看，或按构图去别处找灵感。"
+  },
+  {
+    "category": "产品设计",
+    "title": "把 Windows 剪贴板藏在屏幕边缘",
+    "source": "Edge Drop",
+    "url": "https://www.edgedrop.app/",
+    "pinned": false,
+    "media": "https://www.edgedrop.app/og-image.webp",
+    "note": "移到屏幕边缘会拉出卡片架。点文字卡片能粘回上一个应用，图片和文件则能直接拖到目标窗口。",
+    "so_what": "跨应用传递素材时，观察用户的光标最后停在哪儿。让常用动作顺着这条路线发生。"
+  },
+  {
+    "category": "产品设计",
+    "title": "飞进一片云，动一下鼠标就能接手镜头",
+    "source": "Cloud Lab",
+    "url": "https://cloud-lab-lovis.vercel.app/",
+    "pinned": false,
+    "media": "https://cloud-lab-lovis.vercel.app/preview.jpg",
+    "note": "这个 WebGL 2 演示提供自动飞行，也让人随时接管视角、拖动太阳或暂停云层。按 P 可按当前比例保存干净画面。",
+    "so_what": "给编辑器做新手演示时，试着让演示本身成为可操作的第一份作品，用户想动手的瞬间就能接管。"
+  },
+  {
+    "category": "审美提升",
+    "title": "斯德哥尔摩一座美术馆，把楼的轮廓搬上了海报",
+    "source": "BP&O",
+    "url": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
+    "pinned": true,
+    "media": "https://bpando.org/wp-content/uploads/social.jpg",
+    "note": "Bold Scandinavia 从 Bonniers Konsthall 的三角玻璃建筑提取框架，延伸到旗帜、海报和导视。定制字体的圆弧让锐角不那么生硬。",
+    "so_what": "做品牌练习时，从产品实体上描一个轮廓，让它分别承担裁图、指路和装饰三种任务。"
+  },
+  {
+    "category": "审美提升",
+    "title": "一册书，两处切角，丹麦图书馆的三个应用认得出彼此",
+    "source": "Mindsparkle Mag",
+    "url": "https://mindsparklemag.com/designs/biblo-turns-an-open-book-into-the-door-to-denmarks-digital-libraries",
+    "pinned": false,
+    "media": "https://mindsparklemag.com/storage/media/34078/biblo-library-app-icons-visual-identity-e-types-mindsparkle-mag-1.jpg",
+    "note": "e-Types 给 Biblo 系列画了一个既像书封又像半扇门的符号。三个应用共用一组绿色，各有自己的名字。",
+    "so_what": "把同系列图标缩到手机桌面大小，先看它们能否被认作一家，再试能否一次点对。"
+  },
+  {
+    "category": "审美提升",
+    "title": "重庆河边的亭子，屋顶留着切割泡沫的细纹",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing/",
+    "pinned": false,
+    "media": "https://static-2026.dezeen.com/uploads/2026/12/hcch-roof-for-looking-out-pavilion-chongqing-china_dezeen_1704_col_sq.jpg",
+    "note": "合尘建筑用细钢柱托起高低错落的屋面。仿石涂层下是轻质发泡板，热丝切割留下的平行沟纹被特意保留。",
+    "so_what": "画质感时别急着铺满噪点。先想材料如何加工，再沿受力或切割方向留下有限的痕迹。"
+  },
+  {
+    "category": "审美提升",
+    "title": "翻一本讲书籍设计的目录，看数字和缩进怎样领路",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026&k=dfa663331b986c04cea44a0f3b59b2c2&v=094d0f1f",
+    "note": "Alexis Mark 为丹麦年度书籍设计展选用 Maskots 字体。图录把旋转排字、字号反差和缩进带进目录与多语种版面。",
+    "so_what": "拿一页密集列表，暂时去掉分割线。只调整编号大小、缩进和留白，看看还能否迅速找到下一项。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Readwise Books 开门迎客，先让读者带着旧书架进来",
+    "source": "Readwise",
+    "url": "https://blog.readwise.io/readwise-books-launched/",
+    "pinned": true,
+    "media": "https://blog.readwise.io/content/images/size/w1200/2026/12/readwise-books-cover--1--1.png",
+    "note": "经过两个月邀请期，这家独立电子书店向公众开放。读者能同步 Audible 书库，还能补记此前读纸书的进度。",
+    "so_what": "给老用户介绍新品，试着先演示过去积累的东西如何带过来，再请他买第一件新商品。"
+  },
+  {
+    "category": "产品营销",
+    "title": "给一款新字体拍预告片，Kimera 怎么卖字",
+    "source": "Mindsparkle Mag",
+    "url": "https://mindsparklemag.com/designs/michael-clasen-selling-type-like-a-fashion-label",
+    "pinned": false,
+    "media": "https://mindsparklemag.com/storage/media/33977/michael-clasen-kimera-type-foundry-founder-with-kmr-apparat-interview-mindsparkle-mag-1.jpg",
+    "note": "创始人 Michael Clasen 谈到，团队为即将推出的 KMR Shadow 拍了短片。他们想让买家先对一款字体产生感受。",
+    "so_what": "发布模板或素材包，挑一个具体使用场景拍十秒成片。让买家先看见自己能拿它做出什么。"
+  },
+  {
+    "category": "产品营销",
+    "title": "纽约一家咖啡店的纸袋，成了隔壁字厂的实物样张",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/81817/park-at-kims-stamp",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81817/park-at-kims-stamp&k=9e89c66b4554e7f89d77f688af405236&v=713b7b21",
+    "note": "Commercial Type 的设计师是店里的常客。受邀设计印章时，他们把新字体 Schenk 排成紧凑的叠字，印在杯套和点心袋上。",
+    "so_what": "找一个每天都会使用你产品的小店，和店主一起完成一件实物，再用真实使用照片讲合作过程。"
+  },
+  {
+    "category": "产品营销",
+    "title": "每百次爬取有 32 次拿到旧答案，抓得多能说明曝光好吗",
+    "source": "Cloudflare",
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "pinned": false,
+    "media": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXN6ET2EY2DSHGEH3B2DC.png",
+    "note": "Cloudflare 统计了 2026 年 11 月自家网络内可识别爬虫的请求。重复请求里有快速循环，也有对未更新页面的重复抓取。",
+    "so_what": "拆开看爬虫请求、被抓取的独立页面和真实访客。推广复盘里，三项数字回答的是三个不同的问题。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Seedance 2.6 演示武侠长镜头，遮挡之后动作还能接上吗",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32934",
+    "pinned": true,
+    "media": "https://pic.chinaz.com/picmap/thumb/201906242208064335_2.jpg",
+    "note": "据火山引擎大会报道，新版本强调高动态画面、长镜头一致性和视频延长。旗舰版与 Flash 版计划本周上线，可用范围以实际入口为准。",
+    "so_what": "拿一段转身、遮挡、再出画的连续动作试片。逐帧看手里道具换没换边，延长后脚步接没接上。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Seed3D 3.0 支持多视图参考，给反复出镜的道具留一套底稿",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32931",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1216/6393302623160012121216779.jpg",
+    "note": "据报道，模型可接收一至六张参考图，支持部件级精修，已在即梦上线。火山引擎 API 仍属后续计划。",
+    "so_what": "给故事里那只常出现的旧箱子备好正面、侧面和背面图，修完锁扣，再转一圈检查划痕的位置。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《The World Is Dancing》里的少年，去农人的动作里找舞步",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/the-world-is-dancing-poetry-in-motion/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/The-World-Is-Dancing-1.jpg",
+    "note": "这篇动画评论写到，少年从农人反复劳作的动作里看见了韵律，照着家猫学狮子却在比赛里栽了跟头。这是动画叙事参考。",
+    "so_what": "给角色设计招牌动作，先画他每天重复的一件小事。把同样的节奏带进表演，观众就能认出他。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "动画快交片了，作曲家怎样听懂导演要的情绪",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/camp-studios-salil-bhayani-sounds-off-on-the-art-of-creating-music-for-animation/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/cAMP-Studio_Salil-Bhayani-At-Annecy-Film-Festival-2023.jpg",
+    "note": "Salil Bhayani 谈到，配乐团队常在后期才加入，要快速弄清导演的意图。他明确表示团队的音频工作没有使用 AI。",
+    "so_what": "交配乐需求时圈出观众应该改变判断的那一帧。比如门开之前还以为是朋友，门开之后才开始怕。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "先写下角色到最后才说得出口的那句话",
+    "source": "Go Into The Story",
+    "url": "https://gointothestory.blcklst.com/tweetstorm-eric-heisserer-on-drafts-parentheticals-respect/",
+    "pinned": true,
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/twitter-1.jpeg",
+    "note": "这篇整理自 2014 年的经验帖里，Eric Heisserer 用《Hours》回顾自己的写法。先把人物弧光的终点压成最后一句话，再倒回开头，写出那时的他会说什么。",
+    "so_what": "把第一集和最后一集的两句对白对调。如果依然成立，回头找找中间哪次选择真正改变过主角。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "把偏爱的故事写进四格，找出自己总想写的那段关系",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/voiceprint-exercise-writers",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=34694191&width=1200&height=600&coordinates=0%2C209%2C0%2C210",
+    "note": "练习把类型、故事、人物关系和世界设定分栏。清单列得越杂，越容易发现穿过不同类型反复出现的偏好。",
+    "so_what": "从三个最喜欢的故事里各摘一对人物，遮住名姓职业，试着用一句话说清他们为什么离不开对方。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "借肖恩·布莱克的节日戏，给角色一个全城都知道的期限",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/screenwriting-lessons-from-shane-black",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68942455&width=1200&height=600&coordinates=160%2C0%2C160%2C0",
+    "note": "文章拆解节日的两种写法。庆祝的人群能衬出主角的孤单，所有人都知道的庆典时间又能替情节倒数。",
+    "so_what": "写一场赶不上团圆饭的戏，把台词里的时间删掉。让门口渐渐堆满的鞋替家人催他。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《阿拉伯的劳伦斯》把幕间休息放在主角最得意的时候",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=34063351&width=1200&height=600&coordinates=46%2C0%2C46%2C0",
+    "note": "影片先交代劳伦斯的死亡，再回到过去。文章梳理了剧本如何在前半程建立他的自我想象，又在后半程一点点拆掉它。",
+    "so_what": "给短剧中点安排一场胜利，写下主角由此深信的一件事。下一场让他带着这份自信做出错误选择。"
+  },
+  {
+    "category": "产品经理",
+    "title": "快捷键派发成功了，文件为什么还没保存",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/evaluating/6511299.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2023/04/14/59cc8a24-da8e-11ed-aeb8-00163e0b5ff3.jpg",
+    "note": "作者在 Mac 上实测 DeepSeek 操作电脑，另测后台保存时发现按键已派发，磁盘上的文件却没写入。文中的三道任务仅实测了 DeepSeek。",
+    "so_what": "把验收条件写成用户能复查的结果。保存后重开文件，确认最后一行还在，再向用户报完成。"
+  },
+  {
+    "category": "产品经理",
+    "title": "老板已经指定做什么，产品经理还能验证什么",
+    "source": "Product Talk",
+    "url": "https://www.producttalk.org/where-discovery-starts/",
+    "pinned": false,
+    "media": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/Scaling_Product_Discovery_Framework.webp",
+    "note": "Teresa Torres 建议从已有方案入手，和决策者一起画出使用步骤，找出方案要成立得满足哪些条件，优先测试风险最高的那一条。",
+    "so_what": "接到加提醒的任务，先找三位错过截止日期的用户，弄清他们当时没看见消息，还是看见了也做不了。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Adobe 增加生成式 AI 开关，关闭后按钮依然可见",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/adobe-generative-ai-choice",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.webp?id=68941665&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+    "note": "Photoshop 和 Lightroom 首批支持关闭生成式功能，相关入口会变灰。这个设置不清除已有元数据，也不控制第三方插件。",
+    "so_what": "在开关下直接写明作用范围，再准备一份带历史内容的老文件，测试关闭前后用户能否理解差别。"
+  },
+  {
+    "category": "产品经理",
+    "title": "用户为什么急着买一根数据线",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6511201.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/85b1c13a-d9ea-11ed-bd74-00163e0b5ff3.jpg",
+    "note": "作者从非食品即时零售切入，讨论设备突然坏掉、天气突变等情境。用户愿意等多久，往往取决于手头哪件事被迫停下。",
+    "so_what": "做需求访谈时追问一句，如果明天才能拿到，今天什么事会耽误？答案能帮你排出最值得优先覆盖的场景。"
+  }
+]
