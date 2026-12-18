@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Mistral 5 Nano 与 Flash 开放预览，单卡运行还有哪些条件",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "pinned": true,
+    "media": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+    "note": "Nano 总参数 95B、激活 7B，官方称可在单张 NVIDIA Hopper GPU 上运行，两款模型采用 Mistral Ecosystem 开放权重许可，部署前仍需逐项读授权条款。",
+    "so_what": "算私有部署成本时，把显存、上下文长度和并发数写进同一张测试表，别拿激活参数量直接推算占用。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Claude Conjectures 公开数百条生物学假说，接下来交给实验",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/conjectures",
+    "pinned": false,
+    "media": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+    "note": "团队从公开基因组数据中筛出候选发现，公开其中较有希望的数百条及证据，并宣布最高一亿美元研究资助，目录里的内容仍是待验证假说。",
+    "so_what": "研究型产品可以借鉴它的展示方式，把观察、推断、证据与验证进度分别呈现，让读者知道目前走到了哪一步。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Inkling 开放试玩，一边聊天一边等待其他任务回来",
+    "source": "Thinking Machines Lab",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "pinned": false,
+    "media": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+    "note": "Interaction 模型在主对话之外分出任务流，结果回来后再合并，用户可在 Playground 体验，开发者 API 先向合作伙伴开放，公众仍需加入候补。",
+    "so_what": "给长任务做交互原型时，试试让用户在等图表时继续修改问题，并清楚显示哪些旧任务需要取消。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Claude 桌面端测试 Quick Write，按住快捷键就能跨应用口述",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32970",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/202605070947057219_0.jpg",
+    "note": "据报道，Quick Write 支持跨应用语音输入与文本清理，识别语言扩至 60 种，团队版和企业版暂未覆盖，不存音频仍会保留语音请求及清理后的文本。",
+    "so_what": "比较语音输入工具时，用同一段夹杂英文名词的口述测试，逐项检查原文、改写结果与保存范围。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Raycast Agents 独立成 Mac 应用，把长任务和代码评审放在一起",
+    "source": "Raycast",
+    "url": "https://www.raycast.com/blog/introducing-raycast-agents",
+    "pinned": true,
+    "media": "https://www.raycast.com/_next/static/immutable/media/og.2m9gw49soa008.jpg",
+    "note": "新客户端可连接已有 Claude 或 ChatGPT 订阅，提供 worktree、终端和改动审查，官方称客户端免费使用，模型用量仍受所连接订阅限制。",
+    "so_what": "挑一个需要隔离修改文件的真实任务，走完开工、看差异、测试和收尾，观察切换应用的次数。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Linear 推出 Workbench，把需求来由带进代码评审",
+    "source": "Linear",
+    "url": "https://linear.app/changelog/2026-12-17-orbit-launches",
+    "pinned": false,
+    "media": "https://webassets.linear.app/images/ornj730p/production/b43bdc7e7250c97e17e313191e04eb6eeda2f977-1200x600.png?q=95&auto=format&dpr=2",
+    "note": "Workbench 为可选择加入的 Beta，Review Agent 可读取原始问题、客户反馈和历史决策，Signals 仍需候补，Autopilot 标注即将推出。",
+    "so_what": "给一次需求变更加上原始客户反馈链接，让评审者核对代码时也能看到为何要改，减少仅凭描述猜需求。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "OpenCode 2.6 换上 Rust 原生桌面，插件可以单独授权",
+    "source": "OpenCode",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "pinned": false,
+    "media": "https://opencode.ai/og/changelog-release-f93d336273.png",
+    "note": "官方更新记录宣布移除启动时的 Chromium，并加入实验性 JavaScript GUI 插件和自动化工作台，内存、体积与速度改善均属官方测量。",
+    "so_what": "评估迁移时带上现有会话和一个常用插件，确认历史能接上、权限说得清，再比较启动和长会话表现。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "淘天设计把品牌审核拆开，先识别素材，再对照投放位置",
+    "source": "淘宝设计 · 人人都是产品经理",
+    "url": "https://www.woshipm.com/pd/6512194.html",
+    "pinned": false,
+    "media": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-9654cda5c6c11620c1801a42b868.png",
+    "note": "团队按标志、字体、IP 和海报梳理审核维度，又整理媒介尺寸、安全区与现场照片，接入法务审核流程，设计师仍负责最终判断。",
+    "so_what": "拿常返工的十张图做一份对照样本，把角色比例和广告位遮挡分开标注，看看哪类问题适合稳定自动检查。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Mardo 免费提供 Markdown 阅读，把 AI 改稿实时摆在旁边",
+    "source": "Mardo",
+    "url": "https://mardo.app/",
+    "pinned": true,
+    "media": "https://mardo.app/assets/mardo-og-v7.gif",
+    "note": "这款 Mac 原生阅读器可跟随文件变化，也支持 Finder 空格预览，官网称阅读和插件 API 长期免费，并公布大文件性能数据。",
+    "so_what": "独立开发者设计免费入口时，可以参考这种分法，先让每天看文件这件事足够顺手，再验证哪些扩展值得付费。"
+  },
+  {
+    "category": "一人公司",
+    "title": "一块 USB-C 雷达，连电路板到浏览器回放都给出来",
+    "source": "USB-LiDAR · GitHub",
+    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "pinned": false,
+    "media": "https://opengraph.githubassets.com/ba494994ca3721153c94ded401403f3e101b948367df6b498ba3245e65aa2ae3/RemiFM/USB-LiDAR-VL53L9",
+    "note": "项目公开 KiCad 设计、固件和网页应用，能查看点云、IMU 数据并记录回放，运行网页仍需本地开发服务，组装设备尚待开售。",
+    "so_what": "做硬件小产品，交付时带上一段已知正常的数据和回放界面，让远程用户遇到问题时能先分清硬件与软件。"
+  },
+  {
+    "category": "一人公司",
+    "title": "让红白机显示可转视角的岛屿，从一次效果实验长出通用引擎",
+    "source": "Benj Edwards",
+    "url": "https://www.bxfoundry.com/bx3d/",
+    "pinned": false,
+    "media": "https://www.bxfoundry.com/bx3d/og-bx3d-oblo-v1.jpg",
+    "note": "BX3D 预先在电脑生成多角度场景，再复用小图块，由 NES 端组合视图，作者强调这是早期实验原型，技术细节和演示 ROM 将在改进后发布。",
+    "so_what": "把一次作品里的重复劳动记下来，只有第二个场景也用得上时，再考虑把它整理成可复用工具。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Fanito 先让人看懂风扇为什么响，再选择要不要接管调速",
+    "source": "Fanito",
+    "url": "https://fanito.mameya.app/zh/",
+    "pinned": false,
+    "media": "https://fanito.mameya.app/og/zh.png",
+    "note": "这款 Mac 菜单栏工具对照显示温度与转速历史，不安装控制服务也能监控，读数留在本机，机型支持程度各异，要求 macOS 15 及以上。",
+    "so_what": "做系统工具时把观察与控制分成两步，让用户看清收益之后，再决定是否授予更高权限。"
+  },
+  {
+    "category": "产品设计",
+    "title": "在 Baukit 里推开一面墙，面积和材料账单跟着改",
+    "source": "Baukit",
+    "url": "https://baukit.app/en",
+    "pinned": true,
+    "media": "https://baukit.app/opengraph-image-en.png",
+    "note": "网页把户型拖动、三维模型和材料增量放在同一处，免注册可试，示例价格取自波兰市场，并标明日期、税费与核算范围。",
+    "so_what": "做配置器时让用户每改一次就看到代价，同时说明哪些费用尚未计入，避免预估被误当成最终报价。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Wink 把窗口的一小块钉住，等构建时不用来回切",
+    "source": "Wink",
+    "url": "https://runwink.link/zh/",
+    "pinned": false,
+    "media": "https://runwink.link/assets/og-image.png",
+    "note": "Mac 窗口工具支持拼音首字母查找，还可固定最多三块实时区域，局部预览需要 macOS 14 及屏幕录制权限，功能关闭时不申请该权限。",
+    "so_what": "找出工作中最常切回去看的那块区域，做一个最小预览，测试用户是否还需要离开手头任务。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Safari 27.3 改写动画线程，页面忙起来时还有多少动效能保持流畅",
+    "source": "WebKit",
+    "url": "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/",
+    "pinned": false,
+    "media": "https://webkit.org/wp-content/themes/webkit/images/preview-card.jpg",
+    "note": "WebKit 介绍 Threaded Animations，让部分过去回落主线程的 CSS 与 Web Animations 动画继续独立运行，并非所有 CSS 属性都会因此自动变快。",
+    "so_what": "给关键过渡增加一次忙碌场景测试，在列表更新或脚本占用时播放动画，观察点击反馈和视觉位移是否仍同步。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Fold.page 用现有 HTML 做三维界面，点击仍回到原来的元素",
+    "source": "Fold.page",
+    "url": "https://fold.page/",
+    "pinned": false,
+    "media": "https://fold.page/images/FoldPage-og.jpg",
+    "note": "项目将网页渲染为三维场景，支持桌面、手机和 XR 交互，也增加空间样式属性，官网列明 CSS 支持范围，复杂页面仍需逐项确认兼容。",
+    "so_what": "先把一组简单卡片做成立体原型，分别用鼠标、触屏和键盘完成同一操作，再判断深度是否真有帮助。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Hagros 的羊毛品牌，让粗糙的材料占满画面",
+    "source": "Mindsparkle Mag",
+    "url": "https://mindsparklemag.com/designs/hagros-sells-polish-wool-with-fleece-close-ups-and-a-blocky-little-sheep",
+    "pinned": true,
+    "media": "https://mindsparklemag.com/storage/media/34104/hagros-polish-sheep-wool-brand-identity-cover-mindsparkle-mag-1.jpg",
+    "note": "设计师用羊毛大特写、未染色系和一只方块小羊建立视觉，字标与小羊能一起缩到织标上，材料本身承担了主要的情绪表达。",
+    "so_what": "做品牌练习时先拍十张产品材质近景，再从中选颜色和留白，让标志放上去之后仍能看见产品。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Julia 咖啡馆把真丝带折成字，再用等宽体排菜单",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/81931/julia-bakery-and-cafe",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81931/julia-bakery-and-cafe&k=727947702dbe034fc2ff07deab037f24&v=270632b1",
+    "note": "Hey Studio 手工摆出字标并拍摄，保留褶皱和纹理，再用 Beige Mono 处理小字，这是九月完成、十二月收录的视觉案例。",
+    "so_what": "同一张版面里让一种元素负责表达性格，另一种负责清楚传递信息，缩小之后检查两者是否还各司其职。"
+  },
+  {
+    "category": "审美提升",
+    "title": "OBLIGE SUPPLY 的图标像零件，卡车和人都能拆开重组",
+    "source": "Mindsparkle Mag",
+    "url": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
+    "pinned": false,
+    "media": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg",
+    "note": "Local Remote 为供应链咨询公司建立黄底黑字与铆钉式标签，又用机械关节、轮子和支臂构成图标家族，覆盖不同商品与应用场景。",
+    "so_what": "先限定五六种基础零件，拼出十个不同含义的图标，再检查线宽、转角和密度能否保持一致。"
+  },
+  {
+    "category": "审美提升",
+    "title": "韦斯·安德森把酒店沙龙做成停下来的列车包厢",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/travel/hotels/kulm-hotel-st-moritz-wes-anderson-salon",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/b9RnHSaZHWThMu7qDWhuC9-2500-80.jpg",
+    "note": "Kulm 酒店两间老厅参考铁路车厢重做，蛋黄色护墙板、绿色座椅和灯光延续同一氛围，空间还要供客人坐下交谈、游戏。",
+    "so_what": "设计有叙事情绪的空间或界面时，先规定人在里面做什么，再沿停留、阅读和交谈安排视觉重点。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Byron 七家店各说各话，重塑时先找回共同的声音",
+    "source": "BP&O",
+    "url": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
+    "pinned": true,
+    "media": "https://bpando.org/wp-content/uploads/social.jpg",
+    "note": "Interstate 给汉堡连锁统一黑体字标、蓝色系与手绘表达，保留英式幽默，这篇品牌评论展示的是系统如何落到门店和包装。",
+    "so_what": "把官网、社媒、包装和售后邮件放在一张图上，先找用户能认出同一家的线索，再决定哪里需要重做。"
+  },
+  {
+    "category": "产品营销",
+    "title": "拆竞品的营销，别只看它写了什么，也看流量去了哪一页",
+    "source": "Ahrefs",
+    "url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
+    "pinned": false,
+    "media": "https://ahrefs.com/blog/wp-content/uploads/2026/12/7-ways-to-reverse-engineer-any-by-ryan-law-marketing.jpg",
+    "note": "Ahrefs 用 Traffic Explorer 演示广告落地页、社媒内容和推荐来源的拆解方法，文中流量属于工具估算，且文章由产品方撰写。",
+    "so_what": "选两个规模接近的竞品，从渠道追到具体落地页，再手动走一次注册流程，核对承诺与实际步骤。"
+  },
+  {
+    "category": "产品营销",
+    "title": "情侣应用 Love8，把一人付款做成两人共享",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6511779.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/07/98/079854530957c320a4eb2c920d82ff6f8cc892eb2115e8584c40df560191299c.jpg",
+    "note": "文章比较日常仪式、共同待办、小组件等情侣应用方向，Love8 组合共享宠物、互动和提醒，并采用一人付费双人共享的安排。",
+    "so_what": "做双人产品时同时研究付款人和被邀请的人，看看邀请发出后，对方第一次打开到底能做成什么。"
+  },
+  {
+    "category": "产品营销",
+    "title": "做品牌的那笔预算，能不能落到一次更好的售后",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6512207.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/f09b38b0-da8e-11ed-aeb8-00163e0b5ff3.jpg",
+    "note": "作者借乔布斯相关材料整理品牌与创业观点，把产品质量、购买过程、维修响应和老用户体验放在一起讨论，属于作者的观点汇编。",
+    "so_what": "回看最近十次咨询或投诉，选一处反复让用户等的环节，把它改好并记录变化，给品牌承诺一个可见的落点。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Muse Video 2 生成最长三十秒有声视频，还能接着改声音与镜头",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32959",
+    "pinned": true,
+    "media": "https://upload.chinaz.com/2026/1217/6393311574708740414330806.png",
+    "note": "据报道，模型支持多种输入及自然语言编辑，可生成带对白和音效的 720p 视频，多段衔接与角色一致性为信源描述，未独立复现。",
+    "so_what": "测试一场双人对话时，分开记录画面衔接、说话人和环境音三项结果，别让其中一项的进步遮住其他问题。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "HappyWan 上线 4K HDR，把调色与播放链路也带进测试",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/32958",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1217/6393311392779065412948579.jpg",
+    "note": "据报道，新模式提供原生 4K、4∶4∶4 采样与 10-bit 色深，官方同时提醒 HDR 观感取决于显示设备和播放器，普通设备表现可能不同。",
+    "so_what": "同一段渐暗的天空分别导出 HDR 与普通版本，在实际发布渠道各看一次，再决定最终交付格式。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《The Buffalo Miracle》把闪粉拍成雪，每个镜头留一件实物",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/how-the-buffalo-miracle-animation-director-mathieu-libman-revisited-the-christmas-eve-blizzard-of-22/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/The-Buffalo-Miracle__1.jpg",
+    "note": "动画导演 Mathieu Libman 回顾制作，团队为每个镜头加入至少一个实体元素，再与二维动画和混合媒介合成，这是传统动画制作参考，并非 AI 生成示例。",
+    "so_what": "做漫剧风格测试时拍一份自制雪、纸纹或布料素材，把同一质感沿镜头复用，观察它能否帮助整集统一。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Premiere 的调色库，保存效果也保留修改的余地",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.png?id=68926412&width=1200&height=600&coordinates=0%2C51%2C0%2C51",
+    "note": "教程用 Color Mode 的模块组织对比度、色调与暗角，将基础校正和创意风格分别处理，还建议保存中性模块模板与用途说明。",
+    "so_what": "给同一角色的日景、夜景和近景各试一次，先校正曝光，再套风格模板，检查肤色与暗部有没有被一并压坏。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "单一地点惊悚写作，先想人为什么不能离开",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/contained-single-location-writing-prompts",
+    "pinned": true,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=34062246&width=1200&height=600&coordinates=0%2C56%2C0%2C56",
+    "note": "这组写作练习从一个房间、受限空间等条件出发，让人物在有限地点里升级冲突，地点少了，空间规则与行动选择就更需要写清。",
+    "so_what": "给一间屋子画出门、遮挡和可用物件，写三个不同的离开办法，再让人物为每一次尝试付出代价。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "角色总在叹气和握拳？给情绪换一套具体动作",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/body-language-micro-expressions",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68863831&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+    "note": "文章整理身体语言与微表情作为写作备选，帮助打破反复出现的固定动作，这些描述用于虚构人物，单个动作不能证明现实中的心理状态。",
+    "so_what": "删掉一段对白里的生气或紧张，改写角色怎样碰杯子、摆椅子或看向门，让情绪影响他手头的动作。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "比尔博松开剑的那一刻，一句解释都没有",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/best-scenes-from-the-hobbit",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68925989&width=1200&height=600&coordinates=160%2C0%2C160%2C0",
+    "note": "文章回看《霍比特人》中放过咕噜的一场戏，重点在握剑的手、姿态和音乐怎样共同完成犹豫与选择，这是电影叙事拆解。",
+    "so_what": "写人物改变主意的场景时，先关掉对白，只用他与一件道具的关系完成决定，再检查观众能否读懂。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "保护写作时间，从计时、固定时段和提前准备开始",
+    "source": "Go Into The Story",
+    "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-7-time-management/",
+    "pinned": false,
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals---karly-santiago-79Ut1cRYoQ0-unsplash.jpg",
+    "note": "Scott Myers 的年终练习建议用计时器保护专注时间，建立固定时段，并在开写前准备故事，每天两小时的例子只是说明方法的假设。",
+    "so_what": "连续记录一周的开始时间、中断原因和恢复成本，挑一个最容易被保护住的时段，给下一场戏留在那里。"
+  },
+  {
+    "category": "产品经理",
+    "title": "同款二手包为什么不能只记库存数量",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6511815.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2023/04/13/de958a62-d9df-11ed-8d63-00163e0b5ff3.jpg",
+    "note": "文章从中古奢品等非标业务出发，把单件权属、成本、锁单和多渠道状态分开，零售与同行端也各有信息边界。",
+    "so_what": "去店里跟一件货走完收货、寄售、锁单与出货，让每一步都找到实际操作人，再决定系统要记哪些字段。"
+  },
+  {
+    "category": "产品经理",
+    "title": "方案被客户指出问题，下一步先找回当时的依据",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6511859.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/17/77683736-dcf5-11ed-897e-00163e0b5ff3.png",
+    "note": "作者用项目经历讨论有限信息下的决策，建议拆出原有假设、遗漏信息、实际影响和补救办法，涉及资金与用户权益的关键规则仍需提前确认。",
+    "so_what": "在需求记录旁写下当时掌握的三条信息和下一次复查条件，出现分歧时就能讨论哪个条件变了。"
+  },
+  {
+    "category": "产品经理",
+    "title": "做宠物饮水机之前，先拆开静音、无线与易清洁的需求",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6511813.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2024/03/08/8de249f6-dd31-11ee-9846-00163e142b65.png",
+    "note": "这套新品调研框架串起关键词、评价、竞争、单位成本与供应链，提醒相对搜索热度不能等同销量，利润与回本计算采用示例假设。",
+    "so_what": "从差评里选一个具体问题，带着样品让用户演示清洗或摆放，再看解决它会增加多少成本和售后负担。"
+  },
+  {
+    "category": "产品经理",
+    "title": "模型评测谁能参加？Hugging Face 整理七十二家机构的关系与权限",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "pinned": false,
+    "media": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+    "note": "团队发布第三方评测机构目录，梳理评测范围、模型访问与披露方式，同一榜单背后，机构拿到模型的时点和权限可能不同。",
+    "so_what": "做模型选型时为每份评测补上访问时间、测试版本、方法是否公开与业务适配性，找出仍需自己测试的部分。"
+  }
+]

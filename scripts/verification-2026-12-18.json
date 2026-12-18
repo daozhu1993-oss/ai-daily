@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-18",
+  "checked_at": "2026-12-18T01:44:47.373968+00:00",
+  "candidate_sha256": "e2a062cf26ec25ba280b2195d9f84cedde6b0e1b32b7099079d2b73a36454db6",
+  "used_sha256": "5874018ecdf7acec0486398633b0288f6091e7c304fa85f100986683f65af6b1",
+  "previous_url_count": 4844,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://mistral.ai/news/mistral-5/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.anthropic.com/conjectures",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.anthropic.com/conjectures",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32970",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32970",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/202605070947057219_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/202605070947057219_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.raycast.com/blog/introducing-raycast-agents",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.raycast.com/blog/introducing-raycast-agents",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.raycast.com/_next/static/immutable/media/og.2m9gw49soa008.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.raycast.com/_next/static/immutable/media/og.2m9gw49soa008.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://linear.app/changelog/2026-12-17-orbit-launches",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://linear.app/changelog/2026-12-17-orbit-launches",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://webassets.linear.app/images/ornj730p/production/b43bdc7e7250c97e17e313191e04eb6eeda2f977-1200x600.png?q=95&auto=format&dpr=2",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://webassets.linear.app/images/ornj730p/production/b43bdc7e7250c97e17e313191e04eb6eeda2f977-1200x600.png?q=95&auto=format&dpr=2",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://opencode.ai/changelog/v2.6.0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opencode.ai/og/changelog-release-f93d336273.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opencode.ai/og/changelog-release-f93d336273.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/pd/6512194.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/pd/6512194.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-9654cda5c6c11620c1801a42b868.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-9654cda5c6c11620c1801a42b868.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mardo.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mardo.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mardo.app/assets/mardo-og-v7.gif",
+      "status": "200",
+      "content_type": "image/gif",
+      "final_url": "https://mardo.app/assets/mardo-og-v7.gif",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/ba494994ca3721153c94ded401403f3e101b948367df6b498ba3245e65aa2ae3/RemiFM/USB-LiDAR-VL53L9",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/ba494994ca3721153c94ded401403f3e101b948367df6b498ba3245e65aa2ae3/RemiFM/USB-LiDAR-VL53L9",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.bxfoundry.com/bx3d/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.bxfoundry.com/bx3d/og-bx3d-oblo-v1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.bxfoundry.com/bx3d/og-bx3d-oblo-v1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fanito.mameya.app/zh/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://fanito.mameya.app/zh/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://fanito.mameya.app/og/zh.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://fanito.mameya.app/og/zh.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://baukit.app/en",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://baukit.app/en",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://baukit.app/opengraph-image-en.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://baukit.app/opengraph-image-en.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://runwink.link/zh/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://runwink.link/zh/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://runwink.link/assets/og-image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://runwink.link/assets/og-image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://webkit.org/wp-content/themes/webkit/images/preview-card.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://webkit.org/wp-content/themes/webkit/images/preview-card.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fold.page/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://fold.page/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://fold.page/images/FoldPage-og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://fold.page/images/FoldPage-og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/hagros-sells-polish-wool-with-fleece-close-ups-and-a-blocky-little-sheep",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/hagros-sells-polish-wool-with-fleece-close-ups-and-a-blocky-little-sheep",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/34104/hagros-polish-sheep-wool-brand-identity-cover-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/34104/hagros-polish-sheep-wool-brand-identity-cover-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81931/julia-bakery-and-cafe",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81931/julia-bakery-and-cafe",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81931/julia-bakery-and-cafe&k=727947702dbe034fc2ff07deab037f24&v=270632b1",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81931/julia-bakery-and-cafe&k=727947702dbe034fc2ff07deab037f24&v=270632b1",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/travel/hotels/kulm-hotel-st-moritz-wes-anderson-salon",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/travel/hotels/kulm-hotel-st-moritz-wes-anderson-salon",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/b9RnHSaZHWThMu7qDWhuC9-2500-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/b9RnHSaZHWThMu7qDWhuC9-2500-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bpando.org/wp-content/uploads/social.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://bpando.org/wp-content/uploads/social.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ahrefs.com/blog/wp-content/uploads/2026/12/7-ways-to-reverse-engineer-any-by-ryan-law-marketing.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://ahrefs.com/blog/wp-content/uploads/2026/12/7-ways-to-reverse-engineer-any-by-ryan-law-marketing.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6511779.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6511779.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/07/98/079854530957c320a4eb2c920d82ff6f8cc892eb2115e8584c40df560191299c.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/07/98/079854530957c320a4eb2c920d82ff6f8cc892eb2115e8584c40df560191299c.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6512207.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6512207.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/f09b38b0-da8e-11ed-aeb8-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/f09b38b0-da8e-11ed-aeb8-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32959",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32959",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1217/6393311574708740414330806.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://upload.chinaz.com/2026/1217/6393311574708740414330806.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32958",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32958",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1217/6393311392779065412948579.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://upload.chinaz.com/2026/1217/6393311392779065412948579.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/how-the-buffalo-miracle-animation-director-mathieu-libman-revisited-the-christmas-eve-blizzard-of-22/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/how-the-buffalo-miracle-animation-director-mathieu-libman-revisited-the-christmas-eve-blizzard-of-22/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/The-Buffalo-Miracle__1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/The-Buffalo-Miracle__1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68926412&width=1200&height=600&coordinates=0%2C51%2C0%2C51",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68926412&width=1200&height=600&coordinates=0%2C51%2C0%2C51",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/contained-single-location-writing-prompts",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/contained-single-location-writing-prompts",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=34062246&width=1200&height=600&coordinates=0%2C56%2C0%2C56",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=34062246&width=1200&height=600&coordinates=0%2C56%2C0%2C56",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/body-language-micro-expressions",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/body-language-micro-expressions",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68863831&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68863831&width=1200&height=600&coordinates=0%2C0%2C0%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/best-scenes-from-the-hobbit",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/best-scenes-from-the-hobbit",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68925989&width=1200&height=600&coordinates=160%2C0%2C160%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68925989&width=1200&height=600&coordinates=160%2C0%2C160%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-7-time-management/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/writing-goals-2027-part-7-time-management/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals---karly-santiago-79Ut1cRYoQ0-unsplash.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Goals---karly-santiago-79Ut1cRYoQ0-unsplash.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6511815.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6511815.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/de958a62-d9df-11ed-8d63-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/de958a62-d9df-11ed-8d63-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6511859.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6511859.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/17/77683736-dcf5-11ed-897e-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/17/77683736-dcf5-11ed-897e-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6511813.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6511813.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/03/08/8de249f6-dd31-11ee-9846-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/03/08/8de249f6-dd31-11ee-9846-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
