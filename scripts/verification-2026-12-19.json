@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-19",
+  "checked_at": "2026-12-19T02:14:34.311322+00:00",
+  "candidate_sha256": "a96eeea03e3638aed08a2a77dc007c1a84e7bf695ebbe009c428dab79b849dab",
+  "used_sha256": "d91eb0876526ec6a7fba24aa762e5569dd9fa4b5f2c16b19ad6560620347a368",
+  "previous_url_count": 4880,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.gr.inc/releases/relic",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.gr.inc/releases/relic",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://gr.inc/releases/relic-social.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.gr.inc/releases/relic-social.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32990",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32990",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1218/6393321005316685219237200.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://upload.chinaz.com/2026/1218/6393321005316685219237200.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://dive.makeup/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://dive.makeup/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://dive.makeup/og/site/en/image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://dive.makeup/og/site/en/image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/fonecc/skill-trigger",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/fonecc/skill-trigger",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://repository-images.githubusercontent.com/1496335892/74fc837d-f836-4b07-81b9-61a50480f88c",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://repository-images.githubusercontent.com/1496335892/74fc837d-f836-4b07-81b9-61a50480f88c",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6512815.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6512815.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-c09017b35a49b8cadcbca4f04026.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-c09017b35a49b8cadcbca4f04026.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://lio.studio/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://lio.studio/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://lio.studio/opengraph-image.jpg?opengraph-image.2kb5kxjytn1qv.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://lio.studio/opengraph-image.jpg?opengraph-image.2kb5kxjytn1qv.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://trykelvin.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://trykelvin.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://trykelvin.app/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://trykelvin.app/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/cloveric/tarobird-voice",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/cloveric/tarobird-voice",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/5681d1083300d190b7f2cb39f53850215c6aa538d13b74c98df84611c7230642/cloveric/tarobird-voice",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/5681d1083300d190b7f2cb39f53850215c6aa538d13b74c98df84611c7230642/cloveric/tarobird-voice",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/marcoarment/flame",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/marcoarment/flame",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/7a7c34fb8f6148ba6c532bd60c98b40b3542002993e5822078b7f2d4ee64a6da/marcoarment/flame",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/7a7c34fb8f6148ba6c532bd60c98b40b3542002993e5822078b7f2d4ee64a6da/marcoarment/flame",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://rall.digital/clock/design/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://rall.digital/clock/design/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://rall.digital/assets/og/home.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://rall.digital/assets/og/home.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ui.tokito.dev/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://ui.tokito.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ui.tokito.dev/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://ui.tokito.dev/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.subframe.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.subframe.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.subframe.com/images/open-graph.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.subframe.com/images/open-graph.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://webkit.org/wp-content/uploads/avp-panoramic-image-1024x576.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://webkit.org/wp-content/uploads/avp-panoramic-image-1024x576.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/niet-pavilion-labyrinth-korea",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/niet-pavilion-labyrinth-korea",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/FdDxdgMu47gfjTdKSevywQ-1259-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/FdDxdgMu47gfjTdKSevywQ-1259-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/18/pup-architects-hq-london/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/18/pup-architects-hq-london/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/pup-hq-pup-architects-london-hero_dezeen_2364_col_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/pup-hq-pup-architects-london-hero_dezeen_2364_col_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mouthprint.com/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://mouthprint.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mouthprint.com/assets/mouthprint-social.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://mouthprint.com/assets/mouthprint-social.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81887/out-of-proportion-poster",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81887/out-of-proportion-poster",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81887/out-of-proportion-poster&k=2dbf9653ca577e84400e3da3de21b9de&v=438de046",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81887/out-of-proportion-poster&k=2dbf9653ca577e84400e3da3de21b9de&v=438de046",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_hero_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_hero_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/how-an-indie-illustrator-turns-films-like-licorice-pizza-into-key-art",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/how-an-indie-illustrator-turns-films-like-licorice-pizza-into-key-art",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/licorice-pizza.jpg?id=68958877&width=1200&height=600&coordinates=0%2C39%2C0%2C41",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/licorice-pizza.jpg?id=68958877&width=1200&height=600&coordinates=0%2C39%2C0%2C41",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://blazetype.eu/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://blazetype.eu/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://blazetype.eu/share/home.png?v=af6a84065353",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://blazetype.eu/share/home.png?v=af6a84065353",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.beekka.com/blogimg/asset/202612/bg2026121719.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://cdn.beekka.com/blogimg/asset/202612/bg2026121719.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/beeble-agent-introduced",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/beeble-agent-introduced",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68957415&width=1200&height=600&coordinates=0%2C240%2C0%2C240",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68957415&width=1200&height=600&coordinates=0%2C240%2C0%2C240",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6512751.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6512751.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/d4/e3/d4e37c2ef406528173f8c7bd4af2774b0c1229939e1144ff18b27533968da5f0.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/d4/e3/d4e37c2ef406528173f8c7bd4af2774b0c1229939e1144ff18b27533968da5f0.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/the-vfx-of-project-hail-mary-planets-alien-puppets-and-infinite-space/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/the-vfx-of-project-hail-mary-planets-alien-puppets-and-infinite-space/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Project-Hail-Mary-Ryan-Gosling.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Project-Hail-Mary-Ryan-Gosling.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/overhead-zone-lighting-rig",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/overhead-zone-lighting-rig",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68957240&width=1200&height=600&coordinates=0%2C68%2C0%2C69",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68957240&width=1200&height=600&coordinates=0%2C68%2C0%2C69",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/lifetime-christmas-thriller-screenwriting-lessons",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/lifetime-christmas-thriller-screenwriting-lessons",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68957503&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68957503&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/arrive-late-leave-early",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/arrive-late-leave-early",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68953814&width=1200&height=600&coordinates=0%2C38%2C0%2C38",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68953814&width=1200&height=600&coordinates=0%2C38%2C0%2C38",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/ideophones-for-writers",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/ideophones-for-writers",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68909445&width=1200&height=600&coordinates=157%2C0%2C157%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68909445&width=1200&height=600&coordinates=157%2C0%2C157%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-8-first-draft/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/writing-goals-2027-part-8-first-draft/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Outline.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Outline.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/chuangye/6512756.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/chuangye/6512756.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/b6/f4/b6f4a957afad127d5c771058f274077e4a25be1bf07028bd44f507bb72e46bc2.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/b6/f4/b6f4a957afad127d5c771058f274077e4a25be1bf07028bd44f507bb72e46bc2.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6512588.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6512588.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/03/08/8de249f6-dd31-11ee-9846-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/03/08/8de249f6-dd31-11ee-9846-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6511487.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6511487.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/2026/12/FIRFMxiBBlYs1b9ZXPxt.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/2026/12/FIRFMxiBBlYs1b9ZXPxt.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/color-speech",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/color-speech",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
