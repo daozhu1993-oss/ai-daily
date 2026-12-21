@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-20",
+  "checked_at": "2026-12-21T02:12:33.887119+00:00",
+  "candidate_sha256": "1396900660bfa617714aa35c81dd5ca84bda8bb4c553c56b5c0a425eb71f8e02",
+  "used_sha256": "04c18b6c66a5a0e113b1cbe137c73cbdff3b0ec9d76e938b46602b80adb48b91",
+  "previous_url_count": 4916,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.qbitai.com/2026/12/518200.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://sy0.img.it168.com/article/1797796/1797796184/1797796184743.png_i-730x550",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://sy0.img.it168.com/article/1797796/1797796184/1797796184743.png_i-730x550",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/smolswarm",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://inkriver.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://inkriver.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://inkriver.app/style-samples/xhs-rice-paper-architecture-atlas-sample.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static.inkriver.app/images/prod/site/36044f8c8a05fe915da4484529137d43cf7cc93ec52669b995399a0324c85d0f.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6513285.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6513285.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/6b684bd4-da8d-11ed-8c17-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/6b684bd4-da8d-11ed-8c17-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bun.com/blog/bun-v1.5",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://bun.com/blog/bun-v1.5",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bun.com/og/blog/bun-v1.5.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://bun.com/og/blog/bun-v1.5.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6513296.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6513296.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/8815fb8c-da8d-11ed-8c17-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/8815fb8c-da8d-11ed-8c17-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://byhand.website/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://byhand.website/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-20-byhand-website-guide-24316c04dff5.jpg?v=2026-12-20",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-20-byhand-website-guide-24316c04dff5.jpg?v=2026-12-20",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://surfire.github.io/Lumen/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://surfire.github.io/Lumen/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://surfire.github.io/Lumen/assets/readme/social-preview.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://surfire.github.io/Lumen/assets/readme/social-preview.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/pieria-art/Pieria",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/pieria-art/Pieria",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://repository-images.githubusercontent.com/1189007780/0e7de412-7969-4ef4-8f5d-2a545a1f7747",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://repository-images.githubusercontent.com/1189007780/0e7de412-7969-4ef4-8f5d-2a545a1f7747",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bigboard.games/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://bigboard.games/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bigboard.games/og/landing-en.png?v=7265b4bde6",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://bigboard.games/og/landing-en.png?v=7265b4bde6",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fateradio.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://fateradio.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://fateradio.com/og-image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://fateradio.com/og-image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://pagefordlibrary.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://pagefordlibrary.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pagefordlibrary.com/og-image.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pagefordlibrary.com/og-image.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://refto.one/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://refto.one/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://refto.one/app/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://refto.one/app/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sarah-reid_dezeen_sq1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sarah-reid_dezeen_sq1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/design-interiors/borre-akkersdijk-profile",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/design-interiors/borre-akkersdijk-profile",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/H47hfKDUeiQ86ePjEZQkUN-1920-80.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/H47hfKDUeiQ86ePjEZQkUN-1920-80.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81957/festival-de-la-bande-dessinee-de-colomiers-ex",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81957/festival-de-la-bande-dessinee-de-colomiers-ex",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81957/festival-de-la-bande-dessinee-de-colomiers-ex&k=1fc0fee682a8853522a2c00278160049&v=3e847251",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81957/festival-de-la-bande-dessinee-de-colomiers-ex&k=1fc0fee682a8853522a2c00278160049&v=3e847251",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81860/eclipse-2026",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81860/eclipse-2026",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81860/eclipse-2026&k=f84116faef7e66cf69003fdc57283e00&v=fd62ded8",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81860/eclipse-2026&k=f84116faef7e66cf69003fdc57283e00&v=fd62ded8",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/it/6513308.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/it/6513308.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/50/ac/50ac91849616bdc37301ed9c60bb2d18b9a1c6275a3c80dea1819bc77e8c14e4.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/50/ac/50ac91849616bdc37301ed9c60bb2d18b9a1c6275a3c80dea1819bc77e8c14e4.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6513421.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6513421.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/08/20/fd2b06ae-3f39-11ee-98c9-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/08/20/fd2b06ae-3f39-11ee-98c9-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://productiontype.com/font/atelier-metal",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://productiontype.com/font/atelier-metal",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-20-production-type-atelier-metal-6173a38776fd.jpg?v=2026-12-20",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-20-production-type-atelier-metal-6173a38776fd.jpg?v=2026-12-20",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/emily-brundige-launches-multi-animator-strawberry-vampire-project-plans-new-show-kickstarter-for-2027/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/emily-brundige-launches-multi-animator-strawberry-vampire-project-plans-new-show-kickstarter-for-2027/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/THUMBNAILS-jpg.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/THUMBNAILS-jpg.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/google-flow-agent-lyria-4-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/google-flow-agent-lyria-4-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://rawless.app/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://rawless.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://rawless.app/og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://rawless.app/og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://beforesandafters.com/2026/12/17/re-imagining-the-green-guy/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://beforesandafters.com/2026/12/17/re-imagining-the-green-guy/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://beforesandafters.com/wp-content/uploads/2026/11/hulkfeatured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://beforesandafters.com/wp-content/uploads/2026/11/hulkfeatured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/you-can-see-everything-cinematography",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/you-can-see-everything-cinematography",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68935183&width=1200&height=600&coordinates=0%2C62%2C0%2C63",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68935183&width=1200&height=600&coordinates=0%2C62%2C0%2C63",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-9-the-only-way-out-is-through/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/writing-goals-2027-part-9-the-only-way-out-is-through/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Dream-Big---randy-tarampi-U2eUlPEKIgU-unsplash.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Dream-Big---randy-tarampi-U2eUlPEKIgU-unsplash.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/rotk-character-archetypes",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/rotk-character-archetypes",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68952565&width=1200&height=600&coordinates=0%2C44%2C0%2C44",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68952565&width=1200&height=600&coordinates=0%2C44%2C0%2C44",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.studiobinder.com/blog/what-is-subtext-definition/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.studiobinder.com/blog/what-is-subtext-definition/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://s.studiobinder.com/wp-content/uploads/2023/04/What-is-Subtext_-How-to-Use-Subtext-in-Screenwriting-SG.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://s.studiobinder.com/wp-content/uploads/2023/04/What-is-Subtext_-How-to-Use-Subtext-in-Screenwriting-SG.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.studiobinder.com/blog/screenplay-character-descriptions-introductions/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.studiobinder.com/blog/screenplay-character-descriptions-introductions/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://s.studiobinder.com/wp-content/uploads/2025/01/How-to-Introduce-a-Character-in-a-Screenplay-StudioBinder-1024x576.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://s.studiobinder.com/wp-content/uploads/2025/01/How-to-Introduce-a-Character-in-a-Screenplay-StudioBinder-1024x576.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/discussion-guide-from-reading-to-action.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://storage.ghost.io/c/57/9b/579b6dca-f48a-4307-844f-f0533595d058/content/images/size/w1200/2026/12/discussion-guide-from-reading-to-action.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6513306.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6513306.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/cb/26/cb260127e556582e7a26ffeb23fa9dbda82361d1644ce356db51a2f1dc384931.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/cb/26/cb260127e556582e7a26ffeb23fa9dbda82361d1644ce356db51a2f1dc384931.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/cined-2026-in-numbers/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/cined-2026-in-numbers/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/CineD-2026-Year-in-Review-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/CineD-2026-Year-in-Review-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}

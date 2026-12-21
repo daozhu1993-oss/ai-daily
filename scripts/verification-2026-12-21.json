@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-21",
+  "checked_at": "2026-12-21T02:15:15.079950+00:00",
+  "candidate_sha256": "b47cce4d9c1225603872564b82390d1d8b49b9752414985012ef135a2c2d2ee6",
+  "used_sha256": "9c8c0df08663f2355db2725b6b939bf63d718778e051304cc2151f8f4e597ccb",
+  "previous_url_count": 4952,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6513442.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6513442.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/08/11/304c6a54-380b-11ee-bb26-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/08/11/304c6a54-380b-11ee-bb26-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.qbitai.com/2026/12/518186.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1220%2F0039c78aj00tqchzz004wd000u000a6m.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1220%2F0039c78aj00tqchzz004wd000u000a6m.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.qbitai.com/2026/12/518015.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/assets/thinker-rsi-paper-figure-1.png?v=fig20261214",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/assets/thinker-rsi-paper-figure-1.png?v=fig20261214",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32993",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32993",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202502061719384092_4.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202502061719384092_4.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://sshu.sh/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://sshu.sh/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-21-sshush-policy-ssh-agent-0a9d77c6a6bb.jpg?v=2026-12-21",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-21-sshush-policy-ssh-agent-0a9d77c6a6bb.jpg?v=2026-12-21",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://scootch.dev/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.scootch.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://scootch.dev/opengraph-image.png?opengraph-image.1v3qby_mj2-5s.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.scootch.dev/opengraph-image.png?opengraph-image.1v3qby_mj2-5s.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6513604.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6513604.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/88d25cd6-d9df-11ed-8fc2-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/88d25cd6-d9df-11ed-8fc2-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6513430.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6513430.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/05/06/fd4f53e2-ec00-11ed-94e0-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/05/06/fd4f53e2-ec00-11ed-94e0-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://shotmint.cc/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://shotmint.cc/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://shotmint.cc/assets/og-image.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://shotmint.cc/assets/og-image.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://kite-official.github.io/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://kite-official.github.io/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-21-kite-rust-gpui-launcher-aa4ea9acd97d.jpg?v=2026-12-21",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-21-kite-rust-gpui-launcher-aa4ea9acd97d.jpg?v=2026-12-21",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://igaojin.me/yanpian-pages/?lang=zh-Hans&src=v2ex",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://yanpian.igaojin.me/?lang=zh-Hans&src=v2ex",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://yanpian.igaojin.me/assets/poster-autotrack.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://yanpian.igaojin.me/assets/poster-autotrack.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ariesoxo.github.io/projects/glancerelay/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://ariesoxo.github.io/projects/glancerelay/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ariesoxo.github.io/assets/images/share/meow.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://ariesoxo.github.io/assets/images/share/meow.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://designshippers.com/apple/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://designshippers.com/apple/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-20-apple-first-offices-1977-e11a7c6f8cd8.jpg?v=2026-12-20",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-20-apple-first-offices-1977-e11a7c6f8cd8.jpg?v=2026-12-20",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://finalfinal.pro/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.finalfinal.pro/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.finalfinal.pro/og-image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.finalfinal.pro/og-image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://getkeebs.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://getkeebs.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://getkeebs.com/og-card.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://getkeebs.com/og-card.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://kiteotter.com/games/timber-peel-3d/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://kiteotter.com/games/timber-peel-3d/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://kiteotter.com/images/timber-peel-3d.jpg?v=20261220b",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://kiteotter.com/images/timber-peel-3d.jpg?v=20261220b",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential-hero_dezeen_2364_col_2.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential-hero_dezeen_2364_col_2.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://allo.joshpuckett.me/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://allo.joshpuckett.me/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://allo.joshpuckett.me/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://allo.joshpuckett.me/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/82395/gebrauchsgraphik-vol-andnbsp-6-issueandnbsp-9",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/82395/gebrauchsgraphik-vol-andnbsp-6-issueandnbsp-9",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82395/gebrauchsgraphik-vol-andnbsp-6-issueandnbsp-9&k=d40a9b9d3fbc5b1b05586cf29ec927ea&v=04ab9710",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82395/gebrauchsgraphik-vol-andnbsp-6-issueandnbsp-9&k=d40a9b9d3fbc5b1b05586cf29ec927ea&v=04ab9710",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://dirtyhands.space/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://dirtyhands.space/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://123asha.github.io/dirty-hands/photos/og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://dirtyhands.space/photos/og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/art/exhibitions-shows/moomin-mug-mania-moomin-museum-finland-review",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/art/exhibitions-shows/moomin-mug-mania-moomin-museum-finland-review",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/NWrwqdPhMgeQPgcSAiUJua-2358-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/NWrwqdPhMgeQPgcSAiUJua-2358-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32996",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32996",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202302112107341554_1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202302112107341554_1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6513444.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6513444.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/9847f518-d9ee-11ed-bd74-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/9847f518-d9ee-11ed-bd74-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://speako.xyz/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://speako.xyz/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://speako.xyz/shepherd-office.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://speako.xyz/shepherd-office.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/lumatouch-afterparty-one-project-many-platforms.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/lumatouch-afterparty-one-project-many-platforms.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cqrb.cn/news/21/2026-12-14/2844702.html",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://www.cqrb.cn/news/21/2026-12-14/2844702.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image2.cqrb.cn/public/2026/12/14/browser/49864837-712a-42d7-81f3-a9a62d987ed7/179723958946827070826037855830.png?x-oss-process=image/resize,w_1000",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image2.cqrb.cn/public/2026/12/14/browser/49864837-712a-42d7-81f3-a9a62d987ed7/179723958946827070826037855830.png?x-oss-process=image/resize,w_1000",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/aanalog-aaronfilm-iphone-app-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/aanalog-aaronfilm-iphone-app-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/spenser-sakurai-night-lighting",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/spenser-sakurai-night-lighting",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68942520&width=1200&height=600&coordinates=0%2C62%2C0%2C63",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68942520&width=1200&height=600&coordinates=0%2C62%2C0%2C63",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/writing-goals-2027-part-10-trust-the-process/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/writing-goals-2027-part-10-trust-the-process/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Trust---ronda-dorsey-ZoVR7mPHMGo-unsplash.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Trust---ronda-dorsey-ZoVR7mPHMGo-unsplash.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.studiobinder.com/blog/how-to-write-dialogue-in-a-story/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.studiobinder.com/blog/how-to-write-dialogue-in-a-story/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://s.studiobinder.com/wp-content/uploads/2020/07/How-to-Write-Dialogue-Examples-Tips-and-Techniques-Featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://s.studiobinder.com/wp-content/uploads/2020/07/How-to-Write-Dialogue-Examples-Tips-and-Techniques-Featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/best-steven-spielberg-john-williams",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/best-steven-spielberg-john-williams",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68957806&width=1200&height=600&coordinates=148%2C0%2C148%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68957806&width=1200&height=600&coordinates=148%2C0%2C148%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://taiwancinema.bamid.gov.tw/EngInfoNew/EngInfoNewContent/?ContentUrl=95440",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://taiwancinema.bamid.gov.tw/EngInfoNew/EngInfoNewContent/?ContentUrl=95440",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Praying-Mantis-stillA.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Praying-Mantis-stillA.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/pd/6513245.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/pd/6513245.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/76d8d4d2-da9e-11ed-aee8-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/14/76d8d4d2-da9e-11ed-aee8-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://areweoverelectronyet.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://areweoverelectronyet.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-20-are-we-over-electron-yet-c6262d022b9e.jpg?v=2026-12-20",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-20-are-we-over-electron-yet-c6262d022b9e.jpg?v=2026-12-20",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://johnaugust.com/2026/frontier-models-are-now-good-at-jigsaw-puzzles",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://johnaugust.com/2026/frontier-models-are-now-good-at-jigsaw-puzzles",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://johnaugust.com/wp-content/uploads/2026/12/download-scaled.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://johnaugust.com/wp-content/uploads/2026/12/download-scaled.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/32994",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/32994",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/202403290922581712_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/202403290922581712_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
