@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-23",
+  "checked_at": "2026-12-23T02:30:36.828990+00:00",
+  "candidate_sha256": "6118fa21928170a2ab7456a6fdd5b52781f52687f66dd34329d97a5ac996a060",
+  "used_sha256": "ac13b5dcd760f1edd7c5695c45fb84d43609a2bd3da1df7b5a4ad944886d80dc",
+  "previous_url_count": 5024,
+  "historical_destination_count": 5032,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://mistral.ai/news/mistral-discovery/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://lh3.googleusercontent.com/CtJKdraip5IUyqRbeiJHx6wJpMziI9dEniWopR4d-ORmIzUQyyUmNjNNKH1jOilHljxR630MUnTAONlH-HNxqNW8ogOscr9phx2O",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://lh3.googleusercontent.com/CtJKdraip5IUyqRbeiJHx6wJpMziI9dEniWopR4d-ORmIzUQyyUmNjNNKH1jOilHljxR630MUnTAONlH-HNxqNW8ogOscr9phx2O",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/33057",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/33057",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1223/6393361506164432148290759.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://upload.chinaz.com/2026/1223/6393361506164432148290759.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.qbitai.com/2026/12/518852.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://paraph.page/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://paraph.page/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://paraph.page/assets/og-card.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://paraph.page/assets/og-card.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://y4code.xin/notes/obsidian-card-writing/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://y4code.xin/notes/obsidian-card-writing/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://y4code.xin/media/hanji-1.7-og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://y4code.xin/media/hanji-1.7-og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514973.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514973.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/88176256-da8d-11ed-96fe-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/88176256-da8d-11ed-96fe-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514023.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514023.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/7121359a-da8d-11ed-8198-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/7121359a-da8d-11ed-8198-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://hyvector.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://hyvector.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://hyvector.com/img/app-screenshot-light.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://hyvector.com/img/app-screenshot-light.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://mesmer.tools/free-tools/tts-generator",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-23-mesmer-kokoro-tts-a601a5793095.jpg?v=2026-12-23",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-23-mesmer-kokoro-tts-a601a5793095.jpg?v=2026-12-23",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://curtain.limingze.dpdns.org/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://curtain.limingze.dpdns.org/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://curtain.limingze.dpdns.org/assets/card-3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://curtain.limingze.dpdns.org/assets/card-3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514967.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514967.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/0d84c0c2-da8f-11ed-b35a-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/0d84c0c2-da8f-11ed-b35a-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.zotero.org/blog/zotero-11/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.zotero.org/blog/zotero-11/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-23-zotero-11-02c62a0fbf1e.jpg?v=2026-12-23",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-23-zotero-11-02c62a0fbf1e.jpg?v=2026-12-23",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/MVQCDMy8PUbCCuFWAtMuDn-2560-80.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/MVQCDMy8PUbCCuFWAtMuDn-2560-80.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://dylanblaty.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://dylanblaty.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://dylanblaty.com/og/home.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://dylanblaty.com/og/home.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://worldofmythos.org/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://worldofmythos.org/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://worldofmythos.org/assets/og-cover.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://worldofmythos.org/assets/og-cover.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bpando.org/2026/12/22/saint-urbain-casa-macha-salsa/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://bpando.org/2026/12/22/saint-urbain-casa-macha-salsa/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bpando.org/wp-content/uploads/social.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://bpando.org/wp-content/uploads/social.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/82089/change-forces",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/82089/change-forces",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82089/change-forces&k=ef13f138da5b725711dcd2bdaa669747&v=071c6db3",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82089/change-forces&k=ef13f138da5b725711dcd2bdaa669747&v=071c6db3",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/stockholms-newest-arts-venue-gasometer-is-a-transformed-19th-century-industrial-building",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/stockholms-newest-arts-venue-gasometer-is-a-transformed-19th-century-industrial-building",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/o4BJ7yqAVTWyb5PphB7A5J-2560-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/o4BJ7yqAVTWyb5PphB7A5J-2560-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/universal-music-nordic-hq-sweden",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/universal-music-nordic-hq-sweden",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/cattle-class-f2nLKXys4oBkdqPBNXZhzX-2560-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/cattle-class-f2nLKXys4oBkdqPBNXZhzX-2560-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ahrefs.com/blog/ai-shopping/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://ahrefs.com/blog/ai-shopping/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ahrefs.com/blog/wp-content/uploads/2026/12/ai-shopping-how-ai-assistants-pick-by-si-quan-ong-ai-search.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://ahrefs.com/blog/wp-content/uploads/2026/12/ai-shopping-how-ai-assistants-pick-by-si-quan-ong-ai-search.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6514997.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6514997.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/7320bd46-d9ef-11ed-a6e8-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/7320bd46-d9ef-11ed-a6e8-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6514987.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6514987.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/3f/7b/3f7b071f21421a1af6bc106b8c614317ea9843f1372ad7db34b75992447ac3b7.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/3f/7b/3f7b071f21421a1af6bc106b8c614317ea9843f1372ad7db34b75992447ac3b7.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/82013/rebut",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/82013/rebut",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82013/rebut&k=a998bc58a48d0718204941e747dd81d2&v=caefa936",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82013/rebut&k=a998bc58a48d0718204941e747dd81d2&v=caefa936",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514977.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514977.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/0d/0d/0d0d8a946d84ce101ff046966d5c62fc42ab7b956ecc290d5208aff75f96ecf9.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/0d/0d/0d0d8a946d84ce101ff046966d5c62fc42ab7b956ecc290d5208aff75f96ecf9.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514963.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514963.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/08/22/2b5c181e-40df-11ee-9458-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/08/22/2b5c181e-40df-11ee-9458-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68985215&width=1200&height=600&coordinates=16%2C0%2C16%2C0",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68985215&width=1200&height=600&coordinates=16%2C0%2C16%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/best-budz-launches-with-christmas-special-from-vice-wonder-grammy-nominee-belly/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/best-budz-launches-with-christmas-special-from-vice-wonder-grammy-nominee-belly/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Best-Budz-Christmas-Special.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Best-Budz-Christmas-Special.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-2-jordan-santacana/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-2-jordan-santacana/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/Dead-Man-s-Island.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/Dead-Man-s-Island.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/what-was-in-the-package-on-cast-away",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/what-was-in-the-package-on-cast-away",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68984796&width=1200&height=600&coordinates=0%2C40%2C0%2C41",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68984796&width=1200&height=600&coordinates=0%2C40%2C0%2C41",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/alfonso-cuaron-screenwriting-tips",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/alfonso-cuaron-screenwriting-tips",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68984862&width=1200&height=600&coordinates=0%2C104%2C0%2C104",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68984862&width=1200&height=600&coordinates=0%2C104%2C0%2C104",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/jesse-pynigar-capturing-bigfoot",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/jesse-pynigar-capturing-bigfoot",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68978642&width=1200&height=600&coordinates=0%2C40%2C0%2C41",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68978642&width=1200&height=600&coordinates=0%2C40%2C0%2C41",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://knobs.dev/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://knobs.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://knobs.dev/og.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://knobs.dev/og.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://developer.bosch-homecomfortgroup.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://developer.bosch-homecomfortgroup.com/og-image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://developer.bosch-homecomfortgroup.com/og-image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/it/6514903.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/it/6514903.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2025/04/27/14e1a2ba-2365-11f0-93a7-00163e09d72f.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2025/04/27/14e1a2ba-2365-11f0-93a7-00163e09d72f.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514981.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514981.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/60e81e3c-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/60e81e3c-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}

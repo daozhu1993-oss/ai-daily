@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Mistral Discovery 成立，把开放科研工具列为长期任务",
+    "source": "Mistral AI",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "pinned": true,
+    "media": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+    "note": "Mistral 宣布新的 Discovery 科研团队，并介绍与 CNRS、INRIA、CERN 等机构的合作方向。公告强调开放工具、可复现与科学工作流，团队成立不能等同于所有模型和研究成果都已开放。",
+    "so_what": "评估科研工具时，除了问能回答什么，也要问数据、方法与结果能否保存、复核和继续使用。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Waymo 年度复盘，把无人车放进持续运营里看",
+    "source": "Waymo",
+    "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+    "pinned": false,
+    "media": "https://lh3.googleusercontent.com/CtJKdraip5IUyqRbeiJHx6wJpMziI9dEniWopR4d-ORmIzUQyyUmNjNNKH1jOilHljxR630MUnTAONlH-HNxqNW8ogOscr9phx2O",
+    "note": "Waymo 在年度回顾中称，商业服务已从五座美国城市扩至十五座，并披露机场覆盖、车队与出行规模。数字来自公司自身，扩张背后的运维和服务投入同样值得关注。",
+    "so_what": "给自动化项目增加一个长期使用指标，观察异常处理和服务成本，别只验收一次顺利的演示。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Office 里的 ChatGPT 接续对话，记忆能力仍有差别",
+    "source": "AIbase",
+    "url": "https://news.aibase.com/zh/news/33057",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1223/6393361506164432148290759.png",
+    "note": "据 AIbase 报道，Office 版 ChatGPT 加载项更新跨端对话同步，Word、PowerPoint 与 Excel 的记忆支持并不一致，Google 表格也不在本次范围内。对话出现在哪里与能调用什么背景需要分开确认。",
+    "so_what": "用同一账号和一份测试文档检查跨设备接续，明确区分聊天记录、账户记忆与文件访问权限。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Litchi World 发布白皮书，仿真环境也要逐项校准",
+    "source": "量子位 · 厘清智能",
+    "url": "https://www.qbitai.com/2026/12/518852.html",
+    "pinned": false,
+    "media": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "note": "厘清智能通过白皮书介绍面向机器人训练与评估的 Litchi World，尝试复用经过测量检验的物理机制。报道中的真机结果对应特定任务与条件，平台组件仍按路线图逐步发布。",
+    "so_what": "搭训练环境前先找决定任务成败的物理因素，保留参数依据，并安排独立真机测试检查迁移效果。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Paraph 把代理修改留在建议模式里",
+    "source": "Paraph",
+    "url": "https://paraph.page/",
+    "pinned": true,
+    "media": "https://paraph.page/assets/og-card.png",
+    "note": "可自托管的 Paraph 支持协作 Markdown、评论、修订与版本审批，文档改动后会标记旧审批过时。代理可通过 MCP 提交建议，由人接受或拒绝每处修改。",
+    "so_what": "让代理先交一版可逐项审阅的改动，检查接受、拒绝和回退是否会留下清楚的版本记录。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Obsidian 卡片拼装，让长上下文先有结构",
+    "source": "MrYu4",
+    "url": "https://y4code.xin/notes/obsidian-card-writing/",
+    "pinned": false,
+    "media": "https://y4code.xin/media/hanji-1.7-og.jpg",
+    "note": "作者用原生嵌入、CSS 与插件，将长笔记拆成可编辑、可重组的卡片，再导出成文。这是一套笔记组织方法，也能帮助人工整理要交给 AI 的背景材料。",
+    "so_what": "先挑一份反复复用的长文拆成主题卡片，保留出处和过渡说明，再比较拼装是否真的减少重复交代。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Mira 工作台案例，先看上下文有没有少搬一遍",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514973.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/88176256-da8d-11ed-96fe-00163e0b5ff3.jpg",
+    "note": "作者记录将多模型任务收拢到 Mira 的使用体验，重点是上下文传递、任务状态与助手分工。文章带有产品介绍性质，费用、接入范围与稳定性仍需按实际使用核对。",
+    "so_what": "用两个有关联的小任务试一次交接，记录哪些资料仍靠复制、哪些结果能直接复用，再判断整合价值。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "第一次用 WorkBuddy，从收到可修改文件开始",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514023.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/7121359a-da8d-11ed-8198-00163e0b5ff3.jpg",
+    "note": "这篇新手教程用内容数据复盘串起整理资料、明确任务、观察执行、接收文件和继续修改。作者建议先使用独立工作目录与默认权限，再逐渐引入更多能力。",
+    "so_what": "拿资料副本跑一个边界清楚的任务，在开始前写下输出文件名、判断标准与需要人工确认的动作。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Hyvector 留出人工修整 SVG 的完整工具",
+    "source": "Hyvector",
+    "url": "https://hyvector.com/",
+    "pinned": true,
+    "media": "https://hyvector.com/img/app-screenshot-light.png",
+    "note": "Hyvector 提供浏览器内的矢量编辑，可处理路径、字体、蒙版与复杂图形。项目称文件在本机处理且无需账号，工具本身没有内置 AI，可用于修整其他途径生成的 SVG。",
+    "so_what": "用一张自己的复杂矢量图检查选点、修改与导出一致性，把生成后的最后一轮修整纳入交付流程。"
+  },
+  {
+    "category": "一人公司",
+    "title": "浏览器本地 TTS，把小模型做成可直接试听的工具",
+    "source": "Paradee",
+    "url": "https://mesmer.tools/free-tools/tts-generator",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-23-mesmer-kokoro-tts-a601a5793095.jpg?v=2026-12-23",
+    "note": "这个项目用 WebAssembly 与小型语音模型提供本地朗读，页面列出十种英美英语音色及设备内测速。公布的速度来自特定模型与硬件，不能直接推广到所有语言和设备。",
+    "so_what": "先试听目标文本里的数字、专名与长句，再测首段等待和连续播放，确认音色及许可适合实际用途。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Curtain 公测，把剪贴板、文件和速记放在屏幕上沿",
+    "source": "Curtain",
+    "url": "https://curtain.limingze.dpdns.org/",
+    "pinned": false,
+    "media": "https://curtain.limingze.dpdns.org/assets/card-3.png",
+    "note": "Curtain 面向 macOS 26 及以上，通过顶边手势、快捷键或菜单栏打开暂存面板，目前以 TestFlight 公测。页面说明文件放入暂存架的是副本，剪贴板记录保存在本机。",
+    "so_what": "轻工具先把呼出、收起、留存与清除做明白，再观察它是否真的减少用户来回切换窗口。"
+  },
+  {
+    "category": "一人公司",
+    "title": "七首 AI 歌预计收益三元，发行也要单独算账",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514967.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/0d84c0c2-da8f-11ed-b35a-00163e0b5ff3.jpg",
+    "note": "作者称自己分发七首 AI 辅助歌曲，一个月在网易云音乐获得五千余次播放，预计收益约三元。这是个人记录中的预估，不能当成平台平均收益或已到账收入。",
+    "so_what": "把生成费用、修改时间和发行结果放进同一张表，先验证谁愿意听、为什么回来，再决定扩大产量。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Zotero 11 的多窗口，照顾阅读被打断后的接续",
+    "source": "Zotero",
+    "url": "https://www.zotero.org/blog/zotero-11/",
+    "pinned": true,
+    "media": "https://iandaily.xyz/digest/2026-12-23-zotero-11-02c62a0fbf1e.jpg?v=2026-12-23",
+    "note": "Zotero 11 新增多主窗口与多个文库标签，移动阅读标签时保留位置、选择和朗读状态，并改进搜索与引用页码。这次更新把多项目并行中的细节做得更具体。",
+    "so_what": "为长任务设计切走再回来的测试，检查滚动位置、输入状态和正在进行的操作有没有被重置。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Ardan 用非人形外观，表达工作场景里的亲近感",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/MVQCDMy8PUbCCuFWAtMuDn-2560-80.png",
+    "note": "Heirloom 为 Verne Robotics 设计的 Ardan 采用圆润、非人形的工作机器人形态。报道将其作为展示技术方向的概念验证，外观友好不能代替任务能力与现场验证。",
+    "so_what": "先决定用户需要看懂哪些动作与状态，再设计机器的形状、移动方式和反馈，避免只靠表情建立信任。"
+  },
+  {
+    "category": "产品设计",
+    "title": "卡片式作品集，让不同年份的探索各有入口",
+    "source": "Dylan Blaty",
+    "url": "https://dylanblaty.com/",
+    "pinned": false,
+    "media": "https://dylanblaty.com/og/home.jpg",
+    "note": "Dylan Blaty 的个人网站将多年的视觉识别、插画与动态作品组织成卡片式浏览体验，项目名称、年份和类型形成基本线索。作品集既要吸引探索，也要让人找得到相关能力。",
+    "so_what": "请一位陌生访客寻找你最想承接的一类项目，观察他能否快速找到代表作与联系方式。"
+  },
+  {
+    "category": "产品设计",
+    "title": "希腊神话图谱，用人物关系带动资料探索",
+    "source": "World of Mythos",
+    "url": "https://worldofmythos.org/",
+    "pinned": false,
+    "media": "https://worldofmythos.org/assets/og-cover.jpg",
+    "note": "World of Mythos 把人物、生物、故事与术语放进相互关联的专题站，通过神祇层级和家族关系提供多条浏览路径。它展示了专题资料如何从长列表变成可继续追看的结构。",
+    "so_what": "为资料库挑两种真实查找方式，试着让用户从一个名字顺着关系走到下一个问题。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Casa Macha 的字标，从真实辣椒油的形态开始",
+    "source": "BP&O",
+    "url": "https://bpando.org/2026/12/22/saint-urbain-casa-macha-salsa/",
+    "pinned": true,
+    "media": "https://bpando.org/wp-content/uploads/social.jpg",
+    "note": "Saint-Urbain 为 Casa Macha 制作视觉与包装，先倾倒辣椒油获取形态，再重绘为可应用的字标，配合插画与罐身识别。产品本身的黏稠、流动与辛辣成为设计材料。",
+    "so_what": "先观察产品真实材质和使用动作，从中提取一种形式，再测试它在小尺寸和单色下是否仍然成立。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Change Forces 用点阵照片与等宽字组织科研气质",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/82089/change-forces",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82089/change-forces&k=ef13f138da5b725711dcd2bdaa669747&v=071c6db3",
+    "note": "OHMY Studio 为气候科技基金设计的系统，将照片处理为类似扫描资料的点阵，配合等宽字体、网格与数字框。视觉把研究档案感延伸到网站和演示材料。",
+    "so_what": "把一套图片处理规则与一种数据标注方式固定下来，检查长文、图表和手机页面能否共用。"
+  },
+  {
+    "category": "审美提升",
+    "title": "斯德哥尔摩 Gasometer，旧储气罐的新用途还在展开",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/architecture/stockholms-newest-arts-venue-gasometer-is-a-transformed-19th-century-industrial-building",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/o4BJ7yqAVTWyb5PphB7A5J-2560-80.jpg",
+    "note": "报道展示红砖储气设施改造后的空间，并介绍其演出与艺术活动规划。场馆计划于 2027 年三月正式亮相，不能把改造展示写成已完成日常运营。",
+    "so_what": "做旧空间或旧产品更新时，先辨认最值得保留的结构，再让新增功能围绕它安排。"
+  },
+  {
+    "category": "审美提升",
+    "title": "环球音乐北欧总部，让办公中庭也能成为舞台",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/architecture/universal-music-nordic-hq-sweden",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/cattle-class-f2nLKXys4oBkdqPBNXZhzX-2560-80.jpg",
+    "note": "设计团队将斯德哥尔摩旧牲畜市场大厅改为音乐办公空间，以原有柱网与高挑通道组织公共区域。中庭和定制家具兼顾日常工作、表演与活动切换。",
+    "so_what": "为一个空间或页面列出最常见的两种使用状态，检查切换时需要移动、隐藏或重新布置哪些元素。"
+  },
+  {
+    "category": "产品营销",
+    "title": "AI 如何选商品，先看资料能不能回答具体需求",
+    "source": "Ahrefs",
+    "url": "https://ahrefs.com/blog/ai-shopping/",
+    "pinned": true,
+    "media": "https://ahrefs.com/blog/wp-content/uploads/2026/12/ai-shopping-how-ai-assistants-pick-by-si-quan-ong-ai-search.jpg",
+    "note": "Ahrefs 结合多助手测试与外部研究，讨论商品属性、评测来源、目录数据和品牌提及如何影响推荐。样本受地区、登录状态与提问方式限制，不能保证照做就获得推荐。",
+    "so_what": "选三种真实购买场景检查商品页，补齐适配条件、规格与准确价格，再持续记录多次回答中的出现情况。"
+  },
+  {
+    "category": "产品营销",
+    "title": "小红书新商家投流前，先检查内容与承接",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6514997.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/7320bd46-d9ef-11ed-a6e8-00163e0b5ff3.jpg",
+    "note": "作者建议新商家先理解目标用户、持续发布内容并跑通自然流，指出付费曝光也会放大卖点不清、回复慢与服务缺陷。这是运营观点，平台规则仍须以当前官方说明为准。",
+    "so_what": "先跟踪一条笔记从浏览到咨询的完整路径，把内容理解和接待问题修好，再安排小规模投放测试。"
+  },
+  {
+    "category": "产品营销",
+    "title": "TWOI 营销分析，把自愿参与和交付障碍分开看",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6514987.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/3f/7b/3f7b071f21421a1af6bc106b8c614317ea9843f1372ad7db34b75992447ac3b7.png",
+    "note": "作者以 TWOI 等品牌为例，讨论排队、限量与社群仪式如何形成传播，同时区分购买前的自愿投入和付款后的服务损失。文中销售与溢价数字为作者引用，因果判断不宜照搬。",
+    "so_what": "观察用户愿意参与什么活动，同时记录退出与投诉原因，别让制造热闹的设计侵蚀交付体验。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Rebut 把真实仓库坐标，变成品牌的具体信息",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/82013/rebut",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82013/rebut&k=a998bc58a48d0718204941e747dd81d2&v=caefa936",
+    "note": "Rebut 的视觉识别用粗壮标题字与等宽说明文字组合，将仓库经纬度、网络标签和图注延伸到社交封面与品牌手册。技术服务商也能用真实业务细节建立识别。",
+    "so_what": "从真实地点、工序或服务对象里选一个可信细节，让它贯穿介绍页面与传播材料，避免只写抽象口号。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "LibTV 代码成片 Beta，把建模渲染也放进创作流程",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514977.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/wp-files/sha256/0d/0d/0d0d8a946d84ce101ff046966d5c62fc42ab7b956ecc290d5208aff75f96ecf9.jpg",
+    "note": "作者实测 LibTV 的代码成片 Beta，比较三维动画、产品发布片与剪辑等任务，展示代码建模、样帧检查和逐帧渲染。不同案例耗时与费用差异明显，不能据此推定固定出片成本。",
+    "so_what": "先用一段需要精确修改的镜头试代码路线，记录样帧审核、修改范围与渲染时间，再选择制作方式。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "四款视频模型横评，题目要覆盖表演与产品细节",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514963.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/08/22/2b5c181e-40df-11ee-9458-00163e0b5ff3.jpg",
+    "note": "作者在即梦中比较 Seedance 2.6、可灵 4.5、PixVerse V7 与 HappyWan，设计了情绪表演、复杂场景和商品口播等题目。结论来自有限案例与个人评价，不是跨题材通用排名。",
+    "so_what": "用自己的角色和商品建立小型镜头题库，分别看情绪、空间、细节保留与长镜头一致性。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "After Effects 助手案例，整理项目先保护引用关系",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.png?id=68985215&width=1200&height=600&coordinates=16%2C0%2C16%2C0",
+    "note": "文章通过交接工程说明助手如何整理素材、排查表达式和生成可调控的图形，特别强调避免删除内容或破坏依赖。文中还把未来的技能创建功能与当前能力作了区分。",
+    "so_what": "拿工程副本先做一次整理，核对表达式、外部素材和导出效果，再让自动化接触正式项目。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《Best Budz》用节日短片，为 AI 混合制作剧集试水",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/best-budz-launches-with-christmas-special-from-vice-wonder-grammy-nominee-belly/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Best-Budz-Christmas-Special.png",
+    "note": "VICE 与 Wonder Studios 等团队推出成人动画《Best Budz》的节日特别篇，介绍采用 AI 混合制作，并规划五分钟横版与九十秒竖版内容。完整系列计划于 2027 年推出，具体 AI 工序未在报道中展开。",
+    "so_what": "先用一支短片验证角色与观众反馈，再分别设计横竖版本的节奏，别把发布计划当成系列已跑通。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "几乎没有对白的海盗故事，动作必须承担人物塑造",
+    "source": "Go Into The Story",
+    "url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-2-jordan-santacana/",
+    "pinned": true,
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/Dead-Man-s-Island.png",
+    "note": "Jordan Santacana 在访谈第二部分谈《Dead Man’s Island》的灵感、资料研究与少对白写作，提到从默片和动作喜剧寻找方法。单人困境里，人物选择与身体行动需要承担更多叙事。",
+    "so_what": "把一段说明性对白改成可见行动，检查观众能否从选择、犹豫和后果里认出角色的性格。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《荒岛余生》的包裹，悬念也可以保存人物的希望",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/what-was-in-the-package-on-cast-away",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68984796&width=1200&height=600&coordinates=0%2C40%2C0%2C41",
+    "note": "作者重读《荒岛余生》中始终未拆的包裹，讨论它如何从待送物品变成角色坚持活下去的目的。这是电影文本解读，重点在物件与人物行动的联系。",
+    "so_what": "给关键道具写下三次出现时人物的不同态度，判断它是否真的推动选择，而非只负责吊胃口。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "卡隆谈第一行之前，把研究和思考算进写作",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/alfonso-cuaron-screenwriting-tips",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68984862&width=1200&height=600&coordinates=0%2C104%2C0%2C104",
+    "note": "文章整理阿方索·卡隆的访谈，讨论落笔恐惧、长期准备、改编取舍与开放反馈的时机。短时间写成初稿背后有更长的思考过程，不能将其当成普遍速度标准。",
+    "so_what": "开始一场戏前写清角色想要什么、冲突发生在哪，再允许第一版粗糙地落地，把修改留给下一轮。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《Capturing Bigfoot》音乐剪辑，让叙事立场也能被听见",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/jesse-pynigar-capturing-bigfoot",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.png?id=68978642&width=1200&height=600&coordinates=0%2C40%2C0%2C41",
+    "note": "音乐剪辑师 Jesse Pynigar 谈如何与导演、作曲者协作，在相信与怀疑、过去与现在之间安排主题，并尝试交换两段人物音乐。这是传统纪录片的叙事与后期制作参考。",
+    "so_what": "给同一段戏换两种音乐再看一次，记录观众会怎样理解人物，检查配乐是否提前替故事下了结论。"
+  },
+  {
+    "category": "产品经理",
+    "title": "用 knobs 改变测试条件，让边界问题早点出现",
+    "source": "knobs",
+    "url": "https://knobs.dev/",
+    "pinned": true,
+    "media": "https://knobs.dev/og.png",
+    "note": "knobs 在网页上提供设备、文字、语言方向、时间、网络与存储等调试入口，演示了悬停操作、长文字和弱网下的变化。它适合主动制造条件，仍不能替代真实设备测试。",
+    "so_what": "从手机宽度、放大文字、离线和无悬停四项开始，逐项记录核心任务在哪里走不下去。"
+  },
+  {
+    "category": "产品经理",
+    "title": "博世开发平台，把本地、云端与商业接口分开说明",
+    "source": "Bosch Home Comfort",
+    "url": "https://developer.bosch-homecomfortgroup.com/",
+    "pinned": false,
+    "media": "https://developer.bosch-homecomfortgroup.com/og-image.png",
+    "note": "Bosch Home Comfort 的平台页列出云端、本地及合作伙伴接口，并说明设备兼容、读写能力与使用范围。公开本地 API 当前为只读，不能把所有接口都理解成可任意控制设备。",
+    "so_what": "先按目标设备、数据方向和商业用途核对接口，再写产品承诺，避免到集成阶段才发现权限不匹配。"
+  },
+  {
+    "category": "产品经理",
+    "title": "Siri 智能体评论，跨应用流程还要过授权这一关",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/it/6514903.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2025/04/27/14e1a2ba-2365-11f0-93a7-00163e09d72f.jpg",
+    "note": "作者结合招聘信息与行业案例讨论 Siri 的可能路线，强调第三方应用授权、利益分配和用户体验。未来产品形态仍是评论与推测，不能当成苹果已经发布的功能。",
+    "so_what": "画一条跨应用任务链，逐步标出数据来源、用户同意和外部服务依赖，再判断哪些步骤能够稳定承诺。"
+  },
+  {
+    "category": "产品经理",
+    "title": "规划与边做边试，分别放在合适的开发环节",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514981.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/60e81e3c-d9de-11ed-9d2f-00163e0b5ff3.jpg",
+    "note": "作者复盘 AI 辅助开发小程序的经验，主张先明确真实目标，再在探索与工程约束之间切换。文中的上线和商业化成果属于个人陈述，不能推出任何一种开发方式必然成功。",
+    "so_what": "先固定权限、数据与验收条件，让交互方案保留试错空间，每次迭代只扩大已经看清的部分。"
+  }
+]
