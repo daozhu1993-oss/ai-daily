@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "checked_at": "2026-12-23T02:30:36.828990+00:00",
-  "candidate_sha256": "6118fa21928170a2ab7456a6fdd5b52781f52687f66dd34329d97a5ac996a060",
+  "checked_at": "2026-12-23T02:35:07.309471+00:00",
+  "candidate_sha256": "904ef9b66848a0f929ca8ebf723dfe75a33e40788e0bad473236b7297232dec9",
   "used_sha256": "ac13b5dcd760f1edd7c5695c45fb84d43609a2bd3da1df7b5a4ad944886d80dc",
   "previous_url_count": 5024,
   "historical_destination_count": 5032,
