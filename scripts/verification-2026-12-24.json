@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-24",
+  "checked_at": "2026-12-24T01:28:02.044060+00:00",
+  "candidate_sha256": "78573fdf5dd23a6a68683b30c5d7211abc1fa08deb23e73c63155f45a60dc5f2",
+  "used_sha256": "b09f719a8d282bbe7b8805a547669c6bf4f7ea803e3066cc2d9ac29ad65a5ee1",
+  "previous_url_count": 5060,
+  "historical_destination_count": 5068,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://hub-assets-cache.baai.ac.cn/view/61001",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://hub-assets-cache.baai.ac.cn/view/61001",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://simg.baai.ac.cn/arex-images/6a912377334b0d5d947c9064c7ef82d8403440fa9ac39cefcf711e0ded84f78e.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://simg.baai.ac.cn/arex-images/6a912377334b0d5d947c9064c7ef82d8403440fa9ac39cefcf711e0ded84f78e.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://vllm.ai/blog-assets/figures/2026-12-23-glm54-day0/agentx-pareto.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://vllm.ai/blog-assets/figures/2026-12-23-glm54-day0/agentx-pareto.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/erfanzar/inferrex",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/erfanzar/inferrax",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/5fffd9d6fb08d2fed353a8088f7ff2714abe5d00fe8dc15e6170cee251d192da/erfanzar/inferrax",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/5fffd9d6fb08d2fed353a8088f7ff2714abe5d00fe8dc15e6170cee251d192da/erfanzar/inferrax",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.qbitai.com/2026/12/519067.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://anarlog.so/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://anarlog.so/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://anarlog.so/og.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://anarlog.so/og.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/whinc/openx",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/whinc/openx",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/23ccdc62307f8257d3db375a63cb82c2ef9ffad2362d361967f8803a03ca18f8/whinc/openx",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/23ccdc62307f8257d3db375a63cb82c2ef9ffad2362d361967f8803a03ca18f8/whinc/openx",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://lumiomac.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://lumiomac.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://lumiomac.com/media/preview-office.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://lumiomac.com/media/preview-office.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6515979.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6515979.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/2026/12/efe9hG7SDFzr5RvK435a.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/2026/12/efe9hG7SDFzr5RvK435a.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://looppair.com/zh-hans",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://looppair.com/zh-hans",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://img.looppair.com/s_4v383e4a655x2l/share.bc81b47f34.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://img.looppair.com/s_4v383e4a655x2l/share.bc81b47f34.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://batton.app/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://batton.app/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://batton.app/assets/icon-512.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://batton.app/assets/icon-512.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://labs.getfactor.dev/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://labs.getfactor.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://labs.getfactor.dev/xmd/og",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://labs.getfactor.dev/xmd/og",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/TomerAberbach/now-spinning",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/TomerAberbach/now-spinning",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/1f2a7d8e0af812f6ab2f91508c563f2e3cff324ff9f2978cc16a42e002c84250/TomerAberbach/now-spinning",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/1f2a7d8e0af812f6ab2f91508c563f2e3cff324ff9f2978cc16a42e002c84250/TomerAberbach/now-spinning",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://transitions.dev/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://transitions.dev/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://transitions.dev/assets/og-main.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://transitions.dev/assets/og-main.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://adam.am/saysans/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://adam.am/saysans/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://adam.am/saysans/card.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://adam.am/saysans/card.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://howitswired.net/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://howitswired.net/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://howitswired.net/og-how-its-wired.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://howitswired.net/og-how-its-wired.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://filip.fyi/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://filip.fyi/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://filip.fyi/share/home.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://filip.fyi/share/home.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://bpando.org/2026/12/23/fire-power-piropo-hot-sauce-packaging/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://bpando.org/2026/12/23/fire-power-piropo-hot-sauce-packaging/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://bpando.org/wp-content/uploads/piropo-hot-sauce-packaging-oveja-remi-bpo-review-fanged-lips-jar.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://bpando.org/wp-content/uploads/piropo-hot-sauce-packaging-oveja-remi-bpo-review-fanged-lips-jar.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://uzupan.com/projects/flying-whale/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://uzupan.com/projects/flying-whale/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://uzupan.com/images/projects/flying-whale/festival-hero-landscape.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://uzupan.com/images/projects/flying-whale/festival-hero-landscape.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/residential/terra-anima-australia",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/residential/terra-anima-australia",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/ground-force-zWtAkd6aiWTRgi7rayEmbQ-2560-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/ground-force-zWtAkd6aiWTRgi7rayEmbQ-2560-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/design-interiors/interior-design/michael-k-chen-astor-place-apartment-new-york",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/design-interiors/interior-design/michael-k-chen-astor-place-apartment-new-york",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/wm5aQKJSdfZmSRQvTHUV3Z-1920-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/wm5aQKJSdfZmSRQvTHUV3Z-1920-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tommu.services/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://tommu.services/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tommu.services/images/og/og-image.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://tommu.services/images/og/og-image.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/81835/vienna-design-week-20th-edition",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/81835/vienna-design-week-20th-edition",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81835/vienna-design-week-20th-edition&k=71d78bde2eacb3c8de4c4f9fc8685ef2&v=a47b6895",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/81835/vienna-design-week-20th-edition&k=71d78bde2eacb3c8de4c4f9fc8685ef2&v=a47b6895",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514025.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514025.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/09/26/15018f44-5c65-11ee-bd4e-00163e142b65.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/09/26/15018f44-5c65-11ee-bd4e-00163e142b65.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/33053",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/33053",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/202606101050186220_0.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/202606101050186220_0.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6515256.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6515256.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/02/20/78086ab8-cfe2-11ee-992d-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/02/20/78086ab8-cfe2-11ee-992d-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6515248.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6515248.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/b6fdcf88-daa1-11ed-aaf8-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/14/b6fdcf88-daa1-11ed-aaf8-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/andrew-wehde-the-bear-cinematography",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/andrew-wehde-the-bear-cinematography",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.webp?id=52191832&width=1200&height=600&coordinates=0%2C125%2C0%2C125",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://nofilmschool.com/media-library/image.webp?id=52191832&width=1200&height=600&coordinates=0%2C125%2C0%2C125",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/bytedance-seed-audio-1-5-video-referenced-sound-separate-tracks-six-minute-generations/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/bytedance-seed-audio-1-5-video-referenced-sound-separate-tracks-six-minute-generations/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/bytedance-seed-audio-1-5-featured-video-reference-dining-room.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/bytedance-seed-audio-1-5-featured-video-reference-dining-room.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-3-jordan-santacana/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-3-jordan-santacana/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/Dead-Man-s-Island---Title-Page.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/Dead-Man-s-Island---Title-Page.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/jullia-grove-paradise-editor",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/jullia-grove-paradise-editor",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68986864&width=1200&height=600&coordinates=0%2C30%2C0%2C31",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68986864&width=1200&height=600&coordinates=0%2C30%2C0%2C31",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/film-yourself-at-home-cinematic",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/film-yourself-at-home-cinematic",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68985284&width=1200&height=600&coordinates=166%2C0%2C166%2C0",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68985284&width=1200&height=600&coordinates=166%2C0%2C166%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/clint-eastwood-everyday-lines",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/clint-eastwood-everyday-lines",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=67680444&width=1200&height=600&coordinates=82%2C0%2C83%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=67680444&width=1200&height=600&coordinates=82%2C0%2C83%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!kfWY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4076!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a2eac9-e807-4e75-9589-34d2481b6ce7_2048x1675.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!kfWY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4076!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a2eac9-e807-4e75-9589-34d2481b6ce7_2048x1675.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/evaluating/6515800.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/evaluating/6515800.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/c6dcb54e-d9e9-11ed-9d7a-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/c6dcb54e-d9e9-11ed-9d7a-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6515246.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6515246.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/08/01/0d28cbee-4fcf-11ef-a43d-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/08/01/0d28cbee-4fcf-11ef-a43d-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
