@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Ling 3.3 Flash 开放权重，把图文视频放进百万上下文",
+    "source": "inclusionAI / Hugging Face",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "pinned": true,
+    "media": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
+    "note": "官方模型卡公布 560B 总参数、25B 激活参数及 1M 上下文，并展示多模态理解和工具任务评测。分数来自发布方所列测试，部分任务调整了评分细则，比较时需保留条件。",
+    "so_what": "先拿自己的长文档、截图和工具任务做小样本验收，再决定是否迁移；把上下文长度与实际可用性分开记录。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "MultiVerse 提醒：代理遇到缺失信息时仍会猜",
+    "source": "AIbase / Google DeepMind",
+    "url": "https://news.aibase.com/zh/news/33123",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/thumb/201811151621143997_47.jpg",
+    "note": "据 AIbase 报道，DeepMind 在模拟邮件、日历等跨服务环境中测试 12 款模型，表现最好的模型仍有约三分之一任务未完成。找不到安排所需信息时，沿用旧时间是其中一种失误。",
+    "so_what": "给代理增加明确的追问出口：缺了日期、对象或授权就暂停，并保留它引用过的证据，便于回查。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Devin 推出 iOS 应用，手机成为云端任务的控制台",
+    "source": "AIbase / Devin",
+    "url": "https://news.aibase.com/zh/news/33120",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1225/6393381206224131965122157.png",
+    "note": "报道称，Devin 的 iPhone、iPad 应用支持发起任务、查看进度及接收需要审阅的提醒；编码任务继续在云端执行。移动入口缩短了查看与反馈的路径。",
+    "so_what": "设计异步任务时，把进度、待确认事项和结果链接放在同一处，让用户能迅速接手关键一步。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "腾讯与 MiniMax 改造 RL 沙箱，盯住环境准备的等待时间",
+    "source": "量子位 / 腾讯云",
+    "url": "https://www.qbitai.com/2026/12/519501.html",
+    "pinned": false,
+    "media": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "note": "量子位介绍的协作案例把环境镜像与 Harness 分离，并通过快照复用训练步骤，减少重复启动和计算。文中的吞吐与延迟数据属于项目方披露，不能直接套到其他负载。",
+    "so_what": "先测清 GPU 等待环境的时间分布，再决定做预热、快照还是调度；压缩长尾等待也能提高设备利用率。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "让 AI 写 PRD，先把会议里的空白问出来",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517158.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2023/04/14/f0920dbc-da8e-11ed-b35a-00163e0b5ff3.jpg",
+    "note": "作者把流程拆成资料输入、5W2H 追问、人工确认和结构化输出，再衔接原型与用例。重点是防止模型把未经讨论的小决定写成已经敲定的业务规则。",
+    "so_what": "把未决问题单独列出，由业务负责人确认；尤其补齐异常、状态变化和权限，再进入原型评审。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Osmo Film Set MCP 尝试让助手读取片场相机状态",
+    "source": "CineD / Osmo Studio",
+    "url": "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/",
+    "pinned": false,
+    "media": "https://www.cined.com/content/uploads/2026/12/osmo-film-set-mcp-arri-amira-red-komodo-sony-fx3-featured.jpg",
+    "note": "CineD 介绍了独立工作室 Osmo Studio 的早期项目，已测试 AMIRA、RED KOMODO 6K、Sony FX3 等具体设备。它可在同一局域网读取设置，启用写权限后才涉及控制操作。",
+    "so_what": "先从开拍前的参数核对与日志整理试用，逐项确认机型兼容；把读取、改参数和录制控制分别授权。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Things 3.26 公测 MCP，本地与云端权限不同",
+    "source": "AIbase / Things",
+    "url": "https://news.aibase.com/zh/news/33115",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1225/6393380863609325367179872.jpg",
+    "note": "据报道，本地 Mac MCP 服务可读写任务数据，云端入口目前只支持写入。两个入口覆盖的使用场景不同，跨设备提交任务也不代表能远程读取完整任务库。",
+    "so_what": "在接入说明中直接写明可读、可写的对象和运行条件；验收时分别测试新建、查询和修改任务。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "同一幅日落跨五种平台，AI 编程仍要适配硬件约束",
+    "source": "作者实验 / 复古图形编程",
+    "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+    "pinned": false,
+    "media": "https://www.szymkowiak.fr/og.png",
+    "note": "作者用 Opus 5.6 辅助制作 SDL3、Three.js 与复古机器版本的日落图形，并解释了预计算、内存与绘制时序的取舍。C64 版本仅报告模拟器测试，尚未在真机验证。",
+    "so_what": "跨平台协作先固定画面目标和性能预算，再逐个平台验收；模拟器成功应保留为一个独立测试状态。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Seven 把截图、OCR 与翻译串进 Mac 工作流",
+    "source": "Seven 项目官网",
+    "url": "https://appseven.top/zh-cn/",
+    "pinned": true,
+    "media": "https://appseven.top/assets/media/share-zh-cn.png",
+    "note": "项目提供截图标注、滚动截图和文字提取等功能，并自述开源且经过 Apple 公证。OCR 与外部翻译模型的处理路径需分别看待，不能因此推断所有操作都在本机完成。",
+    "so_what": "先挑每天重复最多的一条截图处理路径试用，核对原图、识别和导出结果，并检查翻译服务会接收哪些内容。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Kiri 用原生 Mac 编辑器连接本地文件与远程工作",
+    "source": "Kiri 项目官网",
+    "url": "https://kiri.hellsoft.se/",
+    "pinned": false,
+    "media": "https://kiri.hellsoft.se/assets/og.png",
+    "note": "Kiri 展示了快速打开、远程编辑及大型日志浏览等能力，并复用现有 OpenSSH 配置。页面中的启动速度是作者测试，大文件查看模式也不等于任意大小文件都能完整编辑。",
+    "so_what": "用自己的日志、中文文件和远程冲突场景试跑；优先确认修改保存、外部变更提醒和恢复能力。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Hyperbox 用开源桌面邮件客户端整合多账户",
+    "source": "Hyperbox 项目官网",
+    "url": "https://hyperbox.email/",
+    "pinned": false,
+    "media": "https://hyperbox.email/img/og/home.png?v=380ed6cf44",
+    "note": "Hyperbox 以 Rust 构建跨平台客户端，展示统一收件箱、日历和外观设置。页面里的演示邮件用于说明界面，实际账户兼容与同步表现仍需按服务商验证。",
+    "so_what": "先接一个非关键账户检查同步、搜索和日历，再评估它能否减少每日切换多个客户端的时间。"
+  },
+  {
+    "category": "一人公司",
+    "title": "独立 FDE 的收入结构，从单次交付走向持续服务",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514033.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/17/6f70c66a-dcf5-11ed-897e-00163e0b5ff3.png",
+    "note": "文章从培训、定制项目、订阅使用和长期顾问等层次讨论个人 AI 服务业务。价格与收入属于作者举例，稳定经营仍取决于交付成本、维护责任和真实续约。",
+    "so_what": "每个项目都记录有效工时与后续支持量，再决定哪些能力适合产品化，哪些应继续按项目收费。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Tokamak 为 Plasma 探索不同界面材质的职责",
+    "source": "Tokamak 设计提案",
+    "url": "https://nicco.love/tokamak/design/",
+    "pinned": true,
+    "media": "https://iandaily.xyz/digest/2026-12-26-kde-tokamak-design-da19299ead93.jpg?v=2026-12-26",
+    "note": "这份面向 KDE Plasma 的设计提案用不同材质区分内容、输入、临时菜单与焦点遮罩，强调背景变化下的层级辨识。目前它是提案，不能当作 Plasma 已采用的默认设计。",
+    "so_what": "给界面元素按任务分配材质，再检查亮暗壁纸、模糊背景和键盘焦点下是否仍清晰可读。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Canard 为 Zulip 消息提供四种阅读视图",
+    "source": "Canard 项目官网",
+    "url": "https://canard.airstrike.fyi/",
+    "pinned": false,
+    "media": "https://canard.airstrike.fyi/og.png",
+    "note": "Canard 用 Chat、Unrolled、List、Gallery 四种视图处理聊天与内容浏览，并提供多服务器私信入口和主题设置。它把同一批信息组织成不同阅读节奏。",
+    "so_what": "区分即时回复、追上下文和找附件三个任务，让用户在保留位置的情况下切换视图。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Drop Lab 把跌落过程做成可调、可回看的模拟",
+    "source": "Drop Lab 项目页面",
+    "url": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-26-airpods-drop-0168381bedbe.jpg?v=2026-12-26",
+    "note": "页面通过高度、倾角、地面条件和时间轴展示 AirPods Pro 2 的跌落过程，辅助解释碰撞与受力。这里呈现的是模拟，并非实物耐摔测试或产品可靠性结论。",
+    "so_what": "展示模拟结果时，把输入条件、模型假设和回放控制放在结果旁边，帮助用户理解它能说明什么。"
+  },
+  {
+    "category": "产品设计",
+    "title": "互动牛顿课件，让拖动与刹车承担讲解",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517371.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/0637d336-da8f-11ed-9503-00163e0b5ff3.jpg",
+    "note": "作者复盘用 Three.js 制作单文件互动课件，以拖桌布、急刹车等操作呈现牛顿定律，并适配手机翻页。面向较弱模型的复用提示词尚未实测，教学效果也不能由演示直接推出。",
+    "so_what": "先选一个概念，让学生预测、操作、解释结果，再验证互动是否帮助理解，最后扩展页面和特效。"
+  },
+  {
+    "category": "审美提升",
+    "title": "LS Gomma 用橡胶与金属网制造柔硬对照",
+    "source": "LS Gomma / 设计报道",
+    "url": "https://www.wallpaper.com/design-interiors/ls-gomma-joel-muggleton-designer-profile",
+    "pinned": true,
+    "media": "https://cdn.mos.cms.futurecdn.net/8jLCpXJWxVkPRZacpuBJyC-1920-80.png",
+    "note": "家具作品把规则的金属结构与流动、堆积的橡胶形态并置，留下鲜明的材料痕迹。雕塑经验在日常物件中转化为轮廓与触感的差别。",
+    "so_what": "分析一件作品时，分别标记承重结构、表面处理和视觉焦点，再尝试用两种材料表达同一个主题。"
+  },
+  {
+    "category": "审美提升",
+    "title": "一栋老平房的修复，靠材质与视线恢复整体",
+    "source": "John Lautner 住宅修复报道",
+    "url": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/dream-catcher-dTnHu2eWC4YWPRfhCpddB7-2560-80.jpg",
+    "note": "报道中的房屋建于 1936 年，1945 年经 John Lautner 改造，现任屋主再整理后来的改动。木材、开口与室内外联系共同构成空间的连续感。",
+    "so_what": "做空间或界面改版前，先找到值得保留的结构关系，再逐步减少破坏整体感的新增元素。"
+  },
+  {
+    "category": "审美提升",
+    "title": "1991 年专辑封面里的三种字体如何分工",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/82067/marina-watanabe-mood-moonish-album-art",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82067/marina-watanabe-mood-moonish-album-art&k=58f23a2df37fb47b1c41bd1add75d2d5&v=c76086dd",
+    "note": "Fonts In Use 分析渡边满里奈《Mood Moonish》封面的字体：圆润小写、疏排大写和倾斜手写字分别承担不同层级。本条只讨论封面视觉与字体使用。",
+    "so_what": "把标题、姓名和点缀语分别设定为主角、秩序与情绪，再缩到手机尺寸检查是否仍有明确阅读顺序。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Evenlab 用多项测试讨论色彩空间的取舍",
+    "source": "Evenlab 作者文章",
+    "url": "https://meetevenlab.vercel.app/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-26-evenlab-33e51673cfcb.jpg?v=2026-12-26",
+    "note": "作者比较不同色彩空间在色差、色相与明度等任务中的表现，提出自己的折中方案。测试结果依赖方法和样本，浏览器支持与落地成本也会影响选择。",
+    "so_what": "先按实际用途选择色彩工具，再用不同色相、明暗背景与设备检查；采用新方案前保留可用的回退路径。"
+  },
+  {
+    "category": "产品营销",
+    "title": "DEADWATER 用项目时间线说明设计与开发服务",
+    "source": "DEADWATER Studio",
+    "url": "https://www.deadwater.fr/",
+    "pinned": true,
+    "media": "https://www.deadwater.fr/facebook.jpg",
+    "note": "工作室按年份呈现网站、电商和内容平台项目，并标明设计与开发等参与角色。具体作品与工作范围让访客更容易判断服务是否匹配自己的需求。",
+    "so_what": "作品集为每个案例补上任务、承担范围与结果证据，让客户能从相似项目进入，而不是只看一排客户标志。"
+  },
+  {
+    "category": "产品营销",
+    "title": "看会员复购，先把人群和分母对齐",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6516363.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/a1ab4bea-da9e-11ed-af94-00163e0b5ff3.png",
+    "note": "作者建议结合首购到二购、二购到三购的漏斗，并按入会月份追踪后续表现。多次购买与留存相关，不等于把用户推到第三单就能自动获得长期忠诚。",
+    "so_what": "按同批新客比较 30 天、60 天表现，保留渠道成本；通过小范围实验检验权益带来的增量。"
+  },
+  {
+    "category": "产品营销",
+    "title": "灵光用 AI 许愿活动，把一次输入引向持续回访",
+    "source": "AIbase / 灵光",
+    "url": "https://news.aibase.com/zh/news/33110",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1225/6393379326821485247333701.png",
+    "note": "据报道，灵光在 12 月 25 日至 1 月 3 日开展许愿活动，将目标拆成计划并允许后续调整。活动参与、托管事项与实际完成目标是不同指标。",
+    "so_what": "给活动设计一个当天就能完成的小步骤，再观察计划调整和后续回访；别把创建计划数当作交付成果。"
+  },
+  {
+    "category": "产品营销",
+    "title": "鸿蒙生态机会，需从终端规模落到具体需求",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6517127.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/2026/12/Hp30qStuPj7BuO1gRvwc.jpg",
+    "note": "这篇生态观察讨论开发者的触达、适配与服务机会。平台终端量和市场规模预估无法直接换算成付费用户，单个产品仍需建立自己的转化证据。",
+    "so_what": "先选择一类用户和一个高频任务做小规模试点，记录适配投入、激活与留存，再估算扩展空间。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Ideogram Layerize 尝试把扁平图片拆成可编辑层",
+    "source": "AIbase / Ideogram",
+    "url": "https://news.aibase.com/zh/news/33119",
+    "pinned": true,
+    "media": "https://upload.chinaz.com/2026/1225/6393381177073148794733276.png",
+    "note": "报道称，Ideogram 4.6 的 Layerize 可分离图片中的文字与视觉元素，并补全遮挡区域。它依据成图估计图层，不能保证恢复原始设计文件的真实结构。",
+    "so_what": "拿复杂遮挡、细字和透明边缘做验收样本，重组后对照原图，再把可靠的图层接入后续编辑。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Microsprite 把逐帧像素动画放进浏览器",
+    "source": "Microsprite 项目官网",
+    "url": "https://microsprite.com/",
+    "pinned": false,
+    "media": "https://microsprite.com/microsprite-og.jpg?v=2",
+    "note": "编辑器提供图层、洋葱皮、调色板和帧标签，并展示 MCP 辅助编辑与多种导出方式。基础绘制和导出可直接使用，账户保存等功能需按实际入口区分。",
+    "so_what": "先用一个短动作验证角色比例、帧序与透明导出，再扩成分镜素材；让自动编辑限定在选定图层。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "pixelart.studio 用工具与规则约束像素素材的一致性",
+    "source": "pixelart.studio",
+    "url": "https://pixelart.studio/",
+    "pinned": false,
+    "media": "https://pixelart.studio/media/og.png?v=1051a42daf4a",
+    "note": "项目面向代理制作像素素材与游戏界面，展示调色、绘制工具及代码生成案例。页面作品说明了工具方向，不能据此推断所有生成结果都能直接用于成片。",
+    "so_what": "为角色和场景固定像素尺寸、色板与轮廓规则，用连续几帧的对照检查风格漂移，再进入批量制作。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Krotos Studio 更新，让声音预设里的单层可替换",
+    "source": "No Film School / Krotos",
+    "url": "https://nofilmschool.com/krotos-studio-update-3-2-3",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68975362&width=1200&height=600&coordinates=18%2C0%2C18%2C0",
+    "note": "Krotos Studio 3.2.3 为 Pro、Max 提供预设内部单层声音替换，并新增日常物件拟音预设。这是传统声音设计流程参考，重点在保留组合结构时调整具体声音。",
+    "so_what": "做动画后期时，把动作、环境和物件声分别管理，再按镜头节奏调整；先核对版本权限与素材许可。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "《Ebenezer》剪辑复盘：一句笑话也会改变整场戏",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale",
+    "pinned": true,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=69010211&width=1200&height=600&coordinates=0%2C46%2C0%2C46",
+    "note": "这篇新版《圣诞颂歌》改编复盘讨论熟悉故事如何服务不同观众，并提到为维持幽灵场景的紧张感而删去喜剧台词。取舍依据是场景的情绪任务。",
+    "so_what": "逐句标记信息、人物和情绪功能，读完再检查节奏；好笑的句子也应服从这一场戏要产生的感受。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Jordan Santacana 访谈：把日常观察留成故事问题",
+    "source": "Go Into The Story",
+    "url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-5-jordan-santacana/",
+    "pinned": false,
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Jordan-Santacana---Award.png",
+    "note": "访谈第五部分谈到从物件、新闻与生活片段中积累创意，再继续追问故事可能的发展。入选与职业经历提供背景，创意仍需要后续结构和人物选择来支撑。",
+    "so_what": "随手记录观察时多写一个问题，再补上谁最想解决它、受到什么阻碍，逐渐形成可展开的故事种子。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Bob Clark 的两种圣诞电影，展示同一节日的类型差异",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/bob-clark-christmas-movies-horror-comedy",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68921547&width=1200&height=600&coordinates=0%2C128%2C0%2C128",
+    "note": "文章回看《黑色圣诞节》与《圣诞故事》：熟悉的节庆环境在不同信息安排和人物欲望下，可以产生恐惧或喜剧。这是既有作品的创作分析。",
+    "so_what": "选三件相同的节日物件，分别写人物目标和观众所知的信息，练习用安排方式改变场景情绪。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "用圣诞老人练习创意，下一步要补上行动与代价",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/ideas-for-movies-about-santa",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68963673&width=1200&height=600&coordinates=0%2C62%2C0%2C63",
+    "note": "文章按不同类型整理故事构想，适合观察同一熟悉角色如何进入不同冲突。构想清单只能提供起点，长成剧本仍需明确行动、阻力和变化。",
+    "so_what": "选定一个类型后，独立写一句人物目标，再补上失败代价与主动选择；不要停在换职业、换场景的设定上。"
+  },
+  {
+    "category": "产品经理",
+    "title": "统一 SDK 越来越容易写，是否需要抽象仍要算账",
+    "source": "Hayden Bleasel",
+    "url": "https://haydenbleasel.com/writing/unified-sdks",
+    "pinned": true,
+    "media": "https://haydenbleasel.com/og/writing/unified-sdks.png?v=5",
+    "note": "作者从 Chat SDK、Files SDK 等实践讨论统一接口的价值，并指出 AI 降低了构建成本。各服务的语义差异、版本变化与维护负担仍会留在产品生命周期里。",
+    "so_what": "先写清将来真会切换的服务和必须兼容的行为；仅接一家时，也把抽象层的维护成本算进去。"
+  },
+  {
+    "category": "产品经理",
+    "title": "办公 Agent 都排第一，先对齐访问量和月活口径",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517310.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/7320bd46-d9ef-11ed-a6e8-00163e0b5ff3.jpg",
+    "note": "文章对照多个榜单，指出月份、统计入口、访问次数与用户数等差异。即使名次描述都来自报告，也不能把不同口径直接拼成同一场比赛。",
+    "so_what": "引用排名时同时写出时间、单位、覆盖终端与去重方式；选型再用自己的固定任务补一次比较。"
+  },
+  {
+    "category": "产品经理",
+    "title": "多代理架构复盘：流程变复杂后，还要重新算成本",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/pd/6500806.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/7b018376-da8d-11ed-8c17-00163e0b5ff3.jpg",
+    "note": "作者以广告申诉处理案例讨论从投票、串行分工到更简化流程的变化。架构应随上下文能力、错误传播和维护成本调整，案例不构成多代理普遍优于单代理的证明。",
+    "so_what": "先记录每个阶段解决的具体错误和新增延迟，定期移除已经失去价值的环节，并保留可追溯的人工复核。"
+  },
+  {
+    "category": "产品经理",
+    "title": "从小美到小团，任务入口需要匹配不同使用频率",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517306.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/f677f94e-d9e9-11ed-a6e8-00163e0b5ff3.jpg",
+    "note": "作者区分美团独立应用小美、主应用里的小团及外部服务入口，讨论长期委托与即时交易的不同路径。这是产品策略解读，实际增长效果仍需后续数据验证。",
+    "so_what": "分别衡量长期任务的回访与完成、即时需求的转化与履约，涉及支付和持续委托时让用户清楚确认范围。"
+  }
+]
