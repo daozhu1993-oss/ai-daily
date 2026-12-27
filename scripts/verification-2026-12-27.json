@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-27",
+  "checked_at": "2026-12-27T03:18:55.899782+00:00",
+  "candidate_sha256": "4b13845af9f2edcc0305cd75c6643862d3166247030e44998981c9a33524a8ae",
+  "used_sha256": "6cf6cf9c80e0cc63cda704144222dcc78be22e771e3f2c0bf3fddfef60c6847f",
+  "previous_url_count": 5168,
+  "historical_destination_count": 5177,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://huggingface.co/zai-org/GLM-5.4",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://api-docs.deepseek.com/guides/search/index.html",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://api-docs.deepseek.com/guides/search/index.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517708.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517708.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/05/29/bcfc299c-fdc0-11ed-9368-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/05/29/bcfc299c-fdc0-11ed-9368-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/33113",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/33113",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1225/6393380569513316419222317.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://upload.chinaz.com/2026/1225/6393380569513316419222317.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.qbitai.com/2026/12/519664.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://ytimesy.com/blog/bash-only",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ytimesy.com/blog/bash-only/banner.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://ytimesy.com/blog/bash-only/banner.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/HammaRidgeVentures/jig-ui-macos",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/HammaRidgeVentures/jig-ui-macos",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://repository-images.githubusercontent.com/1474976320/7ce88b28-5ebc-494e-bf7c-13e2051c14ea",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://repository-images.githubusercontent.com/1474976320/7ce88b28-5ebc-494e-bf7c-13e2051c14ea",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514039.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514039.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/a1ab4bea-da9e-11ed-af94-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/14/a1ab4bea-da9e-11ed-af94-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517567.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517567.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/2026/12/1gaRE4UStQLYphC5XOJp.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/2026/12/1gaRE4UStQLYphC5XOJp.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://alexwlchan.net/2026/static-git/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://alexwlchan.net/images/cards/2026/static-git.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://alexwlchan.net/images/cards/2026/static-git.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/hongyang413/clerk",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/hongyang413/clerk",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/dba706c46eff0c6820b311cafb3b8ebbb70563ba588bd37b3e93da9711d97b81/hongyang413/clerk",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/dba706c46eff0c6820b311cafb3b8ebbb70563ba588bd37b3e93da9711d97b81/hongyang413/clerk",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.appinn.com/viewrs/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.appinn.com/viewrs/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static3cdn.appinn.com/images/2026/12/Gemini_Generated_Image_c6f77402.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static3cdn.appinn.com/images/2026/12/Gemini_Generated_Image_c6f77402.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://pa.github.io/twohand/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://pa.github.io/twohand/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-27-twohand-framed-7f5087a6234c.jpg?v=2026-12-27",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-27-twohand-framed-7f5087a6234c.jpg?v=2026-12-27",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://stringzhao.life/stillblock",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://stringzhao.life/stillblock",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://stringzhao.life/stillblock/01-canvas.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://stringzhao.life/stillblock/01-canvas.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://tessera-maxgramser.on-forge.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://tessera-maxgramser.on-forge.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tessera-maxgramser.on-forge.com/images/tessera-og.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://tessera-maxgramser.on-forge.com/images/tessera-og.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/4FK9WzETdpp6vaCaafNuCT-1920-80.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/4FK9WzETdpp6vaCaafNuCT-1920-80.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/36706/kochbuch-fuer-die-moderne-gaskueche-kueppersb",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/36706/kochbuch-fuer-die-moderne-gaskueche-kueppersb",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/36706/kochbuch-fuer-die-moderne-gaskueche-kueppersb&k=40c1987ca87508b94ed538986ddc3655&v=b1da2071",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/36706/kochbuch-fuer-die-moderne-gaskueche-kueppersb&k=40c1987ca87508b94ed538986ddc3655&v=b1da2071",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/ar7Q2XTXDZcKCYfoR88VhX-1415-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/ar7Q2XTXDZcKCYfoR88VhX-1415-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/82448/wishes-for-peace-on-earth-work-for-peace-on-e",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/82448/wishes-for-peace-on-earth-work-for-peace-on-e",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82448/wishes-for-peace-on-earth-work-for-peace-on-e&k=b0a6d450414f67d1eb755ac86a0cbe4b&v=b1da2071",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82448/wishes-for-peace-on-earth-work-for-peace-on-e&k=b0a6d450414f67d1eb755ac86a0cbe4b&v=b1da2071",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/it/6517744.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/it/6517744.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-af18364e0594657d75333575f4ab.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-af18364e0594657d75333575f4ab.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517598.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517598.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2025/08/19/f7d67978-7ccb-11f0-8601-00163e4b86a1.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2025/08/19/f7d67978-7ccb-11f0-8601-00163e4b86a1.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://copyhackers.com/2025/12/accessible-email-copy-for-ecommerce/?utm_source=rss&utm_medium=rss&utm_campaign=accessible-email-copy-for-ecommerce",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://copyhackers.com/2025/12/accessible-email-copy-for-ecommerce/?utm_source=rss&utm_medium=rss&utm_campaign=accessible-email-copy-for-ecommerce",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://copyhackers.com/wp-content/uploads/2025/12/accessible-ecommerce-emails-scaled.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://copyhackers.com/wp-content/uploads/2025/12/accessible-ecommerce-emails-scaled.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ahrefs.com/blog/wp-content/uploads/2026/12/how-to-get-cited-by-chatgpt-by-louise-linehan-ai-search.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://ahrefs.com/blog/wp-content/uploads/2026/12/how-to-get-cited-by-chatgpt-by-louise-linehan-ai-search.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517604.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517604.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/e4/e0/e4e037707789e8ed8a9ce1586382d5fbe52b2176c93940a40578e1b428f0f5b1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/e4/e0/e4e037707789e8ed8a9ce1586382d5fbe52b2176c93940a40578e1b428f0f5b1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517588.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517588.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/2ecb8e6e-da8f-11ed-aeb8-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/14/2ecb8e6e-da8f-11ed-aeb8-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/b696524ce59e0724088a0ef095cd7015333eed43cd82fb07f209b80d9a5c2b65/0x0funky/agent-sprite-forge",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/b696524ce59e0724088a0ef095cd7015333eed43cd82fb07f209b80d9a5c2b65/0x0funky/agent-sprite-forge",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/b2e40127-85b8-47d9-b2d6-7036ab9cc566-900x507.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/b2e40127-85b8-47d9-b2d6-7036ab9cc566-900x507.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-6-jordan-santacana/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-6-jordan-santacana/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/Dead-Man-s-Island-P.-58.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/Dead-Man-s-Island-P.-58.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/chucky-christmas-horror-episode",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/chucky-christmas-horror-episode",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68803711&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68803711&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/directors-most-christmas-movies",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/directors-most-christmas-movies",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68785891&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68785891&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/best-performances-without-an-oscar-nomination",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/best-performances-without-an-oscar-nomination",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68826244&width=1200&height=600&coordinates=0%2C18%2C0%2C19",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68826244&width=1200&height=600&coordinates=0%2C18%2C0%2C19",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6517037.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6517037.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/06/15/766e99dc-2ae3-11ef-94f9-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/06/15/766e99dc-2ae3-11ef-94f9-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517656.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517656.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/95/05/9505d257da9f64650db7ef1bb9853339f6a961b2e2b0481768642072a78c8a41.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/95/05/9505d257da9f64650db7ef1bb9853339f6a961b2e2b0481768642072a78c8a41.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514037.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514037.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2025/08/19/edd7c02e-7caf-11f0-8601-00163e4b86a1.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2025/08/19/edd7c02e-7caf-11f0-8601-00163e4b86a1.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.news.aakashg.com/p/sentry-software-factory",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.news.aakashg.com/p/sentry-software-factory",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://substackcdn.com/image/fetch/$s_!Entz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2da92e7e-a213-4341-8914-e311fe0116f6_1456x971.png",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://substackcdn.com/image/fetch/$s_!Entz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2da92e7e-a213-4341-8914-e311fe0116f6_1456x971.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}

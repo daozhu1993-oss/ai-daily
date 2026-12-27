@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "GLM-5.4 权重开放，循环架构进入开发者实测",
+    "source": "Z.ai / Hugging Face",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "pinned": true,
+    "media": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+    "note": "官方模型卡现提供 GLM-5.4 权重和本地部署说明；其循环架构复用中间层，能力比较属于发布方评测。754B 规模也意味着本地运行需要相应资源。",
+    "so_what": "先按自己的硬件、推理成本和真实任务设验收线，分开记录能否部署与是否值得迁移。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "DeepSeek 搜索接口加入以文搜图与以图搜图",
+    "source": "DeepSeek API 文档",
+    "url": "https://api-docs.deepseek.com/guides/search/index.html",
+    "pinned": false,
+    "media": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+    "note": "官方文档列出 text_to_image、image_to_image 两种图片搜索，还支持对输入图指定区域并附加文字。返回结果包含图文信息，仍需逐条核对来源与相关性。",
+    "so_what": "把截图局部搜索接入素材或商品检索前，先检验召回、来源链接和误匹配，并处理图片上传权限。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "谷歌后训练负责人谈反馈：批评要能落到具体问题",
+    "source": "人人都是产品经理 / a16z 访谈",
+    "url": "https://www.woshipm.com/ai/6517708.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/05/29/bcfc299c-fdc0-11ed-9368-00163e0b5ff3.jpg",
+    "note": "文章整理 Google DeepMind 与 Google AI Studio 负责人的访谈，讨论更快的模型迭代、主观体验如何进入改进目标，以及大产品改变用户习惯的约束。",
+    "so_what": "为用户吐槽留下可复现的任务和失败步骤，比只看综合榜单更能指导下一轮产品改进。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "Rabbit R1 的 OS3 转向跨设备代理入口",
+    "source": "AIbase / Rabbit",
+    "url": "https://news.aibase.com/zh/news/33113",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1225/6393380569513316419222317.png",
+    "note": "据 AIbase 转述，Rabbit 为 R1 推送 OS3，将设备定位为管理其他设备上代理任务的便携入口，并加入应用生成玩法。后续产能与用户接受度仍未确定。",
+    "so_what": "评估 AI 硬件时先看它能否稳定接手跨设备任务，再看演示功能是否足以带来持续使用。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "openJiuwen 让代理执行轨迹可回查、可归因",
+    "source": "量子位 / openJiuwen",
+    "url": "https://www.qbitai.com/2026/12/519664.html",
+    "pinned": true,
+    "media": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "note": "报道称，其轨迹诊断把长任务分层摘要，再对照用户要求和交付物找异常、回到原始步骤取证。证据不足时标为未知，比只给出一个总分更可检查。",
+    "so_what": "给每次自动改进保留原始输入、工具结果与评估依据；先定位失败环节，再决定更新哪条规则。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "编程代理只留 Bash 工具的实验，先看测试边界",
+    "source": "作者实验",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "pinned": false,
+    "media": "https://ytimesy.com/blog/bash-only/banner.jpg",
+    "note": "作者用十道改码任务跑了 240 轮，报告两种模型在精简工具前后均通过，精简后输入 token 更少。结果仅覆盖这组任务与工具设置。",
+    "so_what": "给自己的代理做对照测试时，同时记录任务成功、修改范围和成本，别把局部实验直接当作所有场景的最优配置。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Jig Screen 把代理状态放到离席可见的 Mac 屏保",
+    "source": "Jig Screen 项目官网",
+    "url": "https://github.com/HammaRidgeVentures/jig-ui-macos",
+    "pinned": false,
+    "media": "https://repository-images.githubusercontent.com/1474976320/7ce88b28-5ebc-494e-bf7c-13e2051c14ea",
+    "note": "项目用时钟与状态板展示哪些 Claude Code 会话在运行、完成或等待确认。展示图里的会话为示例数据，状态板本身才是产品功能。",
+    "so_what": "远距离状态提示应优先显示“需要我做什么”；在共享屏幕或公共空间核对项目名会不会暴露敏感信息。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "WorkBuddy 教程把模式、资料与权限连成一套工作台",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514039.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/a1ab4bea-da9e-11ed-af94-00163e0b5ff3.png",
+    "note": "作者按界面入口讲计划模式、技能、连接器和项目等功能，再用一个实际工作台串起流程。教程反映作者当时所见界面，具体能力需按当前账号核实。",
+    "so_what": "从一项重复任务起步，先选资料来源与确认点，再逐步加入自动化，避免一上来堆满所有入口。"
+  },
+  {
+    "category": "一人公司",
+    "title": "小公司先在窄场景跑通业务，再长出 Agent",
+    "source": "人人都是产品经理 / 创业者分享",
+    "url": "https://www.woshipm.com/ai/6517567.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/wp-files/2026/12/1gaRE4UStQLYphC5XOJp.jpg",
+    "note": "运动康复创业者复盘了闭门做代理受挫、转向垂直 SaaS 后再发展代理的路径。收入、市场规模与未来计划均按分享者口径理解。",
+    "so_what": "先找到真实付费和重复发生的流程，把行业数据与操作习惯沉淀下来，再判断哪些环节值得代理接手。"
+  },
+  {
+    "category": "一人公司",
+    "title": "用静态站发布 Git 仓库，服务独立开发者的公开代码",
+    "source": "Alex Chan",
+    "url": "https://alexwlchan.net/2026/static-git/",
+    "pinned": false,
+    "media": "https://alexwlchan.net/images/cards/2026/static-git.jpg",
+    "note": "作者将公开仓库生成 README、提交记录、文件树与源码快照的静态页面，服务器无需再运行仓库浏览应用。这种方式契合以阅读和下载为主的个人项目。",
+    "so_what": "先列出访问者真正需要的入口；协作需求不高的项目，可把维护成本放进托管方案比较。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Clerk 复用语音备忘录，在 Mac 整理录音纪要",
+    "source": "Clerk 项目官网",
+    "url": "https://github.com/hongyang413/clerk",
+    "pinned": false,
+    "media": "https://opengraph.githubassets.com/dba706c46eff0c6820b311cafb3b8ebbb70563ba588bd37b3e93da9711d97b81/hongyang413/clerk",
+    "note": "项目借 iCloud 同步录音，在 Mac 本地进行转写与分说话人；可选模型 API 生成总结并推送飞书。原始音频与文本发往外部的范围需要分别核对。",
+    "so_what": "用一段已获同意的会议录音试跑，重点核对说话人、待办和专有名词，再决定是否开启外部总结与推送。"
+  },
+  {
+    "category": "一人公司",
+    "title": "ViewRS 用轻量图片查看器切入一个高频小需求",
+    "source": "小众软件 / ViewRS",
+    "url": "https://www.appinn.com/viewrs/",
+    "pinned": false,
+    "media": "https://static3cdn.appinn.com/images/2026/12/Gemini_Generated_Image_c6f77402.jpg",
+    "note": "开发者与报道者展示了 Rust 图片查看器的启动、缓存与预读设计，Windows 体验来自报道者试用，其他平台尚未同样验证。速度数据依赖设备和样本。",
+    "so_what": "独立工具先把一个日常动作做好，再拿目标用户自己的图片集测试启动、切换和常用快捷键。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Twohand 把触控板映射成窗口摆放与切换区域",
+    "source": "Twohand 项目官网",
+    "url": "https://pa.github.io/twohand/",
+    "pinned": true,
+    "media": "https://iandaily.xyz/digest/2026-12-27-twohand-framed-7f5087a6234c.jpg?v=2026-12-27",
+    "note": "Mac 工具在按住修饰键时，让触控板位置对应屏幕区域，并提供窗口切换和常用应用格子。它把空间位置变成可记忆的操作入口。",
+    "so_what": "桌面效率工具先测是否能在几天内形成肌肉记忆，再考虑加入更多手势；保留清楚的撤销动作。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Stillblock 用纸感时间带与轻提醒整理一天",
+    "source": "Stillblock 项目官网",
+    "url": "https://stringzhao.life/stillblock",
+    "pinned": false,
+    "media": "https://stringzhao.life/stillblock/01-canvas.png",
+    "note": "iOS 应用用比例时间块、留白和刻度计时器展示当天安排，并弱化逾期的红色警报。页面还区分免费与买断功能。",
+    "so_what": "时间管理产品可把“下一步是什么”和“还有多少空隙”放在首屏，再观察轻提醒是否真能减少回避。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Tessera 用拖拽卡片配置不同尺寸的家居墙控屏",
+    "source": "Tessera 项目官网",
+    "url": "https://tessera-maxgramser.on-forge.com/",
+    "pinned": false,
+    "media": "https://tessera-maxgramser.on-forge.com/images/tessera-og.webp",
+    "note": "开源项目面向 ESP32 触控屏与 Home Assistant，提供 USB 初始设置和适配多尺寸的卡片编辑器。小屏与大屏可承载的信息密度不同。",
+    "so_what": "先为每个房间列出最常用的两三项控制，再决定卡片尺寸和排列，避免把全部设备挤到一块屏上。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Frame.io 上传链接让外部成员交素材更直接",
+    "source": "CineD / Frame.io",
+    "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/",
+    "pinned": false,
+    "media": "https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured.jpg",
+    "note": "CineD 介绍的 Upload Links 可从文件夹生成入口，外部协作者通过邮箱校验后提交文件，素材进入指定目录；适用套餐与具体限制需按官方说明核对。",
+    "so_what": "把交素材入口绑定项目和目录，说明命名、格式与截止时间，减少后期在多个网盘里找版本。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Atelier Igor Zigor 让原木纹理留在家具叙事里",
+    "source": "Wallpaper* / Atelier Igor Zigor",
+    "url": "https://www.wallpaper.com/design-interiors/atelier-igor-zigor-profile",
+    "pinned": true,
+    "media": "https://cdn.mos.cms.futurecdn.net/4FK9WzETdpp6vaCaafNuCT-1920-80.png",
+    "note": "报道介绍 Zachary Bleau-Prevost 从家族林地取材，把木材原有形态与雕塑式照明结合。材料来源和制作痕迹成为作品可辨认的一部分。",
+    "so_what": "做视觉参考时先观察材料本身的纹理、结构和尺度，再思考哪些地方需要加工，哪些应让它自然呈现。"
+  },
+  {
+    "category": "审美提升",
+    "title": "1925 年厨具食谱用封面与内页形成字体反差",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/36706/kochbuch-fuer-die-moderne-gaskueche-kueppersb",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/36706/kochbuch-fuer-die-moderne-gaskueche-kueppersb&k=40c1987ca87508b94ed538986ddc3655&v=b1da2071",
+    "note": "Fonts In Use 记录 Küppersbusch 旧食谱：封面的几何无衬线大写与内页的哥特体粗细混排各司其职。这是历史印刷品的排版观察。",
+    "so_what": "复古设计可借用“远看识别、近读层次”的分工，实际使用时仍要检验正文在今天屏幕上的可读性。"
+  },
+  {
+    "category": "审美提升",
+    "title": "越南新一代建筑把通风和光线重新放回中心",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/ar7Q2XTXDZcKCYfoR88VhX-1415-80.jpg",
+    "note": "报道观察越南年轻建筑师从显眼的满墙绿植转向架空结构、穿堂风与采光井等空间处理。形式背后是气候和日常使用需求。",
+    "so_what": "看空间案例时问清风、光和人的动线如何流动，再判断表面装饰是否真的服务体验。"
+  },
+  {
+    "category": "审美提升",
+    "title": "双色活版节日卡展示手工印刷的层次",
+    "source": "Fonts In Use / Interrobang",
+    "url": "https://fontsinuse.com/uses/82448/wishes-for-peace-on-earth-work-for-peace-on-e",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82448/wishes-for-peace-on-earth-work-for-peace-on-e&k=b0a6d450414f67d1eb755ac86a0cbe4b&v=b1da2071",
+    "note": "Interrobang 的卡片使用 Solemnis 与 Palatino，并把双色花环铅字印在纸面；页面展示了排版和印制过程。纸张、压力与套色共同塑造最终质感。",
+    "so_what": "做节日视觉时先限定色数和字重，再用少量纹理表达手作感，避免让装饰盖过信息。"
+  },
+  {
+    "category": "产品营销",
+    "title": "开发者大会把问题从“能做”推向“谁付钱”",
+    "source": "人人都是产品经理 / JueJinXLab",
+    "url": "https://www.woshipm.com/it/6517744.html",
+    "pinned": true,
+    "media": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-af18364e0594657d75333575f4ab.png",
+    "note": "12 月 26 日大会观察聚焦 AI 开发成本下降后的新生意，讨论真实需求、交付验证与愿意付费的客户。现场规模与观点来自主办方报道。",
+    "so_what": "做完个人痛点产品后，找三位目标用户验证频率、替代方案和付款人，再决定产品化方向。"
+  },
+  {
+    "category": "产品营销",
+    "title": "端侧 AI 的收费，可以按设备授权来算",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517598.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2025/08/19/f7d67978-7ccb-11f0-8601-00163e4b86a1.png",
+    "note": "作者借既有视觉算法公司的许可方式分析端侧模型收入：固定期限与设备范围收费，或按出货量计费。行业类比有启发性，个别新公司的付费客户仍待验证。",
+    "so_what": "和硬件客户谈合作时，把芯片适配、出货量、升级维护和授权边界写进同一张成本表。"
+  },
+  {
+    "category": "产品营销",
+    "title": "营销邮件的链接文字，能不能直接说清去向",
+    "source": "Copyhackers",
+    "url": "https://copyhackers.com/2025/12/accessible-email-copy-for-ecommerce/?utm_source=rss&utm_medium=rss&utm_campaign=accessible-email-copy-for-ecommerce",
+    "pinned": false,
+    "media": "https://copyhackers.com/wp-content/uploads/2025/12/accessible-ecommerce-emails-scaled.jpg",
+    "note": "文章援引 2024 年无障碍报告，指出大量营销邮件的链接文字难以辨认，并给出电商邮件的写法检查。报告比例属于其样本结果。",
+    "so_what": "抽查欢迎信与弃购信：关闭图片后读一遍链接文字，确保用户无需猜“点击这里”通向什么。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Ahrefs 用数据讨论 ChatGPT 引用页面的条件",
+    "source": "Ahrefs",
+    "url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
+    "pinned": false,
+    "media": "https://ahrefs.com/blog/wp-content/uploads/2026/12/how-to-get-cited-by-chatgpt-by-louise-linehan-ai-search.jpg",
+    "note": "文章从可抓取性、直接回答、标题与页面更新等角度分析被引用的可能性。相关性观察受数据样本与平台机制变化影响，不保证做完就会被引用。",
+    "so_what": "为关键问题准备可直接找到的答案页，追踪被检索和引用情况，再结合真实流量判断改动价值。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Seedance 2.6 实测把镜头质量与成本放在一起比较",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517604.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/wp-files/sha256/e4/e0/e4e037707789e8ed8a9ce1586382d5fbe52b2176c93940a40578e1b428f0f5b1.jpg",
+    "note": "作者以五组场景比较 Seedance 2.6、Flash 和其他视频模型，讨论生成时长、画面表现与报价。结果来自其样本，不能当作所有题材的统一排名。",
+    "so_what": "为漫剧固定角色一致性、动作连续性和返工次数三项验收，再按可用镜头成本选择模型。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "先定三维空间，再让 AI 视频承担部分画面生成",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517588.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/2ecb8e6e-da8f-11ed-aeb8-00163e0b5ff3.jpg",
+    "note": "作者复盘个人短片《骊山之下》的渲染等待，并尝试用三维场景控制空间与机位、用 AI 视频生成后续画面。节省时间为作者项目经验。",
+    "so_what": "先做一段有明确镜头运动的小样，逐帧检查透视、角色和道具，再估算整片的渲染与返工成本。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "Agent Sprite Forge 把单张角色扩成动作与场景素材",
+    "source": "Agent Sprite Forge 项目官网",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "pinned": false,
+    "media": "https://opengraph.githubassets.com/b696524ce59e0724088a0ef095cd7015333eed43cd82fb07f209b80d9a5c2b65/0x0funky/agent-sprite-forge",
+    "note": "开源技能包展示角色、动作帧、地图与浏览器游戏的制作流程。页面案例说明工具方向，成品质量仍需以连续镜头和导出素材检验。",
+    "so_what": "先锁定角色比例、轮廓和色板，再批量生成转身、表情与动作帧，用同一母版检查漂移。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "飞行房屋的一次性拍摄，体现镜头预演的重要性",
+    "source": "CineD / 传统拍摄案例",
+    "url": "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/",
+    "pinned": false,
+    "media": "https://www.cined.com/content/uploads/2026/12/b2e40127-85b8-47d9-b2d6-7036ab9cc566-900x507.png",
+    "note": "CineD 回顾一项传统实拍项目：房屋升空后无法重来，机位、供电与长时间录制都须事先安排。这是影视制作参考，不是 AI 生成案例。",
+    "so_what": "漫剧复杂镜头也可借用预演清单：先锁机位、时间与关键动作，再制作正式画面，减少昂贵返工。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Jordan Santacana 先手写场景顺序，再估算故事长度",
+    "source": "Go Into The Story",
+    "url": "https://gointothestory.blcklst.com/go-into-the-story-interview-part-6-jordan-santacana/",
+    "pinned": true,
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/size/w1200/2026/12/Dead-Man-s-Island-P.-58.png",
+    "note": "访谈第六部分谈到编剧先列出场景及预期篇幅，随后依据整体节奏补充或删减段落。这是创作者自己的工作方法。",
+    "so_what": "列场景时同时记下人物选择与大致篇幅；如果中段偏空，先检查目标推进，再增加新事件。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "熟悉的节庆符号，也能变成恐怖叙事装置",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/chucky-christmas-horror-episode",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.png?id=68803711&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+    "note": "文章从《鬼娃回魂》系列的节日篇切入，分析家庭与礼物等熟悉元素进入恐怖类型后如何产生反差。这是既有影视作品的非复现性分析。",
+    "so_what": "改写节日场景时先确定观众期待，再挑一个细节改变信息或人物反应，让类型转向有铺垫。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "同一导演重复拍节日片，关键是换人物处境",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/directors-most-christmas-movies",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68785891&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+    "note": "文章梳理多位导演的节日作品，比较熟悉季节题材如何承载不同故事。片单和排名是编辑视角，并非固定创作公式。",
+    "so_what": "同一个节日背景下，给新故事换一个明确的主角目标和阻碍，检查是否有独立的情绪推进。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "奖项遗漏讨论里，值得拆开看表演的层次",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/best-performances-without-an-oscar-nomination",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68826244&width=1200&height=600&coordinates=0%2C18%2C0%2C19",
+    "note": "文章回看几部未获奥斯卡提名的表演，重点涉及身体动作、情绪变化和类型片评价。是否应获提名属于作者判断。",
+    "so_what": "写剧本时为演员留下可行动的目标与转折，不要只用台词告诉观众角色正在难过。"
+  },
+  {
+    "category": "产品经理",
+    "title": "会员续费率要按同批到期用户算清分母",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6517037.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2024/06/15/766e99dc-2ae3-11ef-94f9-00163e142b65.png",
+    "note": "作者讨论续费与业务健康的关系，并主张按到期群组定义观察窗口。单看总收入可能掩盖新会员增长和老会员流失的差别。",
+    "so_what": "先把到期、续费、延期和退款定义清楚，再按相同入会期追踪，避免跨人群比较。"
+  },
+  {
+    "category": "产品经理",
+    "title": "企业 AI 选场景，先算协同损耗与可交付范围",
+    "source": "人人都是产品经理 / FDE 分享",
+    "url": "https://www.woshipm.com/ai/6517656.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/95/05/9505d257da9f64650db7ef1bb9853339f6a961b2e2b0481768642072a78c8a41.jpg",
+    "note": "FDE 顾问的大会分享用 ROI、场景筛选问题与极简需求说明讨论落地。案例数据来自分享者，方法需要结合本企业实际流程检验。",
+    "so_what": "挑一个责任人明确、输入稳定、结果可复查的流程试点，把跨部门等待也计入成本。"
+  },
+  {
+    "category": "产品经理",
+    "title": "从日报到 SOP：企业知识怎么走向可执行流程",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514037.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2025/08/19/edd7c02e-7caf-11f0-8601-00163e4b86a1.png",
+    "note": "作者用信息记录、经验沉淀、工具执行和复盘四层解释企业 AI 工作台。文中门店例子为个人案例，沟通频次与利润变化不能直接认定因果。",
+    "so_what": "先把一线问题和处理方式记成可搜索案例，再选择重复率高的步骤自动化，并持续复盘错误。"
+  },
+  {
+    "category": "产品经理",
+    "title": "产品经理谈软件工厂，验收循环比生成速度更重要",
+    "source": "Aakash Gupta",
+    "url": "https://www.news.aakashg.com/p/sentry-software-factory",
+    "pinned": false,
+    "media": "https://substackcdn.com/image/fetch/$s_!Entz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2da92e7e-a213-4341-8914-e311fe0116f6_1456x971.png",
+    "note": "作者整理产品经理如何建立从需求、生成到错误监控的开发流程，并给出自己的工具组合。工具包与赞助内容应分开看，流程有效性需按团队任务验证。",
+    "so_what": "从一个小功能开始记录需求、测试和线上反馈闭环，确认能稳定修复问题后再扩大生成规模。"
+  }
+]
