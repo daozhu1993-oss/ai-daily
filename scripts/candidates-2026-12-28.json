@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "上百个代理合做纽约骑行游戏，验收落到停车点",
+    "source": "AIbase / 开发者演示",
+    "url": "https://news.aibase.com/zh/news/33117",
+    "pinned": true,
+    "media": "https://upload.chinaz.com/2026/1225/6393381046978654752073229.png",
+    "note": "AIbase 转述一位技术人员的个人实验：多个 Claude 代理分工制作 3D 骑行游戏，并让虚拟骑行者寻找卡点。670 个停靠点和加载优化为演示者报告，并非独立复测。",
+    "so_what": "大任务拆给多个代理后，应为每个可见对象设检查清单，再留一轮端到端试玩。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "IBM 谈 2027 年代理：长任务要算连续步骤的失败风险",
+    "source": "人人都是产品经理 / IBM 对谈",
+    "url": "https://www.woshipm.com/ai/6517840.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/07/07/4732f132-1c97-11ee-94c6-00163e0b5ff3.jpg",
+    "note": "文章整理 IBM 人员对代理工作流的展望，用假设的百步任务说明单步错误会层层累积。它是风险示意，不代表任何具体产品的实测成功率。",
+    "so_what": "把长流程分段验收，记录中途失败和人工接管位置，再评估是否值得增加自动步骤。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "QBot 托管编程测试，看任务入口与过程可见性",
+    "source": "人人都是产品经理 / Qoder",
+    "url": "https://www.woshipm.com/evaluating/6517851.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/7c/89/7c890181d6a5b043f6908cdd84ab3d91cb4d7c220a73cead93839eeb87431e5c.png",
+    "note": "作者试用 Qoder 的托管编程功能，讨论任务提交、模型路由与成本控制。观察来自其有限样本，不能据此推断所有项目的交付质量。",
+    "so_what": "用一个可回滚的小需求测试提交、代码审阅和返工，明确哪些决定必须由开发者确认。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "语音操作电脑，把“找按钮”改成说出目标",
+    "source": "人人都是产品经理 / Skydive",
+    "url": "https://www.woshipm.com/share/6517736.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/17/cc6dea64-dcf5-11ed-8851-00163e0b5ff3.png",
+    "note": "作者从亲测角度讨论 Skydive 的屏幕理解与语音交互，重点在让操作从界面导航转为任务表达。复杂任务和敏感操作仍需确认路径。",
+    "so_what": "先挑打开资料、整理窗口等低风险动作，检查识别错误时能否及时停下和纠正。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Veynode 让手机浏览器接上家里的编程工作台",
+    "source": "Veynode 项目官网",
+    "url": "https://veynode.com/",
+    "pinned": true,
+    "media": "https://veynode.com/share-desk.jpg",
+    "note": "项目展示跨 Mac、Windows、Linux 的代理会话、文件、终端与模拟器入口，电脑继续留在原处运行。页面演示项目为示例，安全与稳定性需实测。",
+    "so_what": "远程协作优先看会话能否恢复、权限如何授予及离线后怎样接手，别只看手机上能否发一条指令。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Pi Web 让命令行代理会话在浏览器里继续",
+    "source": "Pi Web 项目官网",
+    "url": "https://agegr.github.io/pi-web/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-28-pi-web-ss-b5be058f8b9a.jpg?v=2026-12-28",
+    "note": "工具复用 pi 的配置与会话，可查看项目文件和 Git 差异，并切换 worktree。网页入口降低了查看门槛，也扩大了访问面的管理需求。",
+    "so_what": "先在本机或可信网络试用，核对登录、会话隔离和改动预览，再考虑远程开放。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Parrot 用变异测试找出“全绿却没保护到代码”的单测",
+    "source": "Parrot 项目官网",
+    "url": "https://ghassan-gaidi.github.io/parrot/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2026-12-28-parrot-fix-192cdc65cb8a.jpg?v=2026-12-28",
+    "note": "本地 Rust 工具只审查 Git diff 涉及的测试与生产代码，用断言检查和变异运行寻找盲区。项目明确警告早期版本的变异运行可能改动仓库文件。",
+    "so_what": "先在可恢复的工作树里试用，或使用其静态检查模式；把发现的漏测改成针对真实失败的用例。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "WorkBuddy 工作流教程，从目录和提示词开始串任务",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517856.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/a4ce8424-daa1-11ed-95a1-00163e0b5ff3.png",
+    "note": "作者把工作目录、文件、核心提示词和专家分工组织成每日流程。教程是作者的操作示范，实际自动运行效果需要按当前产品版本验证。",
+    "so_what": "先跑一次手动流程，确认输入与交付位置，再加定时执行和失败提醒。"
+  },
+  {
+    "category": "一人公司",
+    "title": "一人公司起步，先找到愿意付费的第一个人",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6514041.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2023/04/13/f642ff6a-d9de-11ed-bd5e-00163e0b5ff3.jpg",
+    "note": "作者认为不少人把学工具、做样品当作开业，并建议从找客户、报价和完成第一单开始。文中“90%”是个人观察，不是行业统计。",
+    "so_what": "给一个具体用户群提出小服务，记录其痛点、交付范围和报价反馈，再决定开发通用产品。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Project Orso 把 GitHub 仓库变成可视化内容后台",
+    "source": "Project Orso 官网",
+    "url": "https://projectorso.cc/",
+    "pinned": false,
+    "media": "https://projectorso.cc/og-default.png",
+    "note": "项目面向已有 Astro、Next.js 等网站，让编辑在页面上提出改动，最终通过 pull request 审核。它把内容操作接回现有代码库。",
+    "so_what": "试用时先检查预览是否对应准确分支、文案能否回滚、非技术编辑是否看得懂审核差异。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Quack 用轻量编辑器覆盖多平台常用开发动作",
+    "source": "Quack 项目官网",
+    "url": "https://quackeditor.com/",
+    "pinned": false,
+    "media": "https://quackeditor.com/assets/share.jpg",
+    "note": "这款开源 Go 编辑器提供语言服务、Git、远程文件和大文件等入口，面向多桌面系统。页面列出的是项目功能，具体稳定性要用自己的仓库验证。",
+    "so_what": "从打开大项目、搜索、保存和恢复草稿四件常事测试，找出真正减少等待的地方。"
+  },
+  {
+    "category": "一人公司",
+    "title": "Made by Ding 把图片工具与文档转换分开处理",
+    "source": "Made by Ding 项目官网",
+    "url": "https://madebyding.com/zh",
+    "pinned": false,
+    "media": "https://madebyding.com/og-image.png",
+    "note": "站点说明图片压缩、裁剪等在浏览器本地进行；文档与电子书转换经过后端，声称稍后清理。不同工具的数据路径并不相同。",
+    "so_what": "发布工具箱时逐项说明文件会去哪里、保留多久，并让用户在上传前看见这一点。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Round Gauge 为车内圆屏设计 16 种信息表盘",
+    "source": "Round Gauge 项目官网",
+    "url": "https://github.com/zhengnanli/round-gauge",
+    "pinned": true,
+    "media": "https://opengraph.githubassets.com/5062fef4c45bd0ff2a6951d45ef932ddc6ca5ce14b92dd394e1c6f4cfee693b2/zhengnanli/round-gauge",
+    "note": "开源项目在 ESP32 圆屏上展示车辆数据和离线地图，采用蓝牙 OBD 与 Android 伴侣应用。不同车型能读到的数据可能不同。",
+    "so_what": "小屏先分清行驶中与停车时需要看的信息，把低频设置藏深，避免动画抢走注意力。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Gecko Slide 把电子价签改成离线轮播相框",
+    "source": "Gecko Slide 项目官网",
+    "url": "https://github.com/steanlab/gecko-slide",
+    "pinned": false,
+    "media": "https://repository-images.githubusercontent.com/1449996068/8081442f-c24a-47f0-bd5b-4b8c4208240f",
+    "note": "开源固件让特定 5.9 寸四色电子价签保存最多十张图，并通过网页蓝牙页面配置。设备型号兼容与刷写风险需按项目说明核对。",
+    "so_what": "旧硬件再利用先围绕刷新频率、色彩限制和操作距离设计体验，选对场景比堆功能更重要。"
+  },
+  {
+    "category": "产品设计",
+    "title": "Obsidian 把 3785 位用户调查做成可追踪点阵",
+    "source": "Obsidian 用户报告",
+    "url": "https://obsidian.md/2026/",
+    "pinned": false,
+    "media": "https://obsidian.md/2026/og.png?v=6b918c78",
+    "note": "交互报告把每位受访者映射为一个点，允许按回答寻找相近的人，并呈现桌面、移动和同步习惯。样本是自愿参与者，不能代表所有用户。",
+    "so_what": "展示调查时同时给总样本、分组条件和互动路径，让读者看见自己的位置，也看见样本边界。"
+  },
+  {
+    "category": "产品设计",
+    "title": "腾讯网盘内测，把文件空间往代理协作上靠",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517974.html",
+    "pinned": false,
+    "media": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-458d01b1ad82b9769c9d1feb552a.jpg",
+    "note": "作者根据内测入口观察 5GB 免费空间与会员容量，并将其理解为面向多个代理共用资料和产物的空间。生态协作方向属于作者分析，功能仍需按公测实测。",
+    "so_what": "把“资料复用”作为设计目标时，先定义文件来源、访问权限、版本与删除规则。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Coup-de-théâtre 用下沉大写制造标题的戏剧感",
+    "source": "CAST 字厂",
+    "url": "https://www.c-a-s-t.com/typefaces/coup-de-theatre/",
+    "pinned": true,
+    "media": "https://www.c-a-s-t.com/wp/wp-content/uploads/2026/12/CARD_Coup-de-Theatre-1.jpg",
+    "note": "CAST 的展示字体借鉴新艺术风格，用极细笔画、圆鼓收尾与低于基线的大写营造深度。它定位于标题，不是长段正文。",
+    "so_what": "做封面时先让标题字承担气氛，再搭配易读的正文字体，并缩到手机尺寸检验识别。"
+  },
+  {
+    "category": "审美提升",
+    "title": "1963 年《猫的摇篮》平装书封的字体与插画如何相处",
+    "source": "Fonts In Use",
+    "url": "https://fontsinuse.com/uses/82254/cat-s-cradle-by-kurt-vonnegut-jr-delta",
+    "pinned": false,
+    "media": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82254/cat-s-cradle-by-kurt-vonnegut-jr-delta&k=dc4a33e28969a552b8121d1cf198fa39&v=835a0cae",
+    "note": "Fonts In Use 记录 Murray Tinkelman 的早期封面，把 Staudel Xenotype P 与 Hobo 等字体放进强烈的插画构图。这是已出版书封的视觉分析。",
+    "so_what": "参考旧书封时观察字形重量与插画线条如何互相让位，再用自己的内容重新安排层级。"
+  },
+  {
+    "category": "审美提升",
+    "title": "Suvetuz 把不锈钢的冷硬与有机形态并置",
+    "source": "Wallpaper* / Suvetuz",
+    "url": "https://www.wallpaper.com/design-interiorsecem-karsli-suvetuz-emerging-designer-profile",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/uwnxpxwfwGSffcTenhYxy-2560-80.jpg",
+    "note": "报道介绍 Ecem Karsli 的器物创作，工业金属通过弯折、曲线与其他材质获得更亲近的气质。材料反差服务于作品的情绪。",
+    "so_what": "为同一件物品先定“秩序”和“生长”两个视觉方向，再看材质与轮廓能否清楚表达。"
+  },
+  {
+    "category": "审美提升",
+    "title": "三栋聚会住宅，先把人的移动路线想明白",
+    "source": "Wallpaper*",
+    "url": "https://www.wallpaper.com/architecture/residential/three-homes-for-entertaining",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/jn8u5fgKJp8u5o6vNd28gV-1678-80.jpg",
+    "note": "Wallpaper* 选取印度、澳大利亚与美国的住宅，比较不同建筑如何容纳聚会。曲面大厅、庭院与山地开口都在改变人们相遇的方式。",
+    "so_what": "做空间或线上活动页面时，先画来客从进入到停留的路线，再决定视觉焦点和内容节奏。"
+  },
+  {
+    "category": "产品营销",
+    "title": "TAR 的官网把离网光伏服务拆成可购买的层次",
+    "source": "TAR 项目官网",
+    "url": "https://www.tar.com/",
+    "pinned": true,
+    "media": "https://www.tar.com/opengraph-image.png?opengraph-image.3t55lozcl_d5a.png",
+    "note": "官网将选址、工程、建造与运营串成流程，并区分 powered land、powered shell 和 turnkey 数据中心等交付层级。工期和效率数字为公司自述。",
+    "so_what": "B2B 页面把客户究竟买到什么、责任从哪一步交接写清楚，数字主张再配可核实的项目依据。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Ahrefs 回看搜索史，提醒营销人别把旧方法当新发现",
+    "source": "Ahrefs",
+    "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
+    "pinned": false,
+    "media": "https://ahrefs.com/blog/wp-content/uploads/2026/12/everything-old-in-seo-is-new-by-despina-gavoyannis-ai-search.jpg",
+    "note": "文章把权威性、内容切块、语义检索等当下热门说法放回历史脉络，讨论搜索工具演变中的延续性。回顾是方法分析，不是当前平台排名规则。",
+    "so_what": "做内容实验时写清假设与衡量指标，避免只因换了新术语就重做一遍已知动作。"
+  },
+  {
+    "category": "产品营销",
+    "title": "出海年终盘点里，本地化仍是增长的硬任务",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6517814.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/20/f071dde2-df4a-11ed-946e-00163e0b5ff3.jpg",
+    "note": "文章从 AI 内容、机器人与电商等角度回顾中国企业出海，提出渠道、服务和产品本地化的挑战。文中市场规模与案例需按各自来源理解。",
+    "so_what": "选一个目标市场先核对支付、语言、客服与交付时区，再衡量营销投入是否带来留存。"
+  },
+  {
+    "category": "产品营销",
+    "title": "The Colophon 用克制的策展流给设计站做导航",
+    "source": "The Colophon",
+    "url": "https://thecolophon.com/",
+    "pinned": false,
+    "media": "https://thecolophon.com/_emdash/api/media/file/01MAW0VWZ785H8RC8G9VTCBZ8F.01MAW0VX6ZYXGEN6ENZY7D61PM.png",
+    "note": "独立站按日期收录字体、网页与工作室，提供直达原站的入口。简短介绍与清晰来源让浏览者更容易继续探索。",
+    "so_what": "做内容精选时把筛选理由、原站入口和更新日期放在首屏，让策展价值可见。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "年度 AI 创作回顾，样片进步仍要回到镜头成本",
+    "source": "量子位",
+    "url": "https://www.qbitai.com/2026/12/519794.html",
+    "pinned": true,
+    "media": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "note": "量子位用同类提示的创作示例讨论模型进展与实际使用价格。展示片段能说明方向，不能替代连续镜头、角色稳定和成本的系统测试。",
+    "so_what": "给漫剧准备固定角色与动作测试集，每次换模型都记录可用镜头率和返工次数。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "NovelaPlay 的横屏 AI 短剧试探更长的单集",
+    "source": "人人都是产品经理 / NovelaPlay",
+    "url": "https://www.woshipm.com/ai/6517864.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/fd/ed/fdedbcdbe25eb4b52860eb2611dfdabc61cbba3ac57baf4fcfe538e6002d60e7.jpg",
+    "note": "文章介绍韩国团队的横屏作品与海外应用数据，并分析横屏构图和竖屏分发的取舍。下载、收入与排名来自第三方统计，不直接等于长期留存。",
+    "so_what": "先用同一故事试做竖屏与横屏样片，比较观看完成、制作时间和渠道入口，再决定画幅。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "尼康专利尝试一条拍摄同时保存多种 LED 墙背景",
+    "source": "CineD / Nikon 专利",
+    "url": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
+    "pinned": false,
+    "media": "https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured.jpg",
+    "note": "CineD 解读一项专利：在拍摄时获取不同虚拟背景版本，以便后期选择。专利仅说明技术方案，尚不能视为在售机型能力。",
+    "so_what": "复杂背景镜头可先设计可替换的层次与素材清单；采购与排期仍以实际可用设备为准。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《Oswald》预告把真人与动画角色放进同一场景",
+    "source": "Animation Magazine / Disney",
+    "url": "https://www.animationmagazine.net/2026/12/disney-offers-first-look-at-upcoming-oswald-hybrid-series/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Oswaldmain.png",
+    "note": "报道展示这部真人动画混合剧的预告与播出计划，属于传统影视项目参考。旧角色进入真实场景，关键在人物尺度与互动关系。",
+    "so_what": "漫剧制作先锁角色与环境的接触点、视线和光影规则，再扩展复杂表演。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Jordan Santacana 访谈汇总，拆出写作准备和修改的习惯",
+    "source": "Go Into The Story",
+    "url": "https://gointothestory.blcklst.com/go-into-the-story-interview-jordan-santacana/",
+    "pinned": true,
+    "media": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Jordan-Santacana-Head-Shot-2.png",
+    "note": "完整访谈收录创作者从构思到场景拆分的讨论，强调预先梳理结构再根据节奏调整。这是个人写作经验，不是通用剧本公式。",
+    "so_what": "写大纲时先列每场的人物目标与预计篇幅，再检查中段是否真正改变了局面。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "从导演回顾看“每拍一部就学到一点”的迭代心态",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/clint-eastwood-filmmaking-quote",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=66858103&width=1200&height=600&coordinates=1%2C0%2C1%2C0",
+    "note": "文章借 Clint Eastwood 的职业回顾谈持续学习与选择，不提供可照搬的成功公式。对编剧而言，作品复盘也应落到具体场景。",
+    "so_what": "每完成一稿，挑三场有效和三场无效的戏，记录观众反应与修改依据。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "Eastwood 作品回顾，用不同类型看主角代价",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/best-movies-clint-eastwood-directed",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=61700798&width=1200&height=600&coordinates=82%2C0%2C83%2C0",
+    "note": "文章从导演作品中寻找类型与人物关系的变化，属于评论者视角。片单次序本身不是剧作方法，值得观察的是人物选择如何推动结局。",
+    "so_what": "练习时选一部熟悉影片，只写主角每次决定付出的代价，不复述对白或桥段。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "节日恐怖片片单里，熟悉环境可以制造陌生感",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/10-christmas-horror-movies",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.png?id=68798987&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+    "note": "文章按类型回看多部节日恐怖电影，观察家庭、礼物与冬夜怎样改变观众预期。这是对既有作品的非复现性分析。",
+    "so_what": "写节日类型戏时先确定安全感来自哪里，再用一个人物选择逐步破坏它。"
+  },
+  {
+    "category": "产品经理",
+    "title": "把百条 AI 场景归成候选岗位，要从业务流动手",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6517955.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/wp-files/2026/12/YTPG7AUlxBlF6BTzrP4L.png",
+    "note": "作者从约百条内部场景归并出 18 个候选工作单元，并提出进一步评估方向。数字代表其项目资料，不是行业平均。",
+    "so_what": "把相似的输入、判断、输出和人工接管方式放在一起，才好比较哪些流程值得先做。"
+  },
+  {
+    "category": "产品经理",
+    "title": "企业 AI 需求先定交付形态，再选工具",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517731.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/2026/12/4WoHpSQOozCqwUOhEB1q.jpeg",
+    "note": "作者用企业项目经验提出三问：交付物是什么、路径能否画清、规则是否写清。问答助手、自动流程和业务应用的责任边界不同。",
+    "so_what": "开工前把最终产物、数据流与异常处理画在一页上，业务方确认后再选实现方式。"
+  },
+  {
+    "category": "产品经理",
+    "title": "AI 产出越快，产品判断框架越重要",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517950.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2024/09/24/7300a312-7a66-11ef-b388-00163e142b65.png",
+    "note": "作者以长期使用对话模型的经历讨论同质化：工具能加速写作与制作，真正决定差异的是使用者的取舍。它是一篇个人观点文章。",
+    "so_what": "提交方案时写下两个被舍弃的选项和理由，让团队看见判断是怎么形成的。"
+  },
+  {
+    "category": "产品经理",
+    "title": "soroi 为 Go 应用统一管理查询缓存与刷新",
+    "source": "soroi 项目官网",
+    "url": "https://soroi.waterkyuu.com/",
+    "pinned": false,
+    "media": "https://soroi.waterkyuu.com/soroi-ribbon.png",
+    "note": "开源库提供共享缓存、并发去重、批量处理和后台刷新等能力，面向 Go 1.22 及以上项目。功能清单来自项目页，真实收益与负载有关。",
+    "so_what": "先测一个重复请求最多的接口，确认失效策略和错误恢复，再决定是否引入统一缓存层。"
+  }
+]

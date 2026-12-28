@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-28",
+  "checked_at": "2026-12-28T01:22:18.381822+00:00",
+  "candidate_sha256": "39f52f3129796841ad8195060ad54e0066e4d25f1f727b05265de64bf1180064",
+  "used_sha256": "b195d3e46b96a886afced251f38aa46d8eeea7d6363e360c058ee97dd356642d",
+  "previous_url_count": 5204,
+  "historical_destination_count": 5213,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/33117",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/33117",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1225/6393381046978654752073229.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://upload.chinaz.com/2026/1225/6393381046978654752073229.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517840.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517840.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/07/07/4732f132-1c97-11ee-94c6-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/07/07/4732f132-1c97-11ee-94c6-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/evaluating/6517851.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/evaluating/6517851.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/7c/89/7c890181d6a5b043f6908cdd84ab3d91cb4d7c220a73cead93839eeb87431e5c.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/7c/89/7c890181d6a5b043f6908cdd84ab3d91cb4d7c220a73cead93839eeb87431e5c.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6517736.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6517736.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/17/cc6dea64-dcf5-11ed-8851-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/17/cc6dea64-dcf5-11ed-8851-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://veynode.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://veynode.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://veynode.com/share-desk.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://veynode.com/share-desk.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://agegr.github.io/pi-web/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://agegr.github.io/pi-web/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-28-pi-web-ss-b5be058f8b9a.jpg?v=2026-12-28",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-28-pi-web-ss-b5be058f8b9a.jpg?v=2026-12-28",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ghassan-gaidi.github.io/parrot/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://ghassan-gaidi.github.io/parrot/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-28-parrot-fix-192cdc65cb8a.jpg?v=2026-12-28",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-28-parrot-fix-192cdc65cb8a.jpg?v=2026-12-28",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517856.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517856.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/14/a4ce8424-daa1-11ed-95a1-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/14/a4ce8424-daa1-11ed-95a1-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6514041.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6514041.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/f642ff6a-d9de-11ed-bd5e-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/f642ff6a-d9de-11ed-bd5e-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://projectorso.cc/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://projectorso.cc/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://projectorso.cc/og-default.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://projectorso.cc/og-default.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://quackeditor.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://quackeditor.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://quackeditor.com/assets/share.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://quackeditor.com/assets/share.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://madebyding.com/zh",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://madebyding.com/zh",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://madebyding.com/og-image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://madebyding.com/og-image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/zhengnanli/round-gauge",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://opengraph.githubassets.com/5062fef4c45bd0ff2a6951d45ef932ddc6ca5ce14b92dd394e1c6f4cfee693b2/zhengnanli/round-gauge",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://opengraph.githubassets.com/5062fef4c45bd0ff2a6951d45ef932ddc6ca5ce14b92dd394e1c6f4cfee693b2/zhengnanli/round-gauge",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://github.com/steanlab/gecko-slide",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://github.com/steanlab/gecko-slide",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://repository-images.githubusercontent.com/1449996068/8081442f-c24a-47f0-bd5b-4b8c4208240f",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://repository-images.githubusercontent.com/1449996068/8081442f-c24a-47f0-bd5b-4b8c4208240f",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://obsidian.md/2026/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://obsidian.md/2026/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://obsidian.md/2026/og.png?v=6b918c78",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://obsidian.md/2026/og.png?v=6b918c78",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517974.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517974.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-458d01b1ad82b9769c9d1feb552a.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-458d01b1ad82b9769c9d1feb552a.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.c-a-s-t.com/typefaces/coup-de-theatre/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.c-a-s-t.com/typefaces/coup-de-theatre/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.c-a-s-t.com/wp/wp-content/uploads/2026/12/CARD_Coup-de-Theatre-1.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.c-a-s-t.com/wp/wp-content/uploads/2026/12/CARD_Coup-de-Theatre-1.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://fontsinuse.com/uses/82254/cat-s-cradle-by-kurt-vonnegut-jr-delta",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://fontsinuse.com/uses/82254/cat-s-cradle-by-kurt-vonnegut-jr-delta",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82254/cat-s-cradle-by-kurt-vonnegut-jr-delta&k=dc4a33e28969a552b8121d1cf198fa39&v=835a0cae",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/82254/cat-s-cradle-by-kurt-vonnegut-jr-delta&k=dc4a33e28969a552b8121d1cf198fa39&v=835a0cae",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/design-interiorsecem-karsli-suvetuz-emerging-designer-profile",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/design-interiorsecem-karsli-suvetuz-emerging-designer-profile",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/uwnxpxwfwGSffcTenhYxy-2560-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/uwnxpxwfwGSffcTenhYxy-2560-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/architecture/residential/three-homes-for-entertaining",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/architecture/residential/three-homes-for-entertaining",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/jn8u5fgKJp8u5o6vNd28gV-1678-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/jn8u5fgKJp8u5o6vNd28gV-1678-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.tar.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.tar.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.tar.com/opengraph-image.png?opengraph-image.3t55lozcl_d5a.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.tar.com/opengraph-image.png?opengraph-image.3t55lozcl_d5a.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://ahrefs.com/blog/wp-content/uploads/2026/12/everything-old-in-seo-is-new-by-despina-gavoyannis-ai-search.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://ahrefs.com/blog/wp-content/uploads/2026/12/everything-old-in-seo-is-new-by-despina-gavoyannis-ai-search.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6517814.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6517814.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/20/f071dde2-df4a-11ed-946e-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/20/f071dde2-df4a-11ed-946e-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://thecolophon.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://thecolophon.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://thecolophon.com/_emdash/api/media/file/01MAW0VWZ785H8RC8G9VTCBZ8F.01MAW0VX6ZYXGEN6ENZY7D61PM.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://thecolophon.com/_emdash/api/media/file/01MAW0VWZ785H8RC8G9VTCBZ8F.01MAW0VX6ZYXGEN6ENZY7D61PM.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.qbitai.com/2026/12/519794.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517864.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517864.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/fd/ed/fdedbcdbe25eb4b52860eb2611dfdabc61cbba3ac57baf4fcfe538e6002d60e7.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/fd/ed/fdedbcdbe25eb4b52860eb2611dfdabc61cbba3ac57baf4fcfe538e6002d60e7.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/disney-offers-first-look-at-upcoming-oswald-hybrid-series/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/disney-offers-first-look-at-upcoming-oswald-hybrid-series/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Oswaldmain.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Oswaldmain.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://gointothestory.blcklst.com/go-into-the-story-interview-jordan-santacana/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://gointothestory.blcklst.com/go-into-the-story-interview-jordan-santacana/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Jordan-Santacana-Head-Shot-2.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://storage.ghost.io/c/8f/29/8f29b0a7-49e5-431c-a9bb-3ade9c0a785e/content/images/2026/12/Jordan-Santacana-Head-Shot-2.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/clint-eastwood-filmmaking-quote",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/clint-eastwood-filmmaking-quote",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=66858103&width=1200&height=600&coordinates=1%2C0%2C1%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=66858103&width=1200&height=600&coordinates=1%2C0%2C1%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/best-movies-clint-eastwood-directed",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/best-movies-clint-eastwood-directed",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=61700798&width=1200&height=600&coordinates=82%2C0%2C83%2C0",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=61700798&width=1200&height=600&coordinates=82%2C0%2C83%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/10-christmas-horror-movies",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/10-christmas-horror-movies",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.png?id=68798987&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://nofilmschool.com/media-library/image.png?id=68798987&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6517955.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6517955.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/2026/12/YTPG7AUlxBlF6BTzrP4L.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/2026/12/YTPG7AUlxBlF6BTzrP4L.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517731.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517731.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/2026/12/4WoHpSQOozCqwUOhEB1q.jpeg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/wp-files/2026/12/4WoHpSQOozCqwUOhEB1q.jpeg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6517950.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6517950.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/09/24/7300a312-7a66-11ef-b388-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/09/24/7300a312-7a66-11ef-b388-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://soroi.waterkyuu.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://soroi.waterkyuu.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://soroi.waterkyuu.com/soroi-ribbon.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://soroi.waterkyuu.com/soroi-ribbon.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
