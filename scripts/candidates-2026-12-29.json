@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Codex Cloud 让手机直接预览 iOS 应用",
+    "source": "OpenAI 开发者社区",
+    "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+    "pinned": true,
+    "media": "https://us1.discourse-cdn.com/openai1/optimized/4X/6/c/2/6c25486099b37cdf9c19799f5882256f3bbbb304_2_1024x537.png",
+    "note": "官方公告称，用户可在手机或桌面描述应用，并在聊天旁试用 iPhone、iPad 预览；开放给具有云环境的 Plus、Pro、Business 用户。预览无需配置 Xcode，正式安装与上架仍是另一道工序。",
+    "so_what": "移动端开始承担原型体验，先把需求变成可试玩的东西再争论细节。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "K3.2 Flash API 开放，推理深度与费用可分档",
+    "source": "Kimi 开放平台",
+    "url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+    "pinned": false,
+    "media": "https://platform.kimi.com/og.png?v=1",
+    "note": "官方文档列出百万 token 上下文、五档推理强度，以及每百万 token 输入 2 元、输出 8 元的价格；缓存命中输入为 0.04 元。能力与价格以平台当前文档为准。",
+    "so_what": "把高频小任务与复杂审查分开，模型选择才会变成可管理的成本决策。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "腾讯混元用五个接口把编程代理接进机器人仿真",
+    "source": "AIBase／腾讯混元研究页",
+    "url": "https://news.aibase.com/zh/news/43144",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1229/6393413158033264474793888.jpg",
+    "note": "腾讯研究页介绍 Hypa 的五个操作接口；团队报告在 RoboDojo 与 RoboTwin 仿真评测中，Hy4-Hypa 的平均成功率由 34.0% 升至 64.7%。这属于团队给出的仿真成绩，真机验证仍待后续。",
+    "so_what": "物理代理的关键在可观察、可执行、可评测的接口，数字代理经验才有机会迁移。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "人工智能法草案提请初次审议",
+    "source": "AIBase／新华社",
+    "url": "https://news.aibase.com/zh/news/43132",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/thumb/202304171156359152_1.jpg",
+    "note": "新华社报道，草案于 12 月 28 日提请全国人大常委会初次审议，共 6 章 81 条，涉及发展、治理与国际合作。现在是草案审议阶段，条文和生效时间仍可能变化。",
+    "so_what": "做 AI 产品要及早留出风险分级与责任记录的位置，但不能把草案当成现行法律。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Bunny 用一条主对话统筹最多 20 项任务",
+    "source": "MiniMax Code 文档",
+    "url": "https://code.minimax.cn/docs/bunny/overview",
+    "pinned": true,
+    "media": "https://filecdn.minimax.chat/public/58eca777-e31f-448a-9823-e2220e49b426.png",
+    "note": "官方说明称 Bunny 能将长期工作归入不同事项，派发独立任务并先检查结果再汇报；合并、外部消息与部署等关键操作保留人工决定。20 项是产品标称上限。",
+    "so_what": "协作界面的价值不在会话数量，而在任务归档、结果验收与关键节点交接。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "Loom 两人小队用六周重做 Mac 应用",
+    "source": "Lenny／Loom 团队",
+    "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+    "pinned": false,
+    "media": "https://substackcdn.com/image/fetch/$s_!rsMW!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b46a30a-423b-47ac-a351-df1704b9d2f7_1456x1048.png",
+    "note": "Loom 工程师与设计师在访谈中复盘，如何借助 AI 在六周内从头重建 Mac 应用；设计师也参与提交代码与调试。访谈讲的是该团队的实践，不是所有团队的通用工期。",
+    "so_what": "设计与工程共享可运行版本后，协作可以围绕差异和故障发生。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "一人业务用代理分担日常经营",
+    "source": "Aakash Gupta／Rachel Dowling",
+    "url": "https://www.news.aakashg.com/p/rachel-dowling-podcast",
+    "pinned": false,
+    "media": "https://substackcdn.com/image/fetch/$s_!kqqE!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefe91014-e87e-4429-bb2b-c708495aa5a4_1280x720.jpeg",
+    "note": "Rachel Dowling 在访谈中展示将不同工作交给多个 Grok Bot：安排例行任务、更新落地页、查询客户关系数据。案例体现个人工作流，效果还需在自己的业务里验证。",
+    "so_what": "先把重复工作分成清楚的事项，再让代理承担可核对的步骤。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "做 Skill 前先测原生 AI 的基线",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6517816.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/85ddeba4-daa1-11ed-95a1-00163e0b5ff3.png",
+    "note": "作者把 115 天实践整理成六步：选任务、查现成方案、建立原生 AI 基线、开发最小能力、真实任务对照、再产品化；文中示例的测试成绩尚待实际填写。",
+    "so_what": "先证明能力缺口和可复用性，别把一个提示词包装成复杂系统。"
+  },
+  {
+    "category": "一人公司",
+    "title": "全栈创作者的难题转向选题判断",
+    "source": "Aakash Gupta",
+    "url": "https://www.news.aakashg.com/p/product-builder-keynote",
+    "pinned": true,
+    "media": "https://substackcdn.com/image/fetch/$s_!d_gB!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8269814e-0d05-440c-b0b6-6f7c80843405_1280x720.jpeg",
+    "note": "Aakash 在演讲中指出，AI 让原型与上线更快，也让低价值想法更容易被做出来；他把优先级判断放在执行速度之前。这是演讲者的判断与经验。",
+    "so_what": "一个人能做更多时，筛掉不值得做的事反而更重要。"
+  },
+  {
+    "category": "一人公司",
+    "title": "个人作品集把复杂履历讲成可用成果",
+    "source": "Andika Saputra",
+    "url": "https://andikadevs.space/",
+    "pinned": false,
+    "media": "https://andikadevs.space/og/en/home.png",
+    "note": "开发者 Andika 的主页用具体项目展示职位、招聘平台和校园应用，并反复强调减少日常手工步骤；项目规模等数据为作者自述。",
+    "so_what": "一人品牌少堆身份标签，拿真实交付和省下的麻烦说话。"
+  },
+  {
+    "category": "一人公司",
+    "title": "用行话清单补上跨领域表达缺口",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6518471.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/07/07/47087d62-1c97-11ee-94c6-00163e0b5ff3.jpg",
+    "note": "作者展示 jargon-map Skill，为陌生领域生成术语网页、动态图解和可复制用法句，并用动效的缓动概念说明精准表达为何能减少返工。",
+    "so_what": "先弄懂专业词，再向 AI 下指令，往往比反复说“自然一点”更省事。"
+  },
+  {
+    "category": "一人公司",
+    "title": "把代理使用记录做成可漫游的年度星球",
+    "source": "onemilliontoken",
+    "url": "https://onemilliontoken.com",
+    "pinned": false,
+    "media": "https://onemilliontoken.com/opengraph-image.jpg?opengraph-image.2rt9wyhns7ity.jpg",
+    "note": "独立作品将 Claude Code、Codex 等本机日志映射为花朵和树，并把一年的用量变成 3D 场景；页面声称免费、免账号且日志留在本机。",
+    "so_what": "个人工具的好传播点，是把枯燥数据变成用户一眼能懂的体验。"
+  },
+  {
+    "category": "产品设计",
+    "title": "当完美太便宜，产品里的真实痕迹更显眼",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6518319.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2026/12/28/4b6fbfbe-ee02-44ca-b3bc-63fe702eb1ee.jpg",
+    "note": "作者从复古设备与低保真审美讨论年轻消费者对“反精修”的兴趣；文中市场数字应视为其引用资料，核心是对审美偏好的观察。",
+    "so_what": "设计时别把每处手感都磨平，保留可感知的选择与人格。"
+  },
+  {
+    "category": "产品设计",
+    "title": "节假日安排暴露跨平台体验的断点",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6518422.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/5d/51/5d5171c5198e1063adab2a27249008db1ac1ac65d0bd1dcd56afcbecec18b215.jpg",
+    "note": "作者用家庭旅行吐槽串起订票、酒店、路线与评价等割裂环节：各平台分别优化一小段，协调成本却落在用户身上。这是一篇个人观察。",
+    "so_what": "真正的体验设计要解决整件事，而非让每个页面各自看起来高效。"
+  },
+  {
+    "category": "产品设计",
+    "title": "MacBook 刘海被做成五个轻量工具入口",
+    "source": "Ledge",
+    "url": "https://ledge-psi-five.vercel.app",
+    "pinned": false,
+    "media": "https://ledge-psi-five.vercel.app/assets/ledge-launch-poster.jpg",
+    "note": "Ledge 把音乐、文件暂存、日程提醒、计时与快捷控制放入刘海区域，并宣称悬停即开、离开即收；目前页面标为免费测试版。",
+    "so_what": "好的常驻入口要懂得退后，只有需要时才占用注意力。"
+  },
+  {
+    "category": "产品设计",
+    "title": "代码生成更强后，产品品味仍要人把关",
+    "source": "Lenny／Claire Vo",
+    "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+    "pinned": false,
+    "media": "https://substackcdn.com/image/fetch/$s_!W61s!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb324b844-cc6a-4402-8812-6a25683c4e31_1456x1048.png",
+    "note": "Claire Vo 分享一周试用两款模型的个人体验：模型能长时间推进任务，也会在没有及时检查时大范围改写内容。她区分了工程效率与产品判断。",
+    "so_what": "让模型跑得久之前，先限定能改什么、何时停下给人看。"
+  },
+  {
+    "category": "审美提升",
+    "title": "291 篇论文也没统一“缺失”该用红还是蓝",
+    "source": "The CNV Color Dilemma",
+    "url": "https://suvakov.github.io/vibes/TheCNVColorDilemma/index.html",
+    "pinned": true,
+    "media": "https://iandaily.xyz/digest/2026-12-28-cnv-color-02845cf70e94.jpg?v=2026-12-28",
+    "note": "作者借助 AI 整理 2004 至 2026 年的 291 篇论文，发现复制数变异图中的红蓝语义互相颠倒；最常见配对也只占所查样本的 43%。这是作者的样本调查。",
+    "so_what": "配色不是装饰，关键状态要配文字图例，避免读者按旧习惯看反。"
+  },
+  {
+    "category": "审美提升",
+    "title": "手工动画的质感成为独立发行卖点",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/wasteland-nova-seed-and-other-hand-made-animated-features-take-over-video-visions-monthly-drop/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/We-Are-All-Dying-in-the-Wasteland-2018.jpg",
+    "note": "Video Visions 把四部手工动画长片做成不同规格的实体发行，并与创作者合作设计包装；报道将手工痕迹视为这组作品的卖点。",
+    "so_what": "当画面生成越来越容易，明确的制作方式与物理载体也能形成审美辨识度。"
+  },
+  {
+    "category": "审美提升",
+    "title": "手机上的 35mm 胶片风格先落在照片",
+    "source": "CineD",
+    "url": "https://www.cined.com/delight-iphone-app-recreates-35mm-film-looks-for-photos-only/",
+    "pinned": false,
+    "media": "https://www.cined.com/content/uploads/2026/12/delight-film-camera-iphone-app-featured.jpg",
+    "note": "CineD 介绍 Delight iPhone 应用：拍摄 RAW 照片，再用不同胶片风格配置显影；当前只支持静态照片，视频录制尚未提供。",
+    "so_what": "做视觉参考时先分清照片滤镜与可用于正片的视频流程。"
+  },
+  {
+    "category": "审美提升",
+    "title": "一串圣诞灯也能撑起场景光线",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/light-scene-christmas-lights",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68925751&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+    "note": "文章用电影派对场景讨论实景串灯的作用，并提醒镜头、曝光与灯具选择仍会影响最终画面；它给的是布光方法，不是万能捷径。",
+    "so_what": "先让光源存在于故事空间里，画面的氛围更容易自洽。"
+  },
+  {
+    "category": "产品营销",
+    "title": "AI 搜索更愿引用说清比较、价格与文档的页面",
+    "source": "Growth Memo",
+    "url": "https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work",
+    "pinned": true,
+    "media": "https://substackcdn.com/image/fetch/$s_!LRGd!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d12a17c-77d9-4d6d-9117-8c923fc69b39_2048x1474.png",
+    "note": "作者分析 AirOps 提供的 1505 个购买问题与 38502 条 AI 回答，举出比较页、定价页和产品文档获得引用的案例；样本覆盖五个品牌品类。",
+    "so_what": "别只写一句“我们最好”，把买家会问的价格与差异说具体。"
+  },
+  {
+    "category": "产品营销",
+    "title": "谷歌用大模型整理购物查询背后的意图",
+    "source": "Search Engine Journal",
+    "url": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
+    "pinned": false,
+    "media": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-topic-classsificatio-459.jpg",
+    "note": "报道解读谷歌购物场景的主题发现方法：先抽象查询，再合成主题层级、分类归入。文章明确提醒，目前不能据此断言该方法已用于一般搜索排名。",
+    "so_what": "营销内容从堆关键词转向回答购买动机，但不要把研究场景夸成全站排名规则。"
+  },
+  {
+    "category": "产品营销",
+    "title": "产品营销要把需求、价值与复购连起来",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/marketing/6491047.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/13/e51c63b4-d9ea-11ed-a6e8-00163e0b5ff3.jpg",
+    "note": "作者用八个模块梳理市场机会、消费者需求、竞争、传播和持续经营，指出好功能并不自动带来好生意。这是一套方法论，适合拿来排查漏项。",
+    "so_what": "营销承诺和实际使用场景对得上，增长才有机会持续。"
+  },
+  {
+    "category": "产品营销",
+    "title": "法国 AI 摘要上线三个月后，点击率样本继续下降",
+    "source": "Ahrefs",
+    "url": "https://ahrefs.com/blog/ai-overviews-ctr-france/",
+    "pinned": false,
+    "media": "https://ahrefs.com/blog/wp-content/uploads/2026/11/ai-overviews-cut-ctr-by-24-4-by-juliette-begue-ai-search.jpg",
+    "note": "Ahrefs 对法国 Google 结果做三个月跟踪，报告受 AI Overviews 影响的样本点击率降幅约 24.4%；结论限定于研究地区、样本和方法。",
+    "so_what": "衡量内容成效时同时看展示、点击和转化，别拿曝光代替真实访问。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "一张立绘做动画，批注钉在具体帧上",
+    "source": "Kanadeus GitHub",
+    "url": "https://github.com/Linaqruf/kanadeus",
+    "pinned": true,
+    "media": "https://opengraph.githubassets.com/e576d58a22aae2f8e5eb906ebc2e03677209f57d0e0710110f4146822c8db194/Linaqruf/kanadeus",
+    "note": "项目说明称，编程代理可从单张插画拆图并建立角色绑定；创作者能暂停画面、在帧上留下返修意见。自带离线教学，完整创作仍需图像处理和代理环境。",
+    "so_what": "角色动画的关键进步是把修改意见钉到帧，返工才有明确落点。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "代码化影视工坊把每一帧做成可复现输出",
+    "source": "Bloodshot GitHub",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "pinned": false,
+    "media": "https://opengraph.githubassets.com/3bc922080ede1330b3f23bf42bfad870339b85f0fdb9941cad293a9fc22f8a64/anomalyco/bloodshot",
+    "note": "项目整合建模、渲染、合成和剪辑，说明每帧可独立确定性渲染；当前版本仍是 0.1.0，官方提示 1.0 前不保证兼容。",
+    "so_what": "用代理制作连续镜头时，可复现的帧和可检查的差异比功能清单更有价值。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "动画续作靠角色关系回应新技术焦虑",
+    "source": "Animation Magazine",
+    "url": "https://www.animationmagazine.net/2026/12/playtime-pixels-a-third-act-smooch-directors-andrew-stanton-and-kenna-harris-look-back-at-the-making-of-pixars-toy-story-5/",
+    "pinned": false,
+    "media": "https://www.animationmagazine.net/wordpress/wp-content/uploads/thumb-1920-1410476.jpg",
+    "note": "导演访谈回顾《玩具总动员 5》的“玩具与科技”主题，以及在延续旧角色关系时怎样让故事保持新鲜；属于创作复盘。",
+    "so_what": "做系列漫剧时，先想新冲突怎样改变角色，再添技术奇观。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "麦田特效先分镜与预演，再决定实拍边界",
+    "source": "befores & afters",
+    "url": "https://beforesandafters.com/2026/12/28/on-the-run/",
+    "pinned": false,
+    "media": "https://beforesandafters.com/wp-content/uploads/2026/12/154_TRN_5080_comp_DD_v0405.1045.jpeg",
+    "note": "视效团队复盘《Disclosure Day》一场麦田追逐：先用分镜与预演安排麦浪运动，再确定演员、实景草地和数字场景各承担什么。",
+    "so_what": "先划清镜头里哪些必须拍到，哪些交给后期，能省下大量无效返工。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "场景空间写准一个词，省下四行解释",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/architectural-spatial-terms-for-screenwriting",
+    "pinned": true,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=69029708&width=1200&height=600&coordinates=0%2C91%2C0%2C92",
+    "note": "作者整理入口、走廊与室内过渡空间等术语，提醒编剧用准确的场景名称建立空间感，避免长段含混描述。",
+    "so_what": "改稿时先检查人物在哪里、能往哪走，空间清楚才有动作。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "道具修改轮能让人物在对白外继续表演",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68964204&width=1200&height=600&coordinates=0%2C38%2C0%2C39",
+    "note": "作者建议专门做一次“道具修改轮”，逐场看角色手上有什么、如何使用；同一物件可推动动作、暴露情绪或制造笑点。",
+    "so_what": "人物说话时也要有事做，道具是最省篇幅的行为线索。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "“斯皮尔伯格脸”靠反应镜头先给观众情绪",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/spielberg-face",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68963690&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+    "note": "文章拆解缓慢推进的近景与角色凝视如何制造惊叹、恐惧或童真；关键不只是镜头移动，而是人物看见了什么。",
+    "so_what": "写奇观前先写目击者的反应，观众才知道这一幕对谁重要。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "两兄弟追逐同一梦想，却因不同盲点失手",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/paper-tiger-and-the-american-dream",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68890548&width=1200&height=600&coordinates=0%2C22%2C0%2C23",
+    "note": "文章以《Paper Tiger》分析两个性格相反的兄弟如何走向危险交易；作者把人物选择与美国梦的阴影联系起来，避免剧透。",
+    "so_what": "同一目标给两种相反性格，冲突会从角色自己身上长出来。"
+  },
+  {
+    "category": "产品经理",
+    "title": "产品经理在会议里边听需求边做原型",
+    "source": "Aakash Gupta／Dejan Krstic",
+    "url": "https://www.news.aakashg.com/p/dejan-krstic-podcast",
+    "pinned": true,
+    "media": "https://substackcdn.com/image/fetch/$s_!RxZ-!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca991c9b-cde9-44ae-a254-4bff94a0e07e_1456x971.png",
+    "note": "访谈展示 Dejan Krstic 把利益相关者的口头需求转成假设，并在谈话过程中让代理生成可讨论的页面；这是演示流程，不等于每个方案都能当场上线。",
+    "so_what": "把抽象争论变成眼前的页面，再问对方哪里不对。"
+  },
+  {
+    "category": "产品经理",
+    "title": "研究代理可以跑流程，但每一步有人复核",
+    "source": "Aakash Gupta／Sprig",
+    "url": "https://www.news.aakashg.com/p/ryan-glasgow-podcast",
+    "pinned": false,
+    "media": "https://substackcdn.com/image/fetch/$s_!f_nR!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7d89042-f200-4734-9886-91cd463e5655_1280x720.jpeg",
+    "note": "Sprig 创始人在访谈中介绍四个研究代理协同推进调查，并在每一步设置人工审阅；季度业绩等效果为受访者自述。",
+    "so_what": "用户研究不能只追求提速，检查点决定结论能否被信任。"
+  },
+  {
+    "category": "产品经理",
+    "title": "企业给 AI 算账，要按任务看成本和效果",
+    "source": "量子位／腾讯云",
+    "url": "https://www.qbitai.com/2026/12/519889.html",
+    "pinned": false,
+    "media": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "note": "量子位解读腾讯云的 Token 治理指南，提出将用量和任务价值一起看，而非只按员工消耗排行；文中的八二比例是报告表述。",
+    "so_what": "先找高耗费、低收益的任务，再决定限额或换模型。"
+  },
+  {
+    "category": "产品经理",
+    "title": "AI 写码更快，团队更需要共同的架构视图",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6518557.html",
+    "pinned": false,
+    "media": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-fad1758329125fad3b31284cd0cf.jpg",
+    "note": "作者认为生成速度超过人工逐行审查能力，提出以模块边界、状态和依赖关系做共同视图；文中的 arch-model 是作者展示的方案。",
+    "so_what": "产品经理要能看见跨模块影响，才能把验收从“页面能点”推进到系统能维护。"
+  }
+]
