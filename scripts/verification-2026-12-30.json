@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-30",
+  "checked_at": "2026-12-30T01:35:32.175283+00:00",
+  "candidate_sha256": "013f26a57ee42f6e99e9d445ff04047e430f96cc5d049a7bed56f80af5e9cbd0",
+  "used_sha256": "0fc2e3d276235b74e2d9c5790c4dd02008f54b3d6b6b062c3fcd232cbb2633c3",
+  "previous_url_count": 5276,
+  "historical_destination_count": 5285,
+  "category_counts": {
+    "AI 资讯": 4,
+    "AI 协作": 4,
+    "一人公司": 4,
+    "产品设计": 4,
+    "审美提升": 4,
+    "产品营销": 4,
+    "AI 漫剧": 4,
+    "编剧技巧": 4,
+    "产品经理": 4
+  },
+  "duplicates": [],
+  "redirect_duplicates": [],
+  "endpoints": [
+    {
+      "kind": "URL",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://upload.chinaz.com/2026/1230/6393421804616240892320878.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://upload.chinaz.com/2026/1230/6393421804616240892320878.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://kantiai.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://kantiai.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://kantiai.com/og-image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://kantiai.com/og-image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/43158",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/43158",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/thumb/2026/1229/26122901495155187237.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/thumb/2026/1229/26122901495155187237.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6519201.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6519201.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/c2/80/c2804857f28d12a161fdd7a62864745a601fe470a6b1635db66f2d1810c4c681.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/c2/80/c2804857f28d12a161fdd7a62864745a601fe470a6b1635db66f2d1810c4c681.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6518865.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6518865.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/c2a2e71a-d9de-11ed-bd5e-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/c2a2e71a-d9de-11ed-bd5e-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://news.aibase.com/zh/news/43162",
+      "status": "200",
+      "content_type": "text/html;charset=utf-8",
+      "final_url": "https://news.aibase.com/zh/news/43162",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pic.chinaz.com/picmap/thumb/201811151621147122_90.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://pic.chinaz.com/picmap/thumb/201811151621147122_90.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6518859.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6518859.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/3aea9c84-d9eb-11ed-9d7a-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/3aea9c84-d9eb-11ed-9d7a-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6519172.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6519172.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/17/b3b78732-dcf5-11ed-897e-00163e0b5ff3.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2023/04/17/b3b78732-dcf5-11ed-897e-00163e0b5ff3.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://pcbx.tools/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://pcbx.tools/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://pcbx.tools/assets/social-card.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://pcbx.tools/assets/social-card.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.appinn.com/winc/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.appinn.com/winc/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://static3cdn.appinn.com/images/2026/12/Winc-0.4-编辑器封面.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://static3cdn.appinn.com/images/2026/12/Winc-0.4-编辑器封面.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nonogramstudy.com/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nonogramstudy.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://img.nonogramstudy.com/s_2y443p17051d6s/share.c604f2fcfe.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://img.nonogramstudy.com/s_2y443p17051d6s/share.c604f2fcfe.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6518867.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6518867.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/wp-files/sha256/2d/76/2d76249fa796b55da6b6687621192d8f9618037aedb73b086c2084bdb83764cf.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/wp-files/sha256/2d/76/2d76249fa796b55da6b6687621192d8f9618037aedb73b086c2084bdb83764cf.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6519351.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6519351.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/05/06/60b8cbb6-ec01-11ed-bbb6-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/05/06/60b8cbb6-ec01-11ed-bbb6-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://pherrite.com/syslounge/demo/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://pherrite.com/syslounge/demo/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://iandaily.xyz/digest/2026-12-30-syslounge-clean-9769c53bc462.jpg?v=2026-12-30",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://iandaily.xyz/digest/2026-12-30-syslounge-clean-9769c53bc462.jpg?v=2026-12-30",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://marbaze.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://marbaze.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://marbaze.com/og-image.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://marbaze.com/og-image.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.wallpaper.com/design-interiors/georgina-davies-wallpaper-future-icons-2027",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.wallpaper.com/design-interiors/georgina-davies-wallpaper-future-icons-2027",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://cdn.mos.cms.futurecdn.net/pc9nnMHSoHTK9xHryWWTX5-1748-80.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://cdn.mos.cms.futurecdn.net/pc9nnMHSoHTK9xHryWWTX5-1748-80.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://analogouscolor.com/",
+      "status": "200",
+      "content_type": "text/html",
+      "final_url": "https://analogouscolor.com/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://analogouscolor.com/images/tools/home-overview-16x9.webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://analogouscolor.com/images/tools/home-overview-16x9.webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/guy-raz-the-chef-black-and-white-fujifilm-gfx-eterna-55/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/guy-raz-the-chef-black-and-white-fujifilm-gfx-eterna-55/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-the-chef-black-and-white-set-featured.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-the-chef-black-and-white-set-featured.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=34060041&width=1200&height=600&coordinates=0%2C83%2C0%2C84",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=34060041&width=1200&height=600&coordinates=0%2C83%2C0%2C84",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/operate/6519111.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/operate/6519111.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2023/04/13/080ec6ec-d9e0-11ed-8d63-00163e0b5ff3.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://image.woshipm.com/2023/04/13/080ec6ec-d9e0-11ed-8d63-00163e0b5ff3.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.gcores.com/articles/224111",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.gcores.com/articles/224111",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.gcores.com/0eb972bf263c45c44597a2cd8e8b626e-920-430.jpg?x-oss-process=image/resize,limit_1,m_fill,w_200,h_200/quality,q_90/format,webp",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://image.gcores.com/0eb972bf263c45c44597a2cd8e8b626e-920-430.jpg?x-oss-process=image/resize,limit_1,m_fill,w_200,h_200/quality,q_90/format,webp",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/2026-box-office-toy-story-5-the-super-mario-bros-galaxy-movie-and-minions-monsters-emerge-as-top-3-animated-movies-of-the-year/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/2026-box-office-toy-story-5-the-super-mario-bros-galaxy-movie-and-minions-monsters-emerge-as-top-3-animated-movies-of-the-year/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Box-Office-2026.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Box-Office-2026.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6519260.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6519260.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-597965a2fb86c5d59c6abfcbf927.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://tu.aixq.cc/wp-content/uploads/2026/12/wd-597965a2fb86c5d59c6abfcbf927.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.qbitai.com/2026/12/520025.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.animationmagazine.net/2026/12/sony-pulls-down-ai-generated-fan-made-demon-slayer-movie-due-to-copyright-violation/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.animationmagazine.net/2026/12/sony-pulls-down-ai-generated-fan-made-demon-slayer-movie-due-to-copyright-violation/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Infinity-Castle.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Infinity-Castle.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://proofsheet.cc/",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://proofsheet.cc/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://proofsheet.cc/img/social-preview.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://proofsheet.cc/img/social-preview.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.cined.com/stranger-things-season-5-vfx-how-weta-fx-rebuilt-vecna-and-the-demogorgons/",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.cined.com/stranger-things-season-5-vfx-how-weta-fx-rebuilt-vecna-and-the-demogorgons/",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.cined.com/content/uploads/2026/12/stranger-things-5-mind-flayer.jpg",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://www.cined.com/content/uploads/2026/12/stranger-things-5-mind-flayer.jpg",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/action-beats-screenwriting",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/action-beats-screenwriting",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68944109&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68944109&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/classic-overbudget-movies",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/classic-overbudget-movies",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68809921&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68809921&width=1200&height=600&coordinates=0%2C40%2C0%2C40",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.webp?id=69040354&width=1200&height=600&coordinates=150%2C0%2C150%2C0",
+      "status": "200",
+      "content_type": "image/webp",
+      "final_url": "https://nofilmschool.com/media-library/image.webp?id=69040354&width=1200&height=600&coordinates=150%2C0%2C150%2C0",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://nofilmschool.com/film-quote-of-the-day-madame-web",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://nofilmschool.com/film-quote-of-the-day-madame-web",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://nofilmschool.com/media-library/image.jpg?id=68754698&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "status": "200",
+      "content_type": "image/jpeg",
+      "final_url": "https://nofilmschool.com/media-library/image.jpg?id=68754698&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.yanirnulman.com/humane",
+      "status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.yanirnulman.com/humane",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://www.yanirnulman.com/og/humane.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://www.yanirnulman.com/og/humane.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/share/6518409.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/share/6518409.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2026/12/23/7ac76b45-2e9f-4fd6-a282-e96e470bca5d.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2026/12/23/7ac76b45-2e9f-4fd6-a282-e96e470bca5d.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6518874.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6518874.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/07/03/d8c88ba2-38e8-11ef-a88c-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/07/03/d8c88ba2-38e8-11ef-a88c-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "URL",
+      "url": "https://www.woshipm.com/ai/6519203.html",
+      "status": "200",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.woshipm.com/ai/6519203.html",
+      "blocked_page": false,
+      "ok": true
+    },
+    {
+      "kind": "MEDIA",
+      "url": "https://image.woshipm.com/2024/07/03/d8c511b6-38e8-11ef-90af-00163e142b65.png",
+      "status": "200",
+      "content_type": "image/png",
+      "final_url": "https://image.woshipm.com/2024/07/03/d8c511b6-38e8-11ef-90af-00163e142b65.png",
+      "blocked_page": false,
+      "ok": true
+    }
+  ],
+  "passed": true
+}
