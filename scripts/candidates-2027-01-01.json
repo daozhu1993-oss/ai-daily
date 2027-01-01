@@ -1,0 +1,362 @@
+[
+  {
+    "category": "AI 资讯",
+    "title": "Grok 5 开启 Beta，主攻工程、代码与知识工作",
+    "source": "SpaceX Super Intelligence",
+    "url": "https://spacexsi.com/news/grok-5",
+    "pinned": true,
+    "media": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+    "note": "官方发布页开放测试申请，展示代码与工程场景，性能数据来自发布方及所引榜单。Beta 可用范围和实际表现仍需按账号与任务核对。",
+    "so_what": "选模型时保留自己的验收题，不把发布榜单直接换成生产结论。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "四人团队发布 River-1-Base，强调稀疏模型训练效率",
+    "source": "River AI",
+    "url": "https://river.ai/river-1-base",
+    "pinned": false,
+    "media": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+    "note": "River 宣布开放权重基础模型，总参数 2.66T、每 token 激活 52.8B；团队规模、训练效率和比较结果均为官方自述。",
+    "so_what": "小团队能组织大工程，仍依赖大量算力与训练系统，别把人数当作成本。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "MiniCPM-o 5.5 让实时对话与工具执行并行",
+    "source": "AIBase／OpenBMB",
+    "url": "https://news.aibase.com/zh/news/43215",
+    "pinned": false,
+    "media": "https://upload.chinaz.com/2026/1231/6393433084716926253519636.png",
+    "note": "报道介绍全双工全模态模型，在调用工具时继续感知语音和画面，并可响应打断；内存和评测数据来自发布方。",
+    "so_what": "实时代理除了听懂，还要在执行中接受用户改口。"
+  },
+  {
+    "category": "AI 资讯",
+    "title": "字节否认 Seedance 算力用途与收入传闻",
+    "source": "AIBase／字节跳动",
+    "url": "https://news.aibase.com/zh/news/43206",
+    "pinned": false,
+    "media": "https://pic.chinaz.com/picmap/thumb/202604171658595298_0.jpg",
+    "note": "报道引述豆包公关负责人回应，否认近期国产算力用于 Seedance 推理，也否认接近 45 亿美元的 ARR 说法。",
+    "so_what": "商业判断先核实口径，传闻热度不能替代收入与交付证据。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "货拉拉 MOSS 用证据链约束数据开发代理",
+    "source": "人人都是产品经理／货拉拉团队",
+    "url": "https://www.woshipm.com/ai/6520731.html",
+    "pinned": true,
+    "media": "https://tu.aixq.cc/wp-content/uploads/2027/01/wd-0de842311a2a2518881e44559e79.png",
+    "note": "团队复盘以项目和任务组织交付，让脚本留下证据，并在生产写入前设置注册、预检与门禁；效率数据来自有限样本。",
+    "so_what": "多步骤代理要让每一步有产物，关键写操作有明确关口。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "合规知识库先筛真实变化，再让模型处理语义",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6520662.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/2026/12/6nXIR06WKp7G09PIF2tK.png",
+    "note": "作者复盘 Publisher Copilot，以规则与脚本排除网页噪声，再拆分采集、审核与质检；低成本与效果数字为作者自述。",
+    "so_what": "稳定、重复的工作交给代码，模型只读真正需要理解的变化。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "夸克 Kbot 实测：浏览器任务从逐次点击走向编排",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6520622.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2023/04/14/a1997136-da9e-11ed-aee8-00163e0b5ff3.png",
+    "note": "作者以找配图、查备案和整理账单观察 Kbot，讨论原生工具、局部观察与站点经验；文章是个人试用记录。",
+    "so_what": "浏览器代理要看任务是否闭环，也要看登录状态与权限怎样管理。"
+  },
+  {
+    "category": "AI 协作",
+    "title": "管理代理团队先明确独立运行的条件",
+    "source": "Aakash Gupta",
+    "url": "https://www.news.aakashg.com/p/grok-bot-for-pms",
+    "pinned": false,
+    "media": "https://substackcdn.com/image/fetch/$s_!kqqE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefe91014-e87e-4429-bb2b-c708495aa5a4_1280x720.jpeg",
+    "note": "节目公开提要讨论先部署哪些代理、何时可独立运行以及测试经验，完整内容有订阅限制。",
+    "so_what": "代理分工写清输入、输出与升级给人的条件，再考虑常驻运行。"
+  },
+  {
+    "category": "一人公司",
+    "title": "桌面建模器把可编辑模型与产品渲染放在一起",
+    "source": "AdaShape",
+    "url": "https://www.adashape.com/",
+    "pinned": true,
+    "media": "https://iandaily.xyz/digest/2027-01-01-adashape-3d-07c2435abd72.jpg?v=2027-01-01",
+    "note": "AdaShape 提供 Windows 与 Apple Silicon Mac 的公开 Alpha，支持组合形体、精确数值和内置渲染；当前免费测试不代表正式版永久免费。",
+    "so_what": "窄工具可以从建模到展示的一段完整体验切入。"
+  },
+  {
+    "category": "一人公司",
+    "title": "像素音箱变成代理可调用的小屏幕",
+    "source": "Pixelbear",
+    "url": "https://pixelbear-97350c.pages.nakarmamana.ch/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2027-01-01-pixelbear-6fa94a2df352.jpg?v=2027-01-01",
+    "note": "Pixelbear 展示把 Divoom MiniToo 接成天气、交通和计时小应用，当前安装环境有明确限制，生成能力需自备接口。",
+    "so_what": "为既有硬件补一个常用场景，比重新造硬件更容易验证需求。"
+  },
+  {
+    "category": "一人公司",
+    "title": "本地图片搜索支持物体数量、位置和文字条件",
+    "source": "picgrep",
+    "url": "https://sunmodza.github.io/picgrep/",
+    "pinned": false,
+    "media": "https://sunmodza.github.io/picgrep/assets/social-preview.png",
+    "note": "picgrep 项目页展示 Rust 命令行工具，以对象检测与 OCR 查询本地图片，并可供代理调用；速度与识别效果要用自己的图库测试。",
+    "so_what": "创作者找素材时，结构化检索比反复打开文件夹更有价值。"
+  },
+  {
+    "category": "一人公司",
+    "title": "用 SSH 公钥打开一台小 Linux，注册流程缩到一步",
+    "source": "Computer, please",
+    "url": "https://computerplease.dev/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2027-01-01-computerplease-99bb957231e4.jpg?v=2027-01-01",
+    "note": "项目页面展示以公钥指纹对应机器，并明确闲置十四天会永久删除；这是轻量实验服务。",
+    "so_what": "降低首次使用门槛时，也要把持久化和数据保留条件写清。"
+  },
+  {
+    "category": "产品设计",
+    "title": "AI 接入 FontLab 8，先预览字形再由设计师决定",
+    "source": "Glyphbridge",
+    "url": "https://glyphbridge.manheart-earthman.download/",
+    "pinned": true,
+    "media": "https://glyphbridge.manheart-earthman.download/assets/glyphbridge_logo_1.png",
+    "note": "Glyphbridge 展示通过 MCP 补字、调字距及批量修改，页面声明不自动保存或导出字体，且并非 FontLab 官方产品。",
+    "so_what": "专业软件里的 AI 应保留可见的修改和设计师最终确认。"
+  },
+  {
+    "category": "产品设计",
+    "title": "玻璃候选窗把背景、选区与文字分开绘制",
+    "source": "鼠须管 Liquid Glass 社区版",
+    "url": "https://github.com/roverdogee/squirrel-liquid-glass",
+    "pinned": false,
+    "media": "https://opengraph.githubassets.com/7cba411922395cc1d169ec18a2036717266caf81de3724b4aebc57f46353aa77/roverdogee/squirrel-liquid-glass",
+    "note": "项目基于鼠须管提供原生玻璃外观、横竖排与深浅色，说明原配置保留及备份范围；安装会替换原程序。",
+    "so_what": "追求系统风格时，同时验证低透明度下能否清楚读字。"
+  },
+  {
+    "category": "产品设计",
+    "title": "小红点应该对应待办，并能被一键处理或隐藏",
+    "source": "Daring Fireball／John Gruber",
+    "url": "https://daringfireball.net/2026/12/the_ten_badge_commandments",
+    "pinned": false,
+    "media": "https://daringfireball.net/graphics/df-wide-card.png",
+    "note": "John Gruber 评论应用角标设计，强调广告不应占用红点、清除与关闭应容易；文章是交互观点。",
+    "so_what": "每个提醒都要能回答用户需要做什么，以及如何结束提醒。"
+  },
+  {
+    "category": "产品设计",
+    "title": "随手涂鸦变成小镇里可见的 3D 玩具",
+    "source": "Golb.fun",
+    "url": "https://golb.fun/",
+    "pinned": false,
+    "media": "https://iandaily.xyz/digest/2027-01-01-golb-town-b72b44b14681.jpg?v=2027-01-01",
+    "note": "Golb.fun 网页以画画、生成小物件和放入共享场景串起互动；实际生成效果与等待时间需亲自体验。",
+    "so_what": "生成产品可以用一个能摆进去的小结果，让用户立即理解价值。"
+  },
+  {
+    "category": "审美提升",
+    "title": "字体文件自己做变化，也明确列出兼容性上限",
+    "source": "Smart Fonts",
+    "url": "https://danielquisek.github.io/smart-ot-experiments/",
+    "pinned": true,
+    "media": "https://iandaily.xyz/digest/2027-01-01-quisek-fonts-920685762c7e.jpg?v=2027-01-01",
+    "note": "Smart Fonts 展示 OpenType 上下文替换、彩色字形与重着色下载，页面说明不同排版应用可能出现差异。",
+    "so_what": "视觉实验先说明可用环境，避免设计稿能看而最终载体失效。"
+  },
+  {
+    "category": "审美提升",
+    "title": "赛车机械语言被转成家具结构和比例",
+    "source": "Wallpaper*／Jean-Baptiste Durand",
+    "url": "https://www.wallpaper.com/design-interiors/jean-baptiste-durand-emerging-designer-profile",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/FJxFKHSoSxHyR7c2qnvHhR-1920-80.png",
+    "note": "Wallpaper* 访谈法国设计师，介绍其如何从摩托与机械兴趣发展家具、灯具和装置。",
+    "so_what": "参考机械美学时，先研究受力、构造与材料，少停在零件装饰。"
+  },
+  {
+    "category": "审美提升",
+    "title": "海边白房用雕塑形体组织光线与视线",
+    "source": "Wallpaper*／Luigi Moretti",
+    "url": "https://www.wallpaper.com/architecture/residential/for-sale-a-seaside-house-in-santa-marinella-that-reveals-luigi-morettis-architectural-genius",
+    "pinned": false,
+    "media": "https://cdn.mos.cms.futurecdn.net/SAodM6RdVycovFJ5rp6hbf-1600-80.jpg",
+    "note": "文章介绍 Villa La Califfa 的建筑与海岸关系，以入口、立面和空间展现 Moretti 的设计语言。",
+    "so_what": "从建筑学构图，观察观众先看见什么、转身后又看见什么。"
+  },
+  {
+    "category": "审美提升",
+    "title": "建筑作品集以简洁项目索引承托空间照片",
+    "source": "Maximale",
+    "url": "https://www.maximalestudio.com/",
+    "pinned": false,
+    "media": "https://framerusercontent.com/assets/BGMWK2goxuV7JR3lp8bfHFMXaY.jpg",
+    "note": "Maximale 网站按名称、地点和类型呈现建筑项目，适合作为作品集信息组织的观察样本。",
+    "so_what": "作品足够有力量时，导航应让用户更快找到作品。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Luso 矿泉水用瓶型与红蓝视觉重写老品牌",
+    "source": "BP&O／Bulletproof",
+    "url": "https://bpando.org/2026/12/31/bulletproof-luso-portuguese-water-brand-heritage-topless-classy/",
+    "pinned": true,
+    "media": "https://bpando.org/wp-content/uploads/social.jpg",
+    "note": "BP&O 评论 Bulletproof 为葡萄牙矿泉水品牌的包装和识别设计，讨论传统、现代感与工艺如何并存。",
+    "so_what": "品牌焕新先找仍值得保留的识别资产，再决定哪些需要改变。"
+  },
+  {
+    "category": "产品营销",
+    "title": "巨头开始做应用，创业公司的差异要落到工作流",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/chuangye/6520610.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2024/07/29/ea2b90ec-4dab-11ef-a43d-00163e142b65.png",
+    "note": "文章综合投资人与创业者讨论，分析通用模型上探应用后的竞争；财务数字与预测不宜视作独立核验结论。",
+    "so_what": "营销要说清自己在什么真实流程里更省心，别只介绍接了哪个模型。"
+  },
+  {
+    "category": "产品营销",
+    "title": "Steam 年度新作口碑榜也要同时看评价数量",
+    "source": "机核／Steam",
+    "url": "https://www.gcores.com/articles/224195",
+    "pinned": false,
+    "media": "https://image.gcores.com/90dbd2077d7189a01e9edb492f428b89-1380-645.jpg?x-oss-process=image/resize,limit_1,m_fill,w_200,h_200/quality,q_90/format,webp",
+    "note": "机核整理年度好评新作，称《影之刃零》评价数居相关榜单前列；榜单与评价会随时间变化。",
+    "so_what": "宣传口碑时同时给出样本量和统计范围，别只挑一个百分比。"
+  },
+  {
+    "category": "产品营销",
+    "title": "创作者产品谈留存：让用户持续做出自己的作品",
+    "source": "Lenny's Newsletter／Jack Brody",
+    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+    "pinned": false,
+    "media": "https://substackcdn.com/image/fetch/$s_!S-iB!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F710bd2e3-b0b2-4247-aac5-aa9cc21901dd_3000x3000.png",
+    "note": "Suno 产品负责人访谈提要讨论新创作者、产品增长与留存飞轮；公开页以摘要为主，完整节目有订阅限制。",
+    "so_what": "内容工具的回访动力来自作品积累与创作反馈，增长数字仍需核对。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "三头怪兽制作复盘，把角色设计与视效工作连起来",
+    "source": "befores & afters",
+    "url": "https://beforesandafters.com/2026/12/31/how-ghidroah-was-crafted-in-godzilla-minus-zero/",
+    "pinned": true,
+    "media": "https://beforesandafters.com/wp-content/uploads/2026/12/S078B_003_Rig_00_00_03_05.jpg",
+    "note": "文章介绍《Godzilla Minus Zero》中 Ghidorah 的制作，讨论团队如何发展怪兽形象与镜头表现；属于具体影片案例。",
+    "so_what": "漫剧奇观先确定角色动作与观众视线，再扩展细节。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "《Supergirl》长镜头靠详细交接组织视效",
+    "source": "befores & afters／Digital Domain",
+    "url": "https://beforesandafters.com/2026/12/23/making-that-crazy-evely-oner-in-supergirl/",
+    "pinned": false,
+    "media": "https://beforesandafters.com/wp-content/uploads/2026/12/SGRL-TRL-054-1.jpg",
+    "note": "公开节目提要介绍 Evely 场景的拍摄素材、变速和视效协作，团队用七十多页文档管理长镜头。",
+    "so_what": "复杂镜头需要能交接的动作、素材与时间关系表。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "成片发现小错误，可用数字插入工具局部修补",
+    "source": "No Film School／PixelTools",
+    "url": "https://nofilmschool.com/pixeltools-hot-splice",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.png?id=69054692&width=1200&height=600&coordinates=9%2C0%2C9%2C0",
+    "note": "文章介绍 Hot/Splice 替换母版局部内容、复制其余部分的做法，并列出支持格式与测试限制。",
+    "so_what": "短片流程除了生成和剪辑，也要准备母版检查与可回退修补。"
+  },
+  {
+    "category": "AI 漫剧",
+    "title": "AI 短剧讨论回到审美变化与叙事选择",
+    "source": "量子位／马未都",
+    "url": "https://www.qbitai.com/2026/12/520392.html",
+    "pinned": false,
+    "media": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "note": "报道记录马未都在大会上对大众审美和新媒介的观点，并举近期 AI 短剧创作为例；历史概括是演讲者观点。",
+    "so_what": "评判漫剧先看故事和表达，技术标签不能代替作品判断。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "低预算导演年终复盘：道具越多，连戏成本越高",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/jo-light-first-indie-feature",
+    "pinned": true,
+    "media": "https://nofilmschool.com/media-library/image.png?id=68977552&width=1200&height=600&coordinates=0%2C156%2C0%2C157",
+    "note": "作者拍完首部长片，回顾道具追踪、现场组织等经验，提醒剧本拆解时容易低估小物件的连续性负担。",
+    "so_what": "写动作时追踪物件在哪、由谁拿着，避免把困难留给拍摄现场。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "编剧用项目回看一年，长开发也要留下进展",
+    "source": "John August",
+    "url": "https://johnaugust.com/2026/what-i-did-in-2026",
+    "pinned": false,
+    "media": "https://johnaugust.com/wp-content/uploads/2022/07/Inneresting-2022@2x-e1657652401610.png",
+    "note": "John August 按项目复盘写作、开发与生活，介绍 Ravenloft 等项目的长期推进；未公开项目继续匿名。",
+    "so_what": "创作复盘按项目记录做了什么选择，比只数完成多少页更有帮助。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "可能性之锥：从此刻能发生的事里发现故事",
+    "source": "John August／Scriptnotes",
+    "url": "https://johnaugust.com/2026/the-cone-of-possibility",
+    "pinned": false,
+    "media": "https://johnaugust.com/wp-content/uploads/2021/04/ja-tw-card-small.png",
+    "note": "节目提要介绍向前展开的可能性，讨论写作者如何借它寻找后续行动；这里只概括公开介绍。",
+    "so_what": "人物每做一次选择，就检查哪些可能被打开、哪些被关掉。"
+  },
+  {
+    "category": "编剧技巧",
+    "title": "公路恐怖片用旅途把安全感一步步拿走",
+    "source": "No Film School",
+    "url": "https://nofilmschool.com/10-best-road-trip-horror-movies",
+    "pinned": false,
+    "media": "https://nofilmschool.com/media-library/image.jpg?id=68758890&width=1200&height=600&coordinates=0%2C39%2C0%2C39",
+    "note": "文章回看多部公路恐怖电影，呈现陌生道路、受限空间和遭遇如何转成威胁；属于编辑选片。",
+    "so_what": "写旅途戏先建立人物为何不能轻易离开，危险才有持续压力。"
+  },
+  {
+    "category": "产品经理",
+    "title": "会用一个方法，还要等真实问题把它推进行动",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/zhichang/6517970.html",
+    "pinned": true,
+    "media": "https://image.woshipm.com/2026/12/31/8397bda4-5016-46fb-b988-fce739e88ba1.png",
+    "note": "作者以代理评审和日常工作复盘知行差距，观察需求压力、反馈和使用习惯的变化；属于个人经验。",
+    "so_what": "把学习目标写成一次真实交付，才知道方法是否真正掌握。"
+  },
+  {
+    "category": "产品经理",
+    "title": "微信云备份灰测，把空间释放与恢复路径一起呈现",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/share/6520597.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2024/11/04/172f7082-9a81-11ef-b0e5-00163e142b65.jpg",
+    "note": "作者展示云备份测试界面和范围选择，并介绍按需恢复原始素材；功能尚未普遍开放，需以账号实况为准。",
+    "so_what": "备份产品先验证恢复，再让用户决定是否释放本地空间。"
+  },
+  {
+    "category": "产品经理",
+    "title": "年度 AI 使用复盘：留下来的工具要能进入日常",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6520614.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/2024/07/30/61979514-4e3c-11ef-8321-00163e142b65.png",
+    "note": "作者回顾追新工具的成本，转向少量高频工具与固定习惯；文中体重等个人经历不构成健康建议。",
+    "so_what": "评估工具时统计一个月里真正完成的任务，别把收藏当使用。"
+  },
+  {
+    "category": "产品经理",
+    "title": "代理执行变便宜后，产品人更频繁地要做取舍",
+    "source": "人人都是产品经理",
+    "url": "https://www.woshipm.com/ai/6520603.html",
+    "pinned": false,
+    "media": "https://image.woshipm.com/wp-files/sha256/0e/d5/0ed5f69ec3042eb527f080ee306ac06d0761187a66f95296e6557ecaa3d5988a.png",
+    "note": "作者观察从聊天获取建议转向直接让代理执行，想法试验更快，但人也更容易被任务进度推着决策。",
+    "so_what": "给每个试验写停止条件，让执行速度服务自己的目标。"
+  }
+]
